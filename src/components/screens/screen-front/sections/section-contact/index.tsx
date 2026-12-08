@@ -95,6 +95,12 @@ const SectionContact = () => {
                   />
                 </li>
               )}
+              <li>
+                <ContactRow
+                  icon="clock"
+                  text={l(locale, localizations, 'contact.hours')}
+                />
+              </li>
             </ul>
             {mapUrl && (
               <a

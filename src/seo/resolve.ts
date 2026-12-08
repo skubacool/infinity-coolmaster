@@ -41,7 +41,7 @@ import {
 } from './pages';
 import { resolvePageContent } from '../stores/vm-screen-page';
 import { OG_IMAGE_SLUGS } from '../content/articles/og';
-import { ORGANIZATION, DEFAULT_SHARE_IMAGE } from './organization';
+import { AUTHOR, ORGANIZATION, DEFAULT_SHARE_IMAGE } from './organization';
 
 export type RouteMatch =
   | { kind: 'root' }
@@ -154,6 +154,13 @@ const organizationLd = (contacts: Contact[]) => {
     telephone: ORGANIZATION.telephone,
     address: { '@type': 'PostalAddress', ...ORGANIZATION.address },
     sameAs: social.length ? social : ORGANIZATION.sameAs,
+    founder: {
+      '@type': 'Person',
+      '@id': AUTHOR_ID,
+      name: AUTHOR.name.en,
+      jobTitle: AUTHOR.jobTitle.en,
+      sameAs: [AUTHOR.linkedin],
+    },
   };
 };
 
@@ -199,6 +206,21 @@ const faqLd = (faqs: Faq[], locale: Locale) => ({
   })),
 });
 
+const AUTHOR_ID = `${SITE_ORIGIN}/#author-panuwat`;
+
+/** The named expert credited on articles (E-E-A-T). */
+const authorLd = (locale: Locale) => ({
+  '@type': 'Person',
+  '@id': AUTHOR_ID,
+  name: AUTHOR.name[locale],
+  alternateName: AUTHOR.name[locale === 'en' ? 'th' : 'en'],
+  jobTitle: AUTHOR.jobTitle[locale],
+  description: AUTHOR.description,
+  ...(AUTHOR.image ? { image: AUTHOR.image } : {}),
+  worksFor: { '@id': ORG_ID },
+  sameAs: [AUTHOR.linkedin],
+});
+
 const articleLd = (args: {
   locale: Locale;
   path: string;
@@ -223,9 +245,7 @@ const articleLd = (args: {
         dateModified: args.dateModified || args.datePublished,
       }
     : {}),
-  // TODO: name a real expert author (Person with jobTitle) per article once
-  // the team page exists; until then the company is credited.
-  author: { '@type': 'Organization', '@id': ORG_ID, name: ORGANIZATION.name },
+  author: authorLd(args.locale),
   publisher: {
     '@type': 'Organization',
     '@id': ORG_ID,

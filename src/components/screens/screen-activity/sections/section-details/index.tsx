@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { AUTHOR } from '../../../../../seo/organization';
 
 import { l } from '../../../../../utils/localization-utils';
 import { useVmScreen } from '../../../../../stores/vm-screen';
@@ -75,6 +76,18 @@ const SectionDetails = () => {
           <div className="gap-y-16 lg:gap-y-0 lg:gap-x-16 flex flex-col lg:flex-row justify-start items-start">
             <div className="flex-1 flex flex-col justify-start items-stretch">
               <p className="mb-6 text-sm text-text-muted">
+                {locale === 'th' ? 'โดย ' : 'By '}
+                <a
+                  href={AUTHOR.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer author"
+                  className="font-medium text-text-main hover:underline"
+                >
+                  {AUTHOR.name[locale]}
+                </a>
+                {', '}
+                {AUTHOR.jobTitle[locale]}
+                {' · '}
                 {meta.readingTime(readingMinutes(localizedDetails))}
               </p>
               <KeyPointsBox

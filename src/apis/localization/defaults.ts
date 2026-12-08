@@ -243,6 +243,13 @@ const localizations: LocalizedKeyText[] = [
     },
   },
   {
+    key: 'contact.hours',
+    text: {
+      th: 'จันทร์–ศุกร์ 09:30–18:30 น. (ปิดเสาร์ อาทิตย์ และวันหยุดนักขัตฤกษ์)',
+      en: 'Mon–Fri 09:30–18:30 (closed weekends and Thai public holidays)',
+    },
+  },
+  {
     key: 'estimator.bill-label',
     text: {
       th: 'ค่าไฟฟ้าต่อเดือน (บาท)',

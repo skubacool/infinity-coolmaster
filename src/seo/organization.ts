@@ -26,8 +26,8 @@ export const ORGANIZATION = {
   },
   /** TODO: latitude/longitude of the office, e.g. { latitude: 13.0, longitude: 100.0 }. */
   geo: null as { latitude: number; longitude: number } | null,
-  /** TODO: opening hours, e.g. ['Mo-Fr 08:30-17:30']. */
-  openingHours: null as string[] | null,
+  /** Mon–Fri 09:30–18:30; closed weekends and Thai public holidays. */
+  openingHours: ['Mo-Fr 09:30-18:30'] as string[] | null,
   /** Fallback social profiles; the CMS contact list overrides these. */
   sameAs: [
     'https://www.linkedin.com/company/infinity-coolmaster',
@@ -37,3 +37,17 @@ export const ORGANIZATION = {
 
 /** 1200×630 image used when a page has no photo of its own. */
 export const DEFAULT_SHARE_IMAGE = `${SITE_ORIGIN}/assets/brand/og-image.png`;
+
+/** Named author credited on every article (Article schema + visible byline). */
+export const AUTHOR = {
+  name: { en: 'Panuwat Thongrompo', th: 'ภานุวัจน์ ทองร่มโพธิ์' },
+  jobTitle: {
+    en: 'Co-CEO & Co-Founder',
+    th: 'ประธานเจ้าหน้าที่บริหารร่วมและผู้ร่วมก่อตั้ง',
+  },
+  description:
+    'Co-CEO and Co-Founder of Infinity CoolMaster. Leads energy infrastructure investment in Thailand, including 22 operating rooftop-solar PPA projects (about 8.2 MW).',
+  linkedin: 'https://www.linkedin.com/in/panuwat-thongrompo-18760b15/',
+  /** TODO: square photo URL once provided. */
+  image: null as string | null,
+};
