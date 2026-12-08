@@ -204,6 +204,14 @@ const bots = [
   'Claude-SearchBot',
   'Claude-User',
   'Google-Extended',
+  'Perplexity-User',
+  'Applebot',
+  'Applebot-Extended',
+  'Amazonbot',
+  'DuckAssistBot',
+  'MistralAI-User',
+  'Meta-ExternalAgent',
+  'CCBot',
 ];
 const robots = [
   ...bots.flatMap((bot) => [
