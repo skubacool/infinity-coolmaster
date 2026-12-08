@@ -36,6 +36,13 @@ const contacts: Contact[] = [
     url: 'https://maps.google.com/?q=157%2F9+Soi+Ari+Samphan+2+Phahonyothin+Road+Phaya+Thai+Bangkok',
   },
   {
+    id: 5,
+    type: 'linkedin',
+    icon: 'linkedin',
+    text: { en: 'LinkedIn', th: 'LinkedIn' },
+    url: 'https://www.linkedin.com/company/infinity-coolmaster',
+  },
+  {
     id: 6,
     type: 'facebook',
     icon: 'facebook',
