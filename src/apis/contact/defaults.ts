@@ -6,8 +6,8 @@ const contacts: Contact[] = [
     type: 'address',
     icon: 'pin',
     text: {
-      en: '157/9 Soi Ari Samphan 2, Phahonyothin Road, Phaya Thai, Bangkok 10400, Thailand',
-      th: '157/9 ซอยอารีย์สัมพันธ์ 2 ถนนพหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400',
+      en: '444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330, Thailand',
+      th: 'เลขที่ 444 ชั้น 11 อาคารเอ็ม บี เค ทาวเวอร์ ถนนพญาไท แขวงวังใหม่ เขตปทุมวัน กรุงเทพมหานคร 10330',
     },
     url: null,
   },
@@ -33,7 +33,7 @@ const contacts: Contact[] = [
     type: 'maps',
     icon: 'map',
     text: { en: 'Open in Google Maps', th: 'เปิดใน Google Maps' },
-    url: 'https://maps.google.com/?q=157%2F9+Soi+Ari+Samphan+2+Phahonyothin+Road+Phaya+Thai+Bangkok',
+    url: 'https://maps.app.goo.gl/PgVqSHSXbyE4R4KE7',
   },
   {
     id: 5,

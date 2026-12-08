@@ -57,7 +57,7 @@ const TEXT = {
     company:
       'Infinity CoolMaster Co., Ltd. · Company registration no. 0105566016285',
     address:
-      '157/9 Soi Ari Samphan 2, Phahonyothin Road, Phaya Thai, Bangkok 10400',
+      '444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330',
     note: 'Savings figures are confirmed by a site audit and set in a written proposal.',
   },
   th: {
@@ -107,7 +107,7 @@ const TEXT = {
     company:
       'บริษัท อินฟินิตี คูลมาสเตอร์ จำกัด · เลขทะเบียนนิติบุคคล 0105566016285',
     address:
-      '157/9 ซอยอารีย์สัมพันธ์ 2 ถนนพหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400',
+      'เลขที่ 444 ชั้น 11 อาคารเอ็ม บี เค ทาวเวอร์ ถนนพญาไท แขวงวังใหม่ เขตปทุมวัน กรุงเทพมหานคร 10330',
     note: 'ตัวเลขผลประหยัดจะยืนยันด้วยการตรวจประเมินที่หน้างาน และระบุในข้อเสนอเป็นลายลักษณ์อักษร',
   },
 };

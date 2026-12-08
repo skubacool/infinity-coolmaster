@@ -18,14 +18,17 @@ export const ORGANIZATION = {
   telephone: '+66 82 096 6595',
   email: 'sales@infinitycoolmaster.com',
   address: {
-    streetAddress: '157/9 Soi Ari Samphan 2, Phahonyothin Road',
-    addressLocality: 'Phaya Thai',
+    streetAddress: '444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai',
+    addressLocality: 'Pathum Wan',
     addressRegion: 'Bangkok',
-    postalCode: '10400',
+    postalCode: '10330',
     addressCountry: 'TH',
   },
-  /** TODO: latitude/longitude of the office, e.g. { latitude: 13.0, longitude: 100.0 }. */
-  geo: null as { latitude: number; longitude: number } | null,
+  /** MBK Tower office (same Google Maps pin as Power Express). */
+  geo: { latitude: 13.7447542, longitude: 100.529956 } as {
+    latitude: number;
+    longitude: number;
+  } | null,
   /** Mon–Fri 09:30–18:30; closed weekends and Thai public holidays. */
   openingHours: ['Mo-Fr 09:30-18:30'] as string[] | null,
   /** Fallback social profiles; the CMS contact list overrides these. */
