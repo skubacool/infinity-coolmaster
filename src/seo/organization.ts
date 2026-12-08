@@ -30,7 +30,6 @@ export const ORGANIZATION = {
   openingHours: null as string[] | null,
   /** Fallback social profiles; the CMS contact list overrides these. */
   sameAs: [
-    'https://www.linkedin.com/company/infinity-coolmaster',
     'https://www.facebook.com/infinitycoolmaster',
   ],
 };
