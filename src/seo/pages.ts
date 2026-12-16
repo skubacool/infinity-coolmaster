@@ -35,7 +35,9 @@ export const PUBLISHED_PAGES: PageKey[] = [
   'engineer-downloads',
   'privacy-policy',
   'caas-fit-check',
-  // 'team' — needs real names, photos, licences and LinkedIn profiles.
+  'team',
+  'company-facts',
+  'caas-contract-checklist',
 ];
 
 /** Explainer pages linked from the footer's resources column. */
@@ -53,6 +55,7 @@ export const RESOURCE_GUIDE_PAGES: PageKey[] = [
   'caas-vs-buying-chiller',
   'chiller-replacement',
   'measurement-verification',
+  'caas-contract-checklist',
   'glossary',
   'engineer-downloads',
 ];
@@ -69,6 +72,9 @@ export const RESOURCE_PAGES: PageKey[] = [
   'chiller-replacement',
   'measurement-verification',
   'savings-calculator',
+  'caas-contract-checklist',
+  'company-facts',
+  'team',
 ];
 
 /** Case-study sector key -> sector page. */

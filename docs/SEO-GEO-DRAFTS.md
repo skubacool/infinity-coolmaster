@@ -3,9 +3,10 @@
 ## 1. Google Business Profile
 - Name: Infinity CoolMaster (บริษัท อินฟินิตี คูลมาสเตอร์ จำกัด)
 - Category: Energy efficiency company; secondary: Air conditioning contractor
-- Address: 157/9 Soi Ari Samphan 2, Phahonyothin Road, Phaya Thai, Bangkok 10400 (service area: Thailand)
+- Address: 444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330 (service area: Thailand). Use exactly this text everywhere (GBP, LinkedIn, Facebook, directories); the registered office in Ari stays on DBD records only.
+- Note: this address, map pin and phone are also used by another company. Google can merge or suspend listings that share a phone number, so give Infinity CoolMaster its own phone line (and suite or room number, if any) before creating the Business Profile.
 - Phone: 082-096-6595 · Web: https://infinitycoolmaster.com/th/ · Email: sales@infinitycoolmaster.com
-- Hours: [confirm]
+- Hours: Mon–Fri 09:30–18:30; closed weekends and Thai public holidays
 - Description (EN): Cooling-as-a-Service in Thailand. We design, finance, install, own and operate chiller plants; you pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Request a free audit.
 - Description (TH): บริการทำความเย็นแบบ Cooling-as-a-Service ออกแบบ ลงทุน ติดตั้ง เป็นเจ้าของและดูแลระบบชิลเลอร์ให้ ไม่ต้องลงทุนล่วงหน้า รับประกันประหยัดพลังงานอย่างน้อย 10% เป็นลายลักษณ์อักษร วัดผลรายเดือนตามมาตรฐาน IPMVP ขอรับการตรวจประเมินฟรี
 

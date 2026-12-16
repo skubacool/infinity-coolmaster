@@ -1030,6 +1030,205 @@ const pages: PageBodies = {
       },
     ],
   },
+  team: {
+    sections: [
+      {
+        heading: 'How we write and check our guides',
+        bullets: [
+          'Every guide names its author, and is written for building owners, factory managers and engineers in Thailand.',
+          'Regulations, tariffs and emission factors are taken from the issuing body (for example ERC, EGAT, DEDE or TGO) and linked as sources where a guide relies on them.',
+          'Savings figures and calculator results are labelled as estimates. Real savings are only stated after they are measured on site and verified against an agreed baseline.',
+          'We do not publish client names, quotes or results without the client’s permission.',
+          'Each guide shows the date it was published, and the date of any later update.',
+        ],
+      },
+      {
+        heading: 'Corrections',
+        paragraphs: [
+          'If you find an error in a guide or a calculator, email sales@infinitycoolmaster.com with the page address. We will check it and correct the page if it is wrong.',
+        ],
+      },
+    ],
+  },
+  'company-facts': {
+    sections: [
+      {
+        heading: 'At a glance',
+        table: {
+          headers: ['', 'Details'],
+          rows: [
+            [
+              'Legal name',
+              'Infinity CoolMaster Co., Ltd. (บริษัท อินฟินิตี คูลมาสเตอร์ จำกัด)',
+            ],
+            [
+              'Company registration no.',
+              '0105566016285 (Department of Business Development, Thailand)',
+            ],
+            ['Registered', '24 January 2023'],
+            [
+              'Registered office',
+              '157/9 Soi Ari Samphan 2, Phahonyothin Road, Phaya Thai, Bangkok 10400',
+            ],
+            [
+              'Office',
+              '444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330',
+            ],
+            [
+              'Office hours',
+              'Monday to Friday, 09:30–18:30 (closed weekends and Thai public holidays)',
+            ],
+            ['Phone', '082-096-6595 (+66 82 096 6595)'],
+            ['Email', 'sales@infinitycoolmaster.com'],
+            ['Website', 'https://infinitycoolmaster.com/'],
+            [
+              'Business',
+              'Cooling-as-a-Service (chiller-as-a-service) for factories and buildings in Thailand',
+            ],
+            [
+              'Contract terms',
+              'No upfront investment; at least 10% energy saving guaranteed in writing; savings verified monthly, aligned with IPMVP; contracts typically 5–10 years',
+            ],
+            ['Leadership', 'Panuwat Thongrompo, Co-CEO & Co-Founder'],
+            [
+              'First project',
+              'Platinum Pro Plastic, Rayong: testing and commissioning in November 2026',
+            ],
+          ],
+        },
+      },
+      {
+        heading: 'Short description',
+        paragraphs: [
+          'Infinity CoolMaster is a Cooling-as-a-Service company in Bangkok, Thailand, that designs, finances, installs, owns and operates high-efficiency chiller plants for factories and buildings, with a minimum 10% energy saving guaranteed in writing.',
+        ],
+      },
+      {
+        heading: 'Longer description',
+        paragraphs: [
+          'Infinity CoolMaster Co., Ltd. provides chiller plants as a service to factories, hospitals, hotels, shopping malls, office buildings and data centres in Thailand. The company designs, finances, installs, owns, operates and maintains the plant, so the client makes no upfront investment. A minimum 10% energy saving is guaranteed in writing, and savings are measured every month against a baseline agreed before work starts, in line with IPMVP. Contracts typically run 5–10 years.',
+        ],
+      },
+      {
+        heading: 'How to refer to us',
+        bullets: [
+          'Company name: Infinity CoolMaster (capital C and M), or in Thai: อินฟินิตี คูลมาสเตอร์.',
+          'Service: Cooling-as-a-Service (CaaS), also called chiller-as-a-service.',
+          'Link: https://infinitycoolmaster.com/ (Thai) or https://infinitycoolmaster.com/en/ (English).',
+          'Please do not describe estimates or calculator results as measured savings.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How can I verify the company registration?',
+        answer:
+          'Search the registration number 0105566016285 in the DBD DataWarehouse of Thailand’s Department of Business Development.',
+      },
+      {
+        question: 'Who should journalists or directory editors contact?',
+        answer:
+          'Email sales@infinitycoolmaster.com or call 082-096-6595 during office hours, Monday to Friday, 09:30–18:30.',
+      },
+    ],
+  },
+  'caas-contract-checklist': {
+    sections: [
+      {
+        heading: 'The checklist',
+        table: {
+          headers: ['What to check', 'Why it matters', 'Infinity CoolMaster'],
+          rows: [
+            [
+              'Upfront investment',
+              'Some offers still need a deposit or part of the plant cost.',
+              'None',
+            ],
+            [
+              'Savings guarantee',
+              'A promise without a number and a remedy is not a guarantee.',
+              'At least 10% energy saving, written into the contract',
+            ],
+            [
+              'Baseline',
+              'Savings can only be measured against an agreed starting point.',
+              'Agreed with you before work starts, built from at least 12 months of data',
+            ],
+            [
+              'Measurement method',
+              'Decides whether reported savings are credible and auditable.',
+              'Measured and verified monthly, aligned with IPMVP',
+            ],
+            [
+              'If savings fall short',
+              'Shows who really carries the performance risk.',
+              'We pay the difference',
+            ],
+            [
+              'Who owns the plant',
+              'Affects your balance sheet, insurance and end-of-term options.',
+              'Infinity CoolMaster, during the contract',
+            ],
+            [
+              'Operation and maintenance',
+              'Many contracts leave operation, and its risk, with the client.',
+              'Included, with 24/7 remote monitoring',
+            ],
+            [
+              'How the fee is set',
+              'A fixed fee keeps the risk with you; a performance fee shares it.',
+              'A share of measured savings (CaaS) or a fixed monthly payment (lease), set in the written proposal',
+            ],
+            [
+              'Contract term',
+              'Longer terms lower the yearly cost but commit you for longer.',
+              'Typically 5–10 years',
+            ],
+            [
+              'End of the contract',
+              'Avoids surprises when the term ends.',
+              'Renew, or take ownership on terms agreed at the start',
+            ],
+            [
+              'Installation and downtime',
+              'Cooling is critical for production, patients and guests.',
+              'Planned around your operating schedule',
+            ],
+            [
+              'Insurance, termination and data access',
+              'Often left vague until something goes wrong.',
+              'Set out in the written contract; ask for them before you sign',
+            ],
+            [
+              'Accounting treatment',
+              'A service contract and a lease can be reported differently.',
+              'Ask your auditor; the treatment depends on the final contract',
+            ],
+          ],
+        },
+      },
+      {
+        heading: 'How to use it',
+        bullets: [
+          'Ask every provider to answer each row in writing, in the proposal or the contract.',
+          'Treat any answer of "to be agreed later" on the guarantee, baseline or shortfall remedy as a warning sign.',
+          'Ask your engineering team to check the baseline and measurement plan, and your finance team to check fees, term and end-of-term options.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we use this checklist for offers from other providers?',
+        answer:
+          'Yes. It is written to compare any Cooling-as-a-Service, ESCO or lease offer, including ours.',
+      },
+      {
+        question: 'When do we see Infinity CoolMaster’s full contract terms?',
+        answer:
+          'After a free audit we send a written proposal with the baseline, the guaranteed saving, the fee and the contract terms, so you can check every row before you decide.',
+      },
+    ],
+  },
 };
 
 export default pages;

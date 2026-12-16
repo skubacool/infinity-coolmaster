@@ -273,14 +273,32 @@ const meta: SiteMeta = {
       intro:
         'Six questions, about one minute. You get an honest indication of whether Cooling-as-a-Service is likely to suit your factory or building, or whether another step makes more sense first.',
     },
+    'company-facts': {
+      label: 'Company Facts',
+      title: 'Company Facts & Media Kit | Infinity CoolMaster',
+      description:
+        'Official facts about Infinity CoolMaster Co., Ltd.: registration, offices, contact details, services and contract terms, with logos and descriptions to quote.',
+      h1: 'Infinity CoolMaster: company facts',
+      intro:
+        'Verified details about the company for partners, journalists, directories and procurement teams. Please use these facts and descriptions when you write about us.',
+    },
+    'caas-contract-checklist': {
+      label: 'CaaS Contract Checklist',
+      title: 'CaaS Contract Checklist for Buyers | Infinity CoolMaster',
+      description:
+        'What procurement, finance and engineering teams should check in any Cooling-as-a-Service or chiller contract, with our own answers side by side.',
+      h1: 'Cooling-as-a-Service contract checklist',
+      intro:
+        'Use this checklist to compare any Cooling-as-a-Service, ESCO or chiller lease offer. Each row explains why the point matters and shows our own terms, so you can hold every provider, including us, to the same standard.',
+    },
     team: {
       label: 'Our Team',
-      title: 'Our Team & Engineers | Infinity CoolMaster',
+      title: 'Our Team & Editorial Standards | Infinity CoolMaster',
       description:
-        'Meet the engineers and leadership team behind Infinity CoolMaster, a chiller-as-a-service provider in Bangkok, with their licences and experience.',
-      h1: 'Our team',
+        'Who leads Infinity CoolMaster and writes our guides on Cooling-as-a-Service and chiller efficiency in Thailand, and how we check the figures we publish.',
+      h1: 'Our team and how we write our guides',
       intro:
-        'TODO: add photos, names, titles, engineering licences and LinkedIn profiles.',
+        'The people behind Infinity CoolMaster, and the standards we follow for the guides, calculators and figures on this website.',
     },
   },
 };

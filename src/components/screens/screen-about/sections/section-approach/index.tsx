@@ -55,7 +55,10 @@ const TEXT = {
         'Registered office',
         '157/9 Soi Ari Samphan 2, Phahonyothin Road, Phaya Thai, Bangkok 10400',
       ],
-      ['Office', '444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330'],
+      [
+        'Office',
+        '444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330',
+      ],
     ],
     cta: 'Request a free audit',
     brochure: 'Download our brochure (PDF)',
@@ -96,10 +99,13 @@ const TEXT = {
       ['เลขทะเบียนนิติบุคคล', '0105566016285'],
       ['ก่อตั้ง', 'พ.ศ. 2566'],
       [
-        'ที่ตั้งสำนักงาน',
+        'ที่อยู่จดทะเบียน',
         '157/9 ซอยอารีย์สัมพันธ์ 2 ถนนพหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400',
       ],
-      ['สำนักงาน', 'เลขที่ 444 ชั้น 11 อาคารเอ็ม บี เค ทาวเวอร์ ถนนพญาไท แขวงวังใหม่ เขตปทุมวัน กรุงเทพมหานคร 10330'],
+      [
+        'สำนักงาน',
+        'เลขที่ 444 ชั้น 11 อาคารเอ็ม บี เค ทาวเวอร์ ถนนพญาไท แขวงวังใหม่ เขตปทุมวัน กรุงเทพมหานคร 10330',
+      ],
     ],
     cta: 'ขอรับการประเมินฟรี',
     brochure: 'ดาวน์โหลดโบรชัวร์ (PDF)',

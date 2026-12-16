@@ -78,6 +78,15 @@ export const GUIDES_BY_PAGE: Record<string, string[]> = {
     'plastics-factory-process-cooling',
     'designated-factory-building-energy-law-thailand',
   ],
+  'caas-contract-checklist': [
+    'cooling-as-a-service-cfo-questions',
+    'cooling-as-a-service-vs-esco-thailand',
+    'cooling-as-a-service-vs-leasing-chiller',
+  ],
+  'company-facts': [
+    'first-cooling-as-a-service-project-commissioning',
+    'what-is-cooling-as-a-service',
+  ],
   'caas-fit-check': [
     'what-is-cooling-as-a-service',
     'signs-chiller-plant-needs-replacing',

@@ -63,3 +63,13 @@ body {
   @apply min-w-0;
   flex: 0 0 100%;
 }
+
+/* Glossary terms linked inside guides (src/utils/glossary-links.ts). */
+.glossary-link {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.glossary-link:hover {
+  color: #0369a1;
+}

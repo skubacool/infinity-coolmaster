@@ -97,13 +97,16 @@ export const buildLlmsFiles = async () => {
   const { siteMeta, PUBLISHED_PAGES } = await import('./seo/pages');
   const { loadPageBody } = await import('./content');
   const { paths } = await import('./config/routes');
-  const { ORGANIZATION } = await import('./seo/organization');
+  const { ORGANIZATION, AUTHOR } = await import('./seo/organization');
   const activities = await listActivities();
   const facts = [
     `${ORGANIZATION.legalName} (${ORGANIZATION.legalNameTh}), DBD registration no. ${ORGANIZATION.registrationNumber}, registered January 2023, Bangkok, Thailand.`,
     `Office: ${ORGANIZATION.address.streetAddress}, ${ORGANIZATION.address.addressLocality}, ${ORGANIZATION.address.addressRegion} ${ORGANIZATION.address.postalCode}, Thailand. Phone: ${ORGANIZATION.telephone}. Email: ${ORGANIZATION.email}.`,
     'Business: Cooling-as-a-Service (chiller-as-a-service). Infinity CoolMaster designs, finances, installs, owns and operates chiller plants; clients pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Contracts typically run 5–10 years.',
     'First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong; in testing and commissioning in November 2026.',
+    'Office hours: Monday to Friday 09:30–18:30 (Bangkok time); closed weekends and Thai public holidays.',
+    `Leadership: ${AUTHOR.name.en} (${AUTHOR.name.th}), Co-CEO & Co-Founder; author of the guides on this site.`,
+    `Company facts for quoting: ${SITE_ORIGIN}/en/company-facts/ · Contract checklist: ${SITE_ORIGIN}/en/caas-contract-checklist/`,
   ];
   const short: string[] = [
     '# Infinity CoolMaster',

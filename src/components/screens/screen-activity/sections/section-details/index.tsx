@@ -23,6 +23,7 @@ import { SITE_ORIGIN } from '../../../../../config/routes';
 import { isPageKey, PageKey, paths } from '../../../../../config/routes';
 import { isDraftPage, siteMeta } from '../../../../../seo/pages';
 import { localizedDate } from '../../../../../utils/date-utils';
+import { linkGlossaryTerms } from '../../../../../utils/glossary-links';
 
 const SectionDetails = () => {
   const { locale = 'en', localizations = [] } = useVmScreen();
@@ -77,14 +78,13 @@ const SectionDetails = () => {
             <div className="flex-1 flex flex-col justify-start items-stretch">
               <p className="mb-6 text-sm text-text-muted">
                 {locale === 'th' ? 'โดย ' : 'By '}
-                <a
-                  href={AUTHOR.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer author"
+                <Link
+                  to={`${paths.page(locale, 'team')}#${AUTHOR.slug}`}
+                  rel="author"
                   className="font-medium text-text-main hover:underline"
                 >
                   {AUTHOR.name[locale]}
-                </a>
+                </Link>
                 {', '}
                 {AUTHOR.jobTitle[locale]}
                 {' · '}
@@ -99,7 +99,7 @@ const SectionDetails = () => {
                 headings={extractHeadings(localizedDetails)}
               />
               <div className="text-text-muted text-base lg:text-lg leading-relaxed">
-                <RichText text={localizedDetails} />
+                <RichText text={linkGlossaryTerms(localizedDetails, locale)} />
               </div>
               <ShareBar
                 locale={locale}

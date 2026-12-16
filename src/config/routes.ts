@@ -40,6 +40,8 @@ export const PAGE_KEYS = [
   'engineer-downloads',
   'privacy-policy',
   'caas-fit-check',
+  'company-facts',
+  'caas-contract-checklist',
 ] as const;
 
 export type PageKey = (typeof PAGE_KEYS)[number];

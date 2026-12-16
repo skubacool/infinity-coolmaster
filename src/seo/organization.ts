@@ -62,8 +62,12 @@ export const AUTHOR = {
     en: 'Co-CEO & Co-Founder',
     th: 'ประธานเจ้าหน้าที่บริหารร่วมและผู้ร่วมก่อตั้ง',
   },
-  description:
-    'Co-CEO and Co-Founder of Infinity CoolMaster. Leads energy infrastructure investment in Thailand, including 22 operating rooftop-solar PPA projects (about 8.2 MW).',
+  /** Anchor id of the person card on the team page (bylines link to it). */
+  slug: 'panuwat-thongrompo',
+  bio: {
+    en: 'Co-CEO and Co-Founder of Infinity CoolMaster. Leads energy infrastructure investment in Thailand, including 22 operating rooftop-solar PPA projects (about 8.2 MW).',
+    th: 'ประธานเจ้าหน้าที่บริหารร่วมและผู้ร่วมก่อตั้ง Infinity CoolMaster ดูแลการลงทุนโครงสร้างพื้นฐานด้านพลังงานในประเทศไทย รวมถึงโครงการโซลาร์รูฟท็อปแบบ PPA ที่ดำเนินการแล้ว 22 โครงการ (ประมาณ 8.2 เมกะวัตต์)',
+  },
   linkedin: 'https://www.linkedin.com/in/panuwat-thongrompo-18760b15/',
   /** TODO: square photo URL once provided. */
   image: null as string | null,

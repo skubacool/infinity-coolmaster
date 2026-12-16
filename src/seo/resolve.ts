@@ -255,7 +255,8 @@ const authorLd = (locale: Locale) => ({
   name: AUTHOR.name[locale],
   alternateName: AUTHOR.name[locale === 'en' ? 'th' : 'en'],
   jobTitle: AUTHOR.jobTitle[locale],
-  description: AUTHOR.description,
+  description: AUTHOR.bio[locale],
+  url: `${absoluteUrl(paths.page(locale, 'team'))}#${AUTHOR.slug}`,
   ...(AUTHOR.image ? { image: AUTHOR.image } : {}),
   worksFor: { '@id': ORG_ID },
   sameAs: [AUTHOR.linkedin],
@@ -656,6 +657,12 @@ export const resolvePage = async (
           noindex: isDraftPage(match.page),
         }
       );
+      if (match.page === 'team') {
+        head.jsonLd.push({
+          '@context': 'https://schema.org',
+          ...authorLd(locale),
+        });
+      }
       if (match.page === 'contact') {
         head.jsonLd.push(
           localBusinessLd(),
