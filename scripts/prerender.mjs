@@ -121,7 +121,11 @@ const hashPage = (page) => {
     .createHash('sha1')
     .update(
       [
-        page.html,
+        // Site-wide navigation and footer are left out, so a menu change
+        // does not mark every page as updated.
+        page.html
+          .replace(/<header\b[\s\S]*?<\/header>/, '')
+          .replace(/<footer\b[\s\S]*?<\/footer>/, ''),
         pick(/<title[^>]*>(.*?)<\/title>/s),
         pick(/name="description" content="([^"]*)"/),
       ].join('\u0000')
