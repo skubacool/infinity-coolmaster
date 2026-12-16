@@ -12,6 +12,7 @@ export const OG_IMAGE_SLUGS: string[] = [
   'designated-factory-building-energy-law-thailand',
   'first-cooling-as-a-service-project-commissioning',
   'food-beverage-factory-cooling',
+  'guaranteed-energy-savings-explained',
   'hospital-cooling-redundancy-n-plus-1-2n',
   'hotel-resort-cooling-cost-reduction',
   'ipmvp-options-a-b-c-d-explained',

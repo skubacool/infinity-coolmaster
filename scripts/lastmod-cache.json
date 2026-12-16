@@ -1,458 +1,490 @@
 {
  "/en/": {
-  "hash": "24592efef09af5ae",
+  "hash": "5ba1044b774c508a",
   "date": "2026-12-08"
  },
  "/en/about/": {
-  "hash": "cbb7e67cfb523ed3",
+  "hash": "61f349ce54541829",
   "date": "2026-12-16"
  },
  "/en/insights/": {
-  "hash": "cbb620f32dd0f01f",
+  "hash": "142db94c9fdc59ca",
   "date": "2026-12-08"
  },
+ "/en/insights/guaranteed-energy-savings-explained/": {
+  "hash": "c74fef08d0059879",
+  "date": "2026-12-16"
+ },
  "/en/insights/low-delta-t-syndrome-chilled-water/": {
-  "hash": "142970b111276bb1",
+  "hash": "73daf0aa97739b4e",
   "date": "2026-11-11"
  },
  "/en/insights/cooling-tower-range-approach-efficiency/": {
-  "hash": "f83de9577020d2b9",
+  "hash": "72d5b611cfd0d84c",
   "date": "2026-11-11"
  },
  "/en/insights/variable-speed-drives-chiller-plant/": {
-  "hash": "0c47946b479b0f6c",
+  "hash": "532cafba097eae5b",
   "date": "2026-11-11"
  },
  "/en/insights/chiller-staging-part-load-iplv/": {
-  "hash": "4e497701687799d9",
+  "hash": "11de5e769bfb6549",
   "date": "2026-11-11"
  },
  "/en/insights/rooftop-solar-and-efficient-cooling/": {
-  "hash": "d77713bf0d175c49",
+  "hash": "ba5be97e1f58aca4",
   "date": "2026-11-11"
  },
  "/en/insights/prepare-chiller-plant-energy-audit/": {
-  "hash": "e356868fcfae6d40",
+  "hash": "c75a22b0881714c8",
   "date": "2026-11-11"
  },
  "/en/insights/cooling-as-a-service-vs-leasing-chiller/": {
-  "hash": "5ff06100c757f2ba",
+  "hash": "923ec6e07035eebc",
   "date": "2026-11-07"
  },
  "/en/insights/thailand-tou-ft-electricity-chiller-cost/": {
-  "hash": "f6e44c5d6984bb00",
+  "hash": "e28a0cffa9953a16",
   "date": "2026-11-05"
  },
  "/en/insights/designated-factory-building-energy-law-thailand/": {
-  "hash": "f39f1c54d2d06258",
+  "hash": "7d6bad4ed2113398",
   "date": "2026-11-05"
  },
  "/en/insights/food-beverage-factory-cooling/": {
-  "hash": "337be571a4ec0b66",
+  "hash": "a7528b88fd3cb5c1",
   "date": "2026-11-05"
  },
  "/en/insights/pharmaceutical-cleanroom-cooling/": {
-  "hash": "ca810f33b38dcc49",
+  "hash": "491179cbc147e8c5",
   "date": "2026-11-05"
  },
  "/en/insights/cooling-as-a-service-vs-esco-thailand/": {
-  "hash": "959f085cc762a25f",
+  "hash": "83404dffc7150568",
   "date": "2026-11-05"
  },
  "/en/insights/refrigerant-phase-down-r22-kigali-thailand/": {
-  "hash": "9c8a05be7784d0e6",
+  "hash": "b647074d1afeda99",
   "date": "2026-11-05"
  },
  "/en/insights/what-is-cooling-as-a-service/": {
-  "hash": "92cd8037322fc1e8",
+  "hash": "24a3e0cd748af289",
   "date": "2026-11-03"
  },
  "/en/insights/chiller-replacement-cost-factors/": {
-  "hash": "22487601617dff28",
+  "hash": "207713b0737f750a",
   "date": "2026-11-03"
  },
  "/en/insights/kw-per-tr-chiller-plant-efficiency/": {
-  "hash": "eb44811f3c9b0d6e",
+  "hash": "efd2a48a0686c5e9",
   "date": "2026-11-03"
  },
  "/en/insights/cooling-as-a-service-contract-length-end-of-term/": {
-  "hash": "27784f3c718dc56e",
+  "hash": "4a48b57857b9843a",
   "date": "2026-11-03"
  },
  "/en/insights/cooling-as-a-service-cfo-questions/": {
-  "hash": "ff5bb1d793ef98ac",
+  "hash": "623772fee03e8e63",
   "date": "2026-11-03"
  },
  "/en/insights/reduce-chiller-plant-energy-use/": {
-  "hash": "7defafe05a46f4a7",
+  "hash": "38f5674f3a7ed029",
   "date": "2026-11-03"
  },
  "/en/insights/signs-chiller-plant-needs-replacing/": {
-  "hash": "c1636f5f6beac09e",
+  "hash": "42b2e8294d205d72",
   "date": "2026-11-03"
  },
  "/en/insights/water-cooled-vs-air-cooled-chillers/": {
-  "hash": "12dd23ede4952d27",
+  "hash": "999991928375378a",
   "date": "2026-11-03"
  },
  "/en/insights/chiller-plant-maintenance-checklist/": {
-  "hash": "15e65a7cb3b4b811",
+  "hash": "49becd18840508a8",
   "date": "2026-11-03"
  },
  "/en/insights/ipmvp-options-a-b-c-d-explained/": {
-  "hash": "1bb1846719388e7a",
+  "hash": "f20647c6d7be2de8",
   "date": "2026-11-03"
  },
  "/en/insights/data-center-cooling-pue/": {
-  "hash": "c0dda57f5fda759f",
+  "hash": "b3308121b3748013",
   "date": "2026-11-03"
  },
  "/en/insights/hotel-resort-cooling-cost-reduction/": {
-  "hash": "94129d30b04e2cdb",
+  "hash": "21d519450103e2b2",
   "date": "2026-11-03"
  },
  "/en/insights/hospital-cooling-redundancy-n-plus-1-2n/": {
-  "hash": "ae826c2343bc5385",
+  "hash": "4a8ce4c99793dcba",
   "date": "2026-11-03"
  },
  "/en/insights/first-cooling-as-a-service-project-commissioning/": {
-  "hash": "eed273d2da813b46",
+  "hash": "c7d09af929f24903",
   "date": "2026-11-03"
  },
  "/en/insights/plastics-factory-process-cooling/": {
-  "hash": "d6306b427b4f1f92",
+  "hash": "b90e98dc03a1b3ec",
   "date": "2026-11-03"
  },
  "/en/insights/cfo-guide-cooling-as-a-service/": {
-  "hash": "366db63f63a82339",
+  "hash": "1f54b7e7c0295b85",
   "date": "2026-05-18"
  },
  "/en/insights/ipmvp-explained-how-savings-are-measured/": {
-  "hash": "affbccfcb6d80380",
+  "hash": "6b1f1eb04553e43b",
   "date": "2026-02-20"
  },
  "/en/hotels/": {
-  "hash": "551e6dccab27de02",
+  "hash": "814fca0b1240a187",
   "date": "2026-12-08"
  },
  "/en/hospitals/": {
-  "hash": "3568a69cb81b5bcc",
+  "hash": "8243c1875a01dc8c",
   "date": "2026-12-08"
  },
  "/en/shopping-malls/": {
-  "hash": "914f105171cc9e74",
+  "hash": "b85eb29dea99b90d",
   "date": "2026-12-08"
  },
  "/en/factories/": {
-  "hash": "fee4ff19a48fa6f4",
+  "hash": "a93c0be1611addba",
   "date": "2026-12-08"
  },
  "/en/office-buildings/": {
-  "hash": "eb867e2d8a13b939",
+  "hash": "3b1823e06c61b132",
   "date": "2026-12-08"
  },
  "/en/data-centers/": {
-  "hash": "3b238d43e15b51bd",
+  "hash": "942f19e4442e2cc0",
   "date": "2026-12-08"
  },
  "/en/pricing-model/": {
-  "hash": "88774c2a3c0e8331",
-  "date": "2026-12-08"
+  "hash": "edf4ef2271d6fc5f",
+  "date": "2026-12-16"
  },
  "/en/caas-vs-buying-chiller/": {
-  "hash": "83b029ad9d0bc4ae",
+  "hash": "5e6be48cc87837f2",
   "date": "2026-12-08"
  },
  "/en/chiller-replacement/": {
-  "hash": "fbcd5ac25ed35432",
+  "hash": "d7ef9706be005946",
   "date": "2026-12-08"
  },
  "/en/savings-calculator/": {
-  "hash": "f09a1f785d20f601",
+  "hash": "904b4c7be661f770",
   "date": "2026-12-08"
  },
  "/en/measurement-verification/": {
-  "hash": "dd705ccbeb58b0aa",
-  "date": "2026-12-08"
+  "hash": "3a600a5775dd750f",
+  "date": "2026-12-16"
  },
  "/en/contact/": {
-  "hash": "493b964cf8be29de",
+  "hash": "52219aa874faf759",
   "date": "2026-12-08"
  },
  "/en/team/": {
-  "hash": "3afee49c8351517d",
+  "hash": "aec899d7e3dc7016",
   "date": "2026-12-16"
  },
  "/en/glossary/": {
-  "hash": "6203b1da40707bc3",
+  "hash": "c3ddceea886c367f",
   "date": "2026-12-08"
  },
  "/en/chiller-efficiency-check/": {
-  "hash": "1236e190e3b3f608",
+  "hash": "6c27aa54ab72e3c0",
   "date": "2026-12-08"
  },
  "/en/eastern-economic-corridor/": {
-  "hash": "858290d6ab55046e",
+  "hash": "4bf91af4bccbe389",
   "date": "2026-12-08"
  },
  "/en/cooling-contract-calculator/": {
-  "hash": "9d72e56045e8405f",
+  "hash": "45619f684ae540ea",
   "date": "2026-12-08"
  },
  "/en/cost-of-waiting-calculator/": {
-  "hash": "a31eea0450039014",
+  "hash": "531249868d8362ca",
   "date": "2026-12-08"
  },
  "/en/carbon-calculator/": {
-  "hash": "257b3e414d58e4f9",
+  "hash": "a2cf8414e84d4084",
   "date": "2026-12-08"
  },
  "/en/engineer-downloads/": {
-  "hash": "c8a52d8c7c9ae398",
+  "hash": "705bebab97de64ca",
   "date": "2026-12-08"
  },
  "/en/privacy-policy/": {
-  "hash": "6b5b9a91b3addcd3",
+  "hash": "63a3e91c837ef408",
   "date": "2026-12-08"
  },
  "/en/caas-fit-check/": {
-  "hash": "b4584faa6e361525",
+  "hash": "1ec215a28cf64edc",
   "date": "2026-12-08"
  },
  "/en/company-facts/": {
-  "hash": "52871c471397b723",
+  "hash": "a67c02a7be4d0432",
   "date": "2026-12-16"
  },
  "/en/caas-contract-checklist/": {
-  "hash": "272d4d889198cf8e",
+  "hash": "bcfac2b283523d4b",
+  "date": "2026-12-16"
+ },
+ "/en/cooling-as-a-service-guide/": {
+  "hash": "cd02b9aee44c9cc4",
+  "date": "2026-12-16"
+ },
+ "/en/chiller-efficiency-guide/": {
+  "hash": "90374575e92786bc",
+  "date": "2026-12-16"
+ },
+ "/en/thailand-energy-rules-guide/": {
+  "hash": "efae36ca5cc43c9c",
   "date": "2026-12-16"
  },
  "/th/": {
-  "hash": "786674c18c0eace7",
+  "hash": "6b7616c3563e0f3c",
   "date": "2026-12-08"
  },
  "/th/about/": {
-  "hash": "96e5b644cde54c8b",
+  "hash": "93255465680c5e8c",
   "date": "2026-12-16"
  },
  "/th/insights/": {
-  "hash": "2cd8a3f60122bfa3",
+  "hash": "9e093ea561b53ea5",
   "date": "2026-12-08"
  },
+ "/th/insights/guaranteed-energy-savings-explained/": {
+  "hash": "055b618ce126c7ba",
+  "date": "2026-12-16"
+ },
  "/th/insights/low-delta-t-syndrome-chilled-water/": {
-  "hash": "3ed5e1589ccd3464",
+  "hash": "f1e654f104299cf7",
   "date": "2026-11-11"
  },
  "/th/insights/cooling-tower-range-approach-efficiency/": {
-  "hash": "9f5bdc60b3352315",
+  "hash": "adb2b3710793eaed",
   "date": "2026-11-11"
  },
  "/th/insights/variable-speed-drives-chiller-plant/": {
-  "hash": "e945ba39dd19d97c",
+  "hash": "b31c8bc8d359cc82",
   "date": "2026-11-11"
  },
  "/th/insights/chiller-staging-part-load-iplv/": {
-  "hash": "f17bd99f50960aaa",
+  "hash": "8f89efc4153f6bbe",
   "date": "2026-11-11"
  },
  "/th/insights/rooftop-solar-and-efficient-cooling/": {
-  "hash": "fcf1e97926c424d9",
+  "hash": "08fd783023c92432",
   "date": "2026-11-11"
  },
  "/th/insights/prepare-chiller-plant-energy-audit/": {
-  "hash": "27d3eaf5eeae203a",
+  "hash": "8a0ca47648f5da6f",
   "date": "2026-11-11"
  },
  "/th/insights/cooling-as-a-service-vs-leasing-chiller/": {
-  "hash": "a29cecafb28ad075",
+  "hash": "30f22f57e9ab5d64",
   "date": "2026-11-07"
  },
  "/th/insights/thailand-tou-ft-electricity-chiller-cost/": {
-  "hash": "50b4db04a5139e0c",
+  "hash": "833f38ba6b53400d",
   "date": "2026-11-05"
  },
  "/th/insights/designated-factory-building-energy-law-thailand/": {
-  "hash": "20039146a9f7e4bf",
+  "hash": "6552c23c7c759cac",
   "date": "2026-11-05"
  },
  "/th/insights/food-beverage-factory-cooling/": {
-  "hash": "0f159bfced422693",
+  "hash": "f4fb96969c8f87d5",
   "date": "2026-11-05"
  },
  "/th/insights/pharmaceutical-cleanroom-cooling/": {
-  "hash": "64196a306c33cfb4",
+  "hash": "93af4d5bc27247fd",
   "date": "2026-11-05"
  },
  "/th/insights/cooling-as-a-service-vs-esco-thailand/": {
-  "hash": "5009fc8dce33d9d2",
+  "hash": "b7f0733bde5f27e7",
   "date": "2026-11-05"
  },
  "/th/insights/refrigerant-phase-down-r22-kigali-thailand/": {
-  "hash": "4321824ec87dbfab",
+  "hash": "43c4db6d76a5de42",
   "date": "2026-11-05"
  },
  "/th/insights/what-is-cooling-as-a-service/": {
-  "hash": "c87f77a22164c7c5",
+  "hash": "8d38ff8ecc086e28",
   "date": "2026-11-03"
  },
  "/th/insights/chiller-replacement-cost-factors/": {
-  "hash": "5d23d5d460a6eaad",
+  "hash": "45d11d1da5ee7785",
   "date": "2026-11-03"
  },
  "/th/insights/kw-per-tr-chiller-plant-efficiency/": {
-  "hash": "40858147f104f64c",
+  "hash": "166109bf4c3eabf9",
   "date": "2026-11-03"
  },
  "/th/insights/cooling-as-a-service-contract-length-end-of-term/": {
-  "hash": "078ec51f84f37c69",
+  "hash": "774c0e2b2a05d9cd",
   "date": "2026-11-03"
  },
  "/th/insights/cooling-as-a-service-cfo-questions/": {
-  "hash": "493627f3bc84a4e4",
+  "hash": "1628d7ea5b649e4a",
   "date": "2026-11-03"
  },
  "/th/insights/reduce-chiller-plant-energy-use/": {
-  "hash": "d4f1427099adc079",
+  "hash": "dd90325a675873ea",
   "date": "2026-11-03"
  },
  "/th/insights/signs-chiller-plant-needs-replacing/": {
-  "hash": "55bc85101f2c0909",
+  "hash": "77d6591ffafa791a",
   "date": "2026-11-03"
  },
  "/th/insights/water-cooled-vs-air-cooled-chillers/": {
-  "hash": "658588c140269b95",
+  "hash": "526f280c76fca483",
   "date": "2026-11-03"
  },
  "/th/insights/chiller-plant-maintenance-checklist/": {
-  "hash": "14c0666ac74f694d",
+  "hash": "bb75949a6ccb0696",
   "date": "2026-11-03"
  },
  "/th/insights/ipmvp-options-a-b-c-d-explained/": {
-  "hash": "9de52af1b840bfb0",
+  "hash": "cee7789f4802f15f",
   "date": "2026-11-03"
  },
  "/th/insights/data-center-cooling-pue/": {
-  "hash": "dfd0143c058651c9",
+  "hash": "569075565f3016a5",
   "date": "2026-11-03"
  },
  "/th/insights/hotel-resort-cooling-cost-reduction/": {
-  "hash": "7cd23a81f198d8dd",
+  "hash": "d8590027e8a0322e",
   "date": "2026-11-03"
  },
  "/th/insights/hospital-cooling-redundancy-n-plus-1-2n/": {
-  "hash": "4ca3911fc79d5f04",
+  "hash": "9e9a85869656a75b",
   "date": "2026-11-03"
  },
  "/th/insights/first-cooling-as-a-service-project-commissioning/": {
-  "hash": "dfb2f3dec67afdba",
+  "hash": "3288a495a63d03ca",
   "date": "2026-11-03"
  },
  "/th/insights/plastics-factory-process-cooling/": {
-  "hash": "0465ebd1aadbde57",
+  "hash": "cc9e04cac78ceb03",
   "date": "2026-11-03"
  },
  "/th/insights/cfo-guide-cooling-as-a-service/": {
-  "hash": "d151f2204b520157",
+  "hash": "2c1b23a2aec66957",
   "date": "2026-05-18"
  },
  "/th/insights/ipmvp-explained-how-savings-are-measured/": {
-  "hash": "8c8a803bfc3e806e",
+  "hash": "958b1026740d1b25",
   "date": "2026-02-20"
  },
  "/th/hotels/": {
-  "hash": "db84ffa83397bb17",
+  "hash": "ea19e401082990ec",
   "date": "2026-12-08"
  },
  "/th/hospitals/": {
-  "hash": "068c72a1e4d2ecbb",
+  "hash": "0f2c18ac0996508a",
   "date": "2026-12-08"
  },
  "/th/shopping-malls/": {
-  "hash": "919165f32cc5f9f8",
+  "hash": "d0a884525097a926",
   "date": "2026-12-08"
  },
  "/th/factories/": {
-  "hash": "12808327b593f128",
+  "hash": "83eb40ca0489b251",
   "date": "2026-12-08"
  },
  "/th/office-buildings/": {
-  "hash": "cfe241c863403752",
+  "hash": "671162e9630ab39c",
   "date": "2026-12-08"
  },
  "/th/data-centers/": {
-  "hash": "9034b1a5815be506",
+  "hash": "dc2a88e0e600466a",
   "date": "2026-12-08"
  },
  "/th/pricing-model/": {
-  "hash": "341793674dd00607",
-  "date": "2026-12-08"
+  "hash": "c16030f25589645a",
+  "date": "2026-12-16"
  },
  "/th/caas-vs-buying-chiller/": {
-  "hash": "923084324caa97e1",
+  "hash": "60f1cdfc72eb22e8",
   "date": "2026-12-08"
  },
  "/th/chiller-replacement/": {
-  "hash": "e5d1b19817a1c4e8",
+  "hash": "9c40da02f9d20b4a",
   "date": "2026-12-08"
  },
  "/th/savings-calculator/": {
-  "hash": "032188fc6580fc60",
+  "hash": "62cbf449585f1e14",
   "date": "2026-12-08"
  },
  "/th/measurement-verification/": {
-  "hash": "d0d2942d218a1614",
-  "date": "2026-12-08"
+  "hash": "7dcab324cd7b69f9",
+  "date": "2026-12-16"
  },
  "/th/contact/": {
-  "hash": "c1bbb7a395dd631b",
+  "hash": "0f2b8327d82f9807",
   "date": "2026-12-08"
  },
  "/th/team/": {
-  "hash": "f09b329366eda37b",
+  "hash": "e6d29d93234ae6f3",
   "date": "2026-12-16"
  },
  "/th/glossary/": {
-  "hash": "de65b0ea1103ef81",
+  "hash": "9f1680503fb859dd",
   "date": "2026-12-08"
  },
  "/th/chiller-efficiency-check/": {
-  "hash": "f87956e61120afd2",
+  "hash": "da975bd2e23b4e71",
   "date": "2026-12-08"
  },
  "/th/eastern-economic-corridor/": {
-  "hash": "c7309ee2483928f7",
+  "hash": "652d0232eb300245",
   "date": "2026-12-08"
  },
  "/th/cooling-contract-calculator/": {
-  "hash": "ce4dd86605c0c3ba",
+  "hash": "149918b50e814771",
   "date": "2026-12-08"
  },
  "/th/cost-of-waiting-calculator/": {
-  "hash": "81ad247d95f59a70",
+  "hash": "b18fda91e40595c7",
   "date": "2026-12-08"
  },
  "/th/carbon-calculator/": {
-  "hash": "f227b2ee36917d46",
+  "hash": "5ee106ec81dae880",
   "date": "2026-12-08"
  },
  "/th/engineer-downloads/": {
-  "hash": "d0e0bab4c77e77ec",
+  "hash": "10bcebbf3287ec9d",
   "date": "2026-12-08"
  },
  "/th/privacy-policy/": {
-  "hash": "f28d116fd8debc1e",
+  "hash": "dd029e772d76e974",
   "date": "2026-12-08"
  },
  "/th/caas-fit-check/": {
-  "hash": "f9cf51084984ee57",
+  "hash": "a9b270877f39ea12",
   "date": "2026-12-08"
  },
  "/th/company-facts/": {
-  "hash": "687945c42a48871c",
+  "hash": "2b9cdc5240a955c1",
   "date": "2026-12-16"
  },
  "/th/caas-contract-checklist/": {
-  "hash": "4ceecb70031b637b",
+  "hash": "dca6cb6bdd69bf45",
+  "date": "2026-12-16"
+ },
+ "/th/cooling-as-a-service-guide/": {
+  "hash": "850dbce26d4a7d4d",
+  "date": "2026-12-16"
+ },
+ "/th/chiller-efficiency-guide/": {
+  "hash": "ead9b10a289a4d15",
+  "date": "2026-12-16"
+ },
+ "/th/thailand-energy-rules-guide/": {
+  "hash": "5890deac5f9deedb",
   "date": "2026-12-16"
  }
 }

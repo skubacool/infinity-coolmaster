@@ -397,4 +397,18 @@ export const KEY_POINTS: Record<string, { en: string[]; th: string[] }> = {
       'คุณควรได้รับค่าฐาน รายการมาตรการ และข้อเสนอที่ระบุผลประหยัดที่รับประกันพร้อมวิธีตรวจวัด',
     ],
   },
+  guaranteedSavings: {
+    en: [
+      'A real guarantee has a number in the contract, a measurement method and a remedy if it is missed.',
+      'The baseline is built from at least 12 months of data and agreed in writing before work starts.',
+      'IPMVP-aligned measurement adjusts for weather, production and operating hours, and savings are verified monthly.',
+      'If the verified saving is below the guaranteed 10%, Infinity CoolMaster pays the difference.',
+    ],
+    th: [
+      'การรับประกันที่แท้จริงต้องมีตัวเลขในสัญญา วิธีตรวจวัด และการชดเชยหากทำไม่ได้',
+      'ค่าฐานสร้างจากข้อมูลอย่างน้อย 12 เดือน และตกลงเป็นลายลักษณ์อักษรก่อนเริ่มงาน',
+      'การตรวจวัดตามแนวทาง IPMVP ปรับตามสภาพอากาศ การผลิต และชั่วโมงทำงาน และพิสูจน์ผลทุกเดือน',
+      'หากผลประหยัดที่พิสูจน์แล้วต่ำกว่า 10% ที่รับประกัน Infinity CoolMaster ชดเชยส่วนต่าง',
+    ],
+  },
 };

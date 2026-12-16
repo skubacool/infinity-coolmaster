@@ -38,6 +38,7 @@ import {
   isDraftPage,
   SECTOR_PAGES,
   RESOURCE_TOOL_PAGES,
+  HUB_PAGES,
 } from './pages';
 import { resolvePageContent } from '../stores/vm-screen-page';
 import { OG_IMAGE_SLUGS } from '../content/articles/og';
@@ -676,6 +677,29 @@ export const resolvePage = async (
         );
       }
       const { body, guides } = await resolvePageContent(locale, match.page);
+      if (HUB_PAGES.includes(match.page)) {
+        const url = absoluteUrl(paths.page(locale, match.page));
+        head.jsonLd.push({
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: text.h1,
+          description: text.description,
+          url,
+          inLanguage: locale,
+          isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
+          mainEntity: {
+            '@type': 'ItemList',
+            itemListOrder: 'https://schema.org/ItemListOrderAscending',
+            numberOfItems: guides.length,
+            itemListElement: guides.map((guide, index) => ({
+              '@type': 'ListItem',
+              position: index + 1,
+              name: guide.title[locale],
+              url: absoluteUrl(paths.insight(locale, guide)),
+            })),
+          },
+        });
+      }
       if (withSeed) {
         seed['page.for'] = `${locale}/${match.page}`;
         seed['page.body'] = body;

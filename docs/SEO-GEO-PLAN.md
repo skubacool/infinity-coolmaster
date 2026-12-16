@@ -11,6 +11,8 @@ GEO = being quoted/cited by AI assistants (ChatGPT, Perplexity, Claude, Gemini, 
 
 - Added 2026-12-16: team page with author profile and editorial standards (Person schema; article bylines link to it), company facts and media kit page, Cooling-as-a-Service contract checklist page, glossary terms linked inside every guide, Atom feeds (`/th/feed.xml`, `/en/feed.xml`), WebSite/AboutPage/ContactPage schema, Organization contact point and topics, real per-page sitemap `lastmod` (`scripts/lastmod-cache.json`; commit it after each deploy).
 
+- Added 2026-12-16 (batch 2): three topic hub pages (Cooling-as-a-Service, chiller efficiency, Thai tariffs and energy law) with CollectionPage/ItemList schema, a guide on what a guaranteed 10% saving means, downloadable contract checklist PDFs (Thai/English), semantic `<main>` on every page.
+
 ## B. Owner actions (cannot be done from code) — highest value first
 1. **Google Search Console**: add `infinitycoolmaster.com` as a Domain property (DNS TXT in Cloudflare), submit `/sitemap.xml`, then check Pages > Indexing weekly. Also confirm GA4 `generate_lead` is marked as a Key event.
 2. **Bing Webmaster Tools**: import from Search Console; this also feeds ChatGPT/Copilot search.

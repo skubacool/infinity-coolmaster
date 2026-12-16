@@ -8,9 +8,12 @@ const LayoutStandard = (props: PropsWithChildren) => {
   return (
     <div className="min-h-screen bg-bg-base flex flex-col justify-start items-stretch">
       <Nav />
-      <div className="min-h-80 flex-1 flex flex-col justify-start items-stretch">
+      <main
+        id="main"
+        className="min-h-80 flex-1 flex flex-col justify-start items-stretch"
+      >
         {children}
-      </div>
+      </main>
       <Footer />
     </div>
   );

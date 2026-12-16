@@ -117,10 +117,18 @@ python3 scripts/make-thumbnails.py
 If a file's size changes noticeably, update the size shown in
 `src/components/screens/screen-page/sections/engineer-downloads.tsx`.
 
+**Contract checklist PDFs** (`public/downloads/caas-contract-checklist-*.pdf`)
+are printed from the built checklist page. After editing that page's text:
+
+```bash
+npm run build && node scripts/make-checklist-pdf.cjs && npm run build
+```
+
 **Sitemap dates and feeds.** `<lastmod>` in `sitemap.xml` is a real per-page
 date: `scripts/lastmod-cache.json` stores a hash of each page's text, and a
 page's date moves to today only when its text, title or description changes.
-Commit that file after a deploy so every machine agrees. The build also writes
+Commit that file after a deploy so every machine agrees. Only the page's own
+content (`<main>`) counts, not the menus or footer. The build also writes
 an Atom feed of the guides for each language (`/th/feed.xml`, `/en/feed.xml`),
 linked from every page.
 

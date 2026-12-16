@@ -39,6 +39,8 @@ const PUBLISHED_2 = '2026-11-05';
 const PUBLISHED_3 = '2026-11-07';
 /** Published with the fourth content release. */
 const PUBLISHED_4 = '2026-11-11';
+/** Published with the fifth content release. */
+const PUBLISHED_5 = '2026-12-16';
 
 const guide = (
   id: number,
@@ -65,13 +67,15 @@ const guide = (
   excerpt: { en: EN[key].excerpt, th: TH[key].excerpt },
   details: { en: EN[key].body, th: TH[key].body },
   publishedAt:
-    id >= 1023
-      ? PUBLISHED_4
-      : id >= 1022
-        ? PUBLISHED_3
-        : id >= 1016
-          ? PUBLISHED_2
-          : PUBLISHED,
+    id >= 1029
+      ? PUBLISHED_5
+      : id >= 1023
+        ? PUBLISHED_4
+        : id >= 1022
+          ? PUBLISHED_3
+          : id >= 1016
+            ? PUBLISHED_2
+            : PUBLISHED,
   nextActivityId: extra.nextActivityId,
   relatedPages: extra.relatedPages,
 });
@@ -279,8 +283,15 @@ export const builtInGuides: Activity[] = [
   guide(1028, 'auditPrep', 'prepare-chiller-plant-energy-audit', {
     tag: tagCaas,
     type: typeGuide,
-    nextActivityId: 1001,
+    nextActivityId: 1029,
     thumbnail: 'assets/guides/checklist.svg',
     relatedPages: ['engineer-downloads', 'contact'],
+  }),
+  guide(1029, 'guaranteedSavings', 'guaranteed-energy-savings-explained', {
+    tag: tagCaas,
+    type: typeGuide,
+    nextActivityId: 1001,
+    thumbnail: 'assets/guides/contract.svg',
+    relatedPages: ['caas-contract-checklist', 'measurement-verification'],
   }),
 ];

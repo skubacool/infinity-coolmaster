@@ -52,6 +52,8 @@ export interface SiteMeta {
   furtherReading: string;
   /** Label of the strip linking the free tools to each other. */
   moreTools: string;
+  /** Heading of the guide list on topic hub pages. */
+  hubGuides: string;
   /** Footer link that reopens the cookie notice. */
   cookieSettings: string;
   /** Link text to the privacy notice under forms. */

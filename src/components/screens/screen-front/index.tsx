@@ -45,23 +45,25 @@ const ScreenFront = (): ReactElement => {
   return (
     <div className="flex flex-col justify-start items-stretch">
       <Nav />
-      <SectionSlogan />
-      {loading || (
-        <>
-          <SectionBenefits />
-          <SectionBusiness />
-          <SectionProcess />
-          <SectionSectors />
-          <SectionCalculatorTeaser />
-          <SectionProjects />
-          <SectionPartners partners={partners} />
-          <SectionImpact />
-          <SectionActivities />
-          <SectionFaq />
-          <SectionContact />
-          <Footer />
-        </>
-      )}
+      <main id="main" className="flex flex-col justify-start items-stretch">
+        <SectionSlogan />
+        {loading || (
+          <>
+            <SectionBenefits />
+            <SectionBusiness />
+            <SectionProcess />
+            <SectionSectors />
+            <SectionCalculatorTeaser />
+            <SectionProjects />
+            <SectionPartners partners={partners} />
+            <SectionImpact />
+            <SectionActivities />
+            <SectionFaq />
+            <SectionContact />
+          </>
+        )}
+      </main>
+      {loading || <Footer />}
     </div>
   );
 };

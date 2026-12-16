@@ -104,6 +104,7 @@ const sitemapEntries = [];
 // scripts/lastmod-cache.json, and the date moves to today only when that hash
 // changes. Commit the file after a deploy so every machine agrees.
 // LASTMOD_SEED=YYYY-MM-DD sets the date for pages not yet in the cache.
+// LASTMOD_REHASH=1 keeps known dates when the hashing itself has changed.
 const cachePath = path.join(root, 'scripts', 'lastmod-cache.json');
 let lastmodCache = {};
 try {
@@ -121,11 +122,9 @@ const hashPage = (page) => {
     .createHash('sha1')
     .update(
       [
-        // Site-wide navigation and footer are left out, so a menu change
-        // does not mark every page as updated.
-        page.html
-          .replace(/<header\b[\s\S]*?<\/header>/, '')
-          .replace(/<footer\b[\s\S]*?<\/footer>/, ''),
+        // Only the page's own content (<main>) counts: site-wide menus and
+        // the footer change on every page at once.
+        (page.html.match(/<main\b[\s\S]*<\/main>/) ?? [page.html])[0],
         pick(/<title[^>]*>(.*?)<\/title>/s),
         pick(/name="description" content="([^"]*)"/),
       ].join('\u0000')
@@ -167,9 +166,11 @@ for (const { path: urlPath, lastmod } of pages) {
       lastmod && /^\d{4}-\d{2}-\d{2}/.test(lastmod)
         ? lastmod.slice(0, 10)
         : null;
+    // LASTMOD_REHASH=1 keeps every known date and only records new hashes:
+    // use it once after changing what the hash covers.
     const date = !known
       ? (fromData ?? seedDate)
-      : known.hash === hash
+      : known.hash === hash || process.env.LASTMOD_REHASH === '1'
         ? known.date
         : today;
     nextCache[urlPath] = { hash, date };

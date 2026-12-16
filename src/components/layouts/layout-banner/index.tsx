@@ -14,18 +14,23 @@ const LayoutBanner = (props: PropsWithChildren<LayoutBannerProps>) => {
   return (
     <div className="min-h-screen bg-bg-base flex flex-col justify-start items-stretch">
       <Nav />
-      <div
-        className={`relative flex flex-col justify-stretch items-stretch ${
-          !isFilled
-            ? 'min-h-[420px] lg:min-h-[520px]'
-            : 'min-h-[300px] lg:min-h-[360px] max-h-[480px]'
-        }`}
+      <main
+        id="main"
+        className="flex-1 flex flex-col justify-start items-stretch"
       >
-        {banner}
-      </div>
-      <div className="flex-1 flex flex-col justify-start items-stretch">
-        {children}
-      </div>
+        <div
+          className={`relative flex flex-col justify-stretch items-stretch ${
+            !isFilled
+              ? 'min-h-[420px] lg:min-h-[520px]'
+              : 'min-h-[300px] lg:min-h-[360px] max-h-[480px]'
+          }`}
+        >
+          {banner}
+        </div>
+        <div className="flex-1 flex flex-col justify-start items-stretch">
+          {children}
+        </div>
+      </main>
       <Footer />
     </div>
   );

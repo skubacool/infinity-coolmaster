@@ -6,6 +6,7 @@ import { useVmScreen } from '../../../stores/vm-screen';
 import { useVmScreenFront } from '../../../stores/vm-screen-front';
 import {
   isDraftPage,
+  HUB_PAGES,
   RESOURCE_TOOL_PAGES,
   SECTOR_PAGES,
   siteMeta,
@@ -18,6 +19,7 @@ import EngineerDownloads from './sections/engineer-downloads';
 import FitCheck from './sections/fit-check';
 import TeamSection from './sections/team-section';
 import MediaKit from './sections/media-kit';
+import ChecklistDownload from './sections/checklist-download';
 import { useVmScreenPage } from '../../../stores/vm-screen-page';
 import ProjectGrid from '../../_commons/project-grid';
 import LayoutStandard from '../../layouts/layout-standard';
@@ -108,6 +110,9 @@ const ScreenPage = () => {
       {page === 'engineer-downloads' && <EngineerDownloads locale={locale} />}
       {page === 'team' && <TeamSection locale={locale} />}
       {page === 'company-facts' && <MediaKit locale={locale} />}
+      {page === 'caas-contract-checklist' && (
+        <ChecklistDownload locale={locale} />
+      )}
       {page === 'chiller-efficiency-check' && (
         <EfficiencyCheck locale={locale} />
       )}
@@ -150,7 +155,44 @@ const ScreenPage = () => {
         />
       )}
 
-      {guides.length > 0 && (
+      {guides.length > 0 && HUB_PAGES.includes(page) && (
+        <section className="pb-12 lg:pb-16 flex flex-col justify-start items-stretch">
+          <SafeArea>
+            <div className="max-w-[880px] gap-y-5 flex flex-col">
+              <h2 className="text-2xl lg:text-3hxl font-semibold tracking-tight text-text-main">
+                {meta.hubGuides}
+              </h2>
+              <ol className="gap-y-4 flex flex-col">
+                {guides.map((guide, index) => (
+                  <li
+                    key={guide.id}
+                    className="card-premium p-5 lg:p-6 gap-x-4 flex flex-row items-start"
+                  >
+                    <span className="mt-0.5 w-8 h-8 rounded-full bg-gradient-caas-soft flex flex-shrink-0 items-center justify-center text-sm font-semibold text-brand-green-ink">
+                      {index + 1}
+                    </span>
+                    <div className="gap-y-1.5 flex flex-col">
+                      <Link
+                        className="text-lg font-semibold text-text-main hover:text-brand-blue-ink underline-offset-4 hover:underline"
+                        to={paths.insight(locale, guide)}
+                      >
+                        {guide.title[locale]}
+                      </Link>
+                      {guide.excerpt?.[locale] && (
+                        <p className="text-sm lg:text-base leading-relaxed text-text-muted">
+                          {guide.excerpt[locale]}
+                        </p>
+                      )}
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </SafeArea>
+        </section>
+      )}
+
+      {guides.length > 0 && !HUB_PAGES.includes(page) && (
         <section className="pb-12 lg:pb-16 flex flex-col justify-start items-stretch">
           <SafeArea>
             <div className="max-w-[880px] gap-y-4 flex flex-col">

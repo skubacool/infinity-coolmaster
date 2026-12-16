@@ -42,6 +42,9 @@ export const PAGE_KEYS = [
   'caas-fit-check',
   'company-facts',
   'caas-contract-checklist',
+  'cooling-as-a-service-guide',
+  'chiller-efficiency-guide',
+  'thailand-energy-rules-guide',
 ] as const;
 
 export type PageKey = (typeof PAGE_KEYS)[number];

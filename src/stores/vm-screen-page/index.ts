@@ -9,8 +9,11 @@ import { PageBody } from '../../content/types';
 import { loadPageBody } from '../../content';
 import { GUIDES_BY_PAGE } from '../../content/articles/related';
 import { listActivities } from '../../apis/activity';
+import { HUB_PAGES } from '../../seo/pages';
 
-export type GuideLink = Pick<Activity, 'id' | 'slug' | 'title'>;
+export type GuideLink = Pick<Activity, 'id' | 'slug' | 'title'> & {
+  excerpt?: Activity['excerpt'];
+};
 
 /** Which page ("th/hotels") the body and guides below belong to. */
 const forState = seededAtom<string | null>('page.for', null);
@@ -29,7 +32,12 @@ export const resolvePageContent = async (
   const guides = (GUIDES_BY_PAGE[key] ?? [])
     .map((slug) => activities.find((a) => a.slug === slug))
     .filter((a): a is Activity => !!a)
-    .map(({ id, slug, title }) => ({ id, slug, title }));
+    .map(({ id, slug, title, excerpt }) =>
+      // Hub pages show each guide's summary; other pages only its title.
+      HUB_PAGES.includes(key)
+        ? { id, slug, title, excerpt }
+        : { id, slug, title }
+    );
   return { body, guides };
 };
 

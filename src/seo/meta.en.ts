@@ -69,6 +69,7 @@ const meta: SiteMeta = {
   linkCopied: 'Link copied',
   sourcesTitle: 'Sources',
   moreTools: 'More free tools',
+  hubGuides: 'Guides in this topic',
   cookieSettings: 'Cookie settings',
   privacyLink: 'Privacy notice',
   furtherReading: 'Further reading',
@@ -290,6 +291,33 @@ const meta: SiteMeta = {
       h1: 'Cooling-as-a-Service contract checklist',
       intro:
         'Use this checklist to compare any Cooling-as-a-Service, ESCO or chiller lease offer. Each row explains why the point matters and shows our own terms, so you can hold every provider, including us, to the same standard.',
+    },
+    'cooling-as-a-service-guide': {
+      label: 'Cooling-as-a-Service Guide',
+      title: 'Cooling-as-a-Service Guide | Infinity CoolMaster',
+      description:
+        'Everything a Thai building owner or CFO needs to know about Cooling-as-a-Service: how it works, guaranteed savings, contracts, costs and how it compares.',
+      h1: 'Cooling-as-a-Service: the complete guide',
+      intro:
+        'All our guides on Cooling-as-a-Service in one place, in reading order: what it is, how savings are guaranteed and measured, what to check in the contract, and how it compares with buying, leasing or an ESCO.',
+    },
+    'chiller-efficiency-guide': {
+      label: 'Chiller Efficiency Guide',
+      title: 'Chiller Plant Efficiency Guide | Infinity CoolMaster',
+      description:
+        'Engineering guides to chiller plant efficiency: kW/TR, delta-T, cooling towers, variable speed drives, staging, maintenance and measuring savings with IPMVP.',
+      h1: 'Chiller plant efficiency: the engineering guide',
+      intro:
+        'Practical guides for plant engineers and facility managers, from benchmarking kW/TR to fixing low delta-T, tuning cooling towers and drives, and proving savings with IPMVP.',
+    },
+    'thailand-energy-rules-guide': {
+      label: 'Thai Energy Rules & Tariffs',
+      title: 'Thai Electricity Tariffs & Energy Law | Infinity CoolMaster',
+      description:
+        'How Thailand’s TOU tariffs, the Ft charge, the energy conservation law, refrigerant phase-down and rooftop solar affect the cost of running a chiller plant.',
+      h1: 'Thai electricity tariffs and energy rules for cooling',
+      intro:
+        'The Thai tariffs, laws and international agreements that shape what a chiller plant costs to run, and what owners of large buildings and factories must do.',
     },
     team: {
       label: 'Our Team',

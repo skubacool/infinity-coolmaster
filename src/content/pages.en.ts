@@ -1229,6 +1229,44 @@ const pages: PageBodies = {
       },
     ],
   },
+  'cooling-as-a-service-guide': {
+    sections: [
+      {
+        heading: 'Cooling-as-a-Service in brief',
+        paragraphs: [
+          'Cooling-as-a-Service (CaaS) is a contract in which a provider designs, finances, installs, owns, operates and maintains a chiller plant at your site, and you pay for efficient cooling instead of buying the equipment. At Infinity CoolMaster there is no upfront investment, a minimum 10% energy saving is guaranteed in writing, savings are verified every month in line with IPMVP, and contracts typically run 5–10 years.',
+        ],
+      },
+      {
+        heading: 'Where to start',
+        bullets: [
+          'New to the idea: start with what Cooling-as-a-Service is, then how a guaranteed saving works.',
+          'Finance and procurement: read the CFO questions, the contract checklist and the comparison with leasing and ESCO contracts.',
+          'Deciding whether to replace a plant: read the signs a plant needs replacing and what drives replacement cost.',
+        ],
+      },
+    ],
+  },
+  'chiller-efficiency-guide': {
+    sections: [
+      {
+        heading: 'How to use these guides',
+        paragraphs: [
+          'Most chiller plants in Thailand use more electricity than they need to, and the cause is usually spread across the whole plant: chillers, pumps, cooling towers and controls. Start by measuring whole-plant kW/TR, then work through the guides below, roughly from the cheapest fixes to the larger investments.',
+        ],
+      },
+    ],
+  },
+  'thailand-energy-rules-guide': {
+    sections: [
+      {
+        heading: 'Why the rules matter for cooling',
+        paragraphs: [
+          'Cooling is one of the largest electricity loads in Thai factories and commercial buildings. Time-of-use tariffs and the Ft charge decide what each kilowatt-hour costs, the energy conservation law sets duties for designated factories and buildings, and the refrigerant phase-down affects how long older chillers can economically keep running.',
+        ],
+      },
+    ],
+  },
 };
 
 export default pages;

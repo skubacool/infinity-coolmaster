@@ -38,6 +38,16 @@ export const PUBLISHED_PAGES: PageKey[] = [
   'team',
   'company-facts',
   'caas-contract-checklist',
+  'cooling-as-a-service-guide',
+  'chiller-efficiency-guide',
+  'thailand-energy-rules-guide',
+];
+
+/** Topic hub pages: each lists every guide on one topic (CollectionPage). */
+export const HUB_PAGES: PageKey[] = [
+  'cooling-as-a-service-guide',
+  'chiller-efficiency-guide',
+  'thailand-energy-rules-guide',
 ];
 
 /** Explainer pages linked from the footer's resources column. */
@@ -51,6 +61,9 @@ export const RESOURCE_TOOL_PAGES: PageKey[] = [
   'carbon-calculator',
 ];
 export const RESOURCE_GUIDE_PAGES: PageKey[] = [
+  'cooling-as-a-service-guide',
+  'chiller-efficiency-guide',
+  'thailand-energy-rules-guide',
   'pricing-model',
   'caas-vs-buying-chiller',
   'chiller-replacement',
