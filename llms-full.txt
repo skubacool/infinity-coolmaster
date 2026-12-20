@@ -3,7 +3,7 @@
 Infinity CoolMaster Co., Ltd. (บริษัท อินฟินิตี คูลมาสเตอร์ จำกัด), DBD registration no. 0105566016285, registered January 2023, Bangkok, Thailand.
 Office: 444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330, Thailand. Phone: +66 82 096 6595. Email: sales@infinitycoolmaster.com.
 Business: Cooling-as-a-Service (chiller-as-a-service). Infinity CoolMaster designs, finances, installs, owns and operates chiller plants; clients pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Contracts typically run 5–10 years.
-First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong; in testing and commissioning in November 2026.
+First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.
 
 # English
 
@@ -21,7 +21,7 @@ Occupancy swings between check-in waves, events and quiet nights, while tropical
 ### How chiller-as-a-service works for hotels
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
-- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
 - You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
@@ -59,7 +59,7 @@ At the same time, an ageing chiller plant is one of a hospital’s largest utili
 ### How chiller-as-a-service works for hospitals
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
-- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
 - You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
@@ -97,7 +97,7 @@ Not every mall needs new chillers. Where the existing plant is in good condition
 ### How chiller-as-a-service works for shopping malls
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
-- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
 - You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
@@ -132,7 +132,7 @@ In a factory or cold-chain facility, cooling protects product quality and throug
 ### How chiller-as-a-service works for factories
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
-- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
 - You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
@@ -146,7 +146,7 @@ In a factory or cold-chain facility, cooling protects product quality and throug
 
 ### Plastics and packaging manufacturers
 
-In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins, is in testing and commissioning in November 2026.
+In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.
 
 - Stable mould water temperatures for consistent parts and cycle times.
 - Loads grouped by the temperature they really need, so chillers are not used where cooling-tower water will do.
@@ -178,14 +178,14 @@ Chiller-as-a-service replaces that capital bill with a service: we fund the new 
 ### How chiller-as-a-service works for office buildings
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
-- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
 - You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
 ### Why owners and REITs choose it
 
-- No capital outlay and no equipment on the balance sheet.
+- No capital outlay, and in many cases no equipment asset on the balance sheet (depending on contract terms and your auditor’s view).
 - Lower operating cost from day one, with the saving guaranteed in writing.
 - Monthly, auditable energy data that supports green-building certification and ESG reporting.
 - Tenant comfort managed by our CPMS and 24/7 monitoring center.
@@ -214,7 +214,7 @@ In a data center, cooling is the largest load after the IT equipment itself, so 
 ### How chiller-as-a-service works for data centers
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
-- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
 - You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
@@ -246,6 +246,8 @@ Cooling-as-a-Service has no upfront cost. Infinity CoolMaster funds, owns and op
 ### What you pay for
 
 With Cooling-as-a-Service you do not buy chillers. Infinity CoolMaster designs, finances, installs, owns and operates the plant. You pay a service fee for efficient cooling, and the contract is structured so that the fee is paid out of the energy savings the new plant creates.
+
+If you prefer, we also offer pricing per unit of cooling instead of a fee tied to the savings. Ask us about this option when you request an audit.
 
 Because a minimum saving is guaranteed in writing, your total cost of cooling (electricity plus service fee) is designed to be lower than what you pay today.
 
@@ -305,7 +307,7 @@ Lease and ESCO terms vary widely between providers; the table shows typical arra
 |  | Buy | Lease | ESCO contract | Cooling-as-a-Service |
 | Upfront capital | Full cost | Low or none | Varies; often shared | None |
 | Who owns the plant | You | Lessor | Usually you | Provider, for the contract term |
-| On your balance sheet | Yes | Usually yes | Usually yes | No equipment asset |
+| On your balance sheet | Yes | Usually yes | Usually yes | Often no equipment asset (depends on contract and auditor) |
 | Operation and maintenance | You | You | Varies | Provider |
 | Energy-performance risk | You | You | Shared, per contract | Provider, with a written minimum saving |
 | Savings measurement | Optional | Rare | Usually IPMVP | Monthly, IPMVP-aligned |
@@ -344,7 +346,7 @@ Older chillers lose efficiency every year, break down more often and may use ref
 ### Replace your plant without capital spending
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
-- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
 - You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
@@ -473,7 +475,7 @@ A: Request a free cooling audit. We analyse 12 months of bills and survey the pl
 ## Cooling as a service for factories in the Eastern Economic Corridor
 URL: https://infinitycoolmaster.com/en/eastern-economic-corridor/
 
-Infinity CoolMaster designs, funds, installs and operates chiller plants for factories in Rayong, Chonburi and Chachoengsao, with no upfront investment and a minimum 10% energy saving guaranteed in writing. Our first plant, for Platinum Pro Plastic in Nikhom Phatthana, Rayong, is in testing and commissioning in November 2026.
+Infinity CoolMaster designs, funds, installs and operates chiller plants for factories in Rayong, Chonburi and Chachoengsao, with no upfront investment and a minimum 10% energy saving guaranteed in writing. Our first plant, for Platinum Pro Plastic in Nikhom Phatthana, Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.
 
 ### Why the EEC
 
@@ -1896,12 +1898,12 @@ Infinity CoolMaster designs redundant chiller plants (for example N+1) with your
 URL: https://infinitycoolmaster.com/en/insights/first-cooling-as-a-service-project-commissioning/
 Published: 2026-11-03
 
-- Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, for Platinum Pro Plastic in Rayong, is in testing and commissioning in November 2026.
+- Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, for Platinum Pro Plastic in Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.
 - Infinity CoolMaster funds, owns and operates the plant; the client pays for efficient cooling with a minimum saving guaranteed in writing.
 - Savings will be measured monthly against an IPMVP-aligned baseline adjusted for production and weather.
 - Verified results will be published as a full case study once the client has approved them.
 
-Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, at a plastics factory in Nikhom Phatthana, Rayong, is in testing and commissioning in November 2026. The client is Platinum Pro Plastic (https://platinumproplastic.com/th/), a Thai plastic injection-moulding manufacturer of pallets, crates, bins and OEM/ODM parts, with its factory in Rayong. Under the contract, Infinity CoolMaster funds, installs, owns and operates the plant; the client pays for efficient cooling, with a minimum energy saving guaranteed in writing.
+Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, at a plastics factory in Nikhom Phatthana, Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027. The client is Platinum Pro Plastic (https://platinumproplastic.com/th/), a Thai plastic injection-moulding manufacturer of pallets, crates, bins and OEM/ODM parts, with its factory in Rayong. Under the contract, Infinity CoolMaster funds, installs, owns and operates the plant; the client pays for efficient cooling, with a minimum energy saving guaranteed in writing.
 
 ## What testing and commissioning means
 
@@ -1982,7 +1984,7 @@ A common source of waste is running every load from one low-temperature chilled-
 
 ## Without capital spending
 
-With Cooling-as-a-Service, Infinity CoolMaster designs, funds, installs and operates the chiller plant for the factory, and the factory pays for efficient cooling out of the savings, with a minimum saving guaranteed in writing and measured monthly. Our first project, for Platinum Pro Plastic, is in testing and commissioning in November 2026.
+With Cooling-as-a-Service, Infinity CoolMaster designs, funds, installs and operates the chiller plant for the factory, and the factory pays for efficient cooling out of the savings, with a minimum saving guaranteed in writing and measured monthly. Our first project, for Platinum Pro Plastic. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.
 
 ## The CFO’s guide to Cooling-as-a-Service
 URL: https://infinitycoolmaster.com/en/insights/cfo-guide-cooling-as-a-service/
@@ -2007,21 +2009,21 @@ Every month, the adjusted baseline is computed from actual conditions and compar
 
 # ภาษาไทย
 
-## ระบบชิลเลอร์สำหรับโรงแรมและรีสอร์ต แบบไม่ต้องลงทุน
+## ระบบชิลเลอร์สำหรับโรงแรมและรีสอร์ท แบบไม่ต้องลงทุน
 URL: https://infinitycoolmaster.com/th/hotels/
 
-Infinity CoolMaster ผู้ให้บริการชิลเลอร์แบบไม่ต้องลงทุนในกรุงเทพฯ ติดตั้งและดูแลระบบชิลเลอร์ประสิทธิภาพสูงให้โรงแรมหรือรีสอร์ตของคุณ โดยไม่ต้องจ่ายเงินลงทุน คุณจ่ายค่าความเย็นจากผลประหยัด พร้อมรับประกันผลประหยัดขั้นต่ำ 10% เป็นลายลักษณ์อักษร และตรวจวัดทุกเดือน
+Infinity CoolMaster ผู้ให้บริการชิลเลอร์แบบไม่ต้องลงทุนในกรุงเทพฯ ติดตั้งและดูแลระบบชิลเลอร์ประสิทธิภาพสูงให้โรงแรมหรือรีสอร์ทของคุณ โดยไม่ต้องจ่ายเงินลงทุน คุณจ่ายค่าความเย็นจากผลประหยัด พร้อมรับประกันผลประหยัดขั้นต่ำ 10% เป็นลายลักษณ์อักษร และตรวจวัดทุกเดือน
 
 ### ทำไมระบบทำความเย็นจึงสำคัญกับโรงแรม
 
-ในโรงแรมและรีสอร์ตในไทย ระบบชิลเลอร์ทำงานทั้งวันทั้งคืนตลอดปี และมักเป็นภาระไฟฟ้าที่ใหญ่ที่สุดของโรงแรม ทุกบาทที่สูญเปล่าจึงลด GOP โดยตรง
+ในโรงแรมและรีสอร์ทในไทย ระบบชิลเลอร์ทำงานทั้งวันทั้งคืนตลอดปี และมักเป็นภาระไฟฟ้าที่ใหญ่ที่สุดของโรงแรม ทุกบาทที่สูญเปล่าจึงลด GOP โดยตรง
 
 อัตราการเข้าพักเปลี่ยนไปตามช่วงเช็กอิน งานอีเวนต์ และคืนที่เงียบ ขณะที่ความชื้นสูงตลอดปี ระบบเดิมมักมีขนาดใหญ่เกินและตั้งค่าคงที่ จึงสิ้นเปลืองพลังงานกับพื้นที่ที่ไม่มีคนใช้
 
 ### บริการชิลเลอร์แบบไม่ต้องลงทุนสำหรับโรงแรม
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
-- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา อุปกรณ์จึงไม่อยู่ในงบดุลของคุณ
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
 - คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
@@ -2059,7 +2061,7 @@ URL: https://infinitycoolmaster.com/th/hospitals/
 ### บริการชิลเลอร์แบบไม่ต้องลงทุนสำหรับโรงพยาบาล
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
-- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา อุปกรณ์จึงไม่อยู่ในงบดุลของคุณ
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
 - คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
@@ -2097,7 +2099,7 @@ URL: https://infinitycoolmaster.com/th/shopping-malls/
 ### บริการระบบทำความเย็นแบบไม่ต้องลงทุนสำหรับห้าง
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
-- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา อุปกรณ์จึงไม่อยู่ในงบดุลของคุณ
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
 - คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
@@ -2132,7 +2134,7 @@ URL: https://infinitycoolmaster.com/th/factories/
 ### บริการระบบทำความเย็นแบบไม่ต้องลงทุนสำหรับโรงงาน
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
-- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา อุปกรณ์จึงไม่อยู่ในงบดุลของคุณ
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
 - คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
@@ -2146,7 +2148,7 @@ URL: https://infinitycoolmaster.com/th/factories/
 
 ### ผู้ผลิตชิ้นงานพลาสติกและบรรจุภัณฑ์
 
-ในงานฉีดพลาสติก เป่าขึ้นรูป และอัดรีด น้ำเย็นใช้หล่อเย็นแม่พิมพ์และเครื่องจักร ระบบทำความเย็นจึงกำหนดทั้งรอบการผลิต คุณภาพชิ้นงาน และค่าไฟ ระบบ Cooling-as-a-Service แห่งแรกของเราสำหรับ บริษัท แพลตตินั่ม โปร พลาสติก จำกัด ผู้ผลิตพาเลท ลังพลาสติก และถังขยะด้วยการฉีดขึ้นรูป อยู่ระหว่างทดสอบและเดินระบบในเดือนพฤศจิกายน 2569
+ในงานฉีดพลาสติก เป่าขึ้นรูป และอัดรีด น้ำเย็นใช้หล่อเย็นแม่พิมพ์และเครื่องจักร ระบบทำความเย็นจึงกำหนดทั้งรอบการผลิต คุณภาพชิ้นงาน และค่าไฟ ระบบ Cooling-as-a-Service แห่งแรกของเราสำหรับ บริษัท แพลตตินั่ม โปร พลาสติก จำกัด ผู้ผลิตพาเลท ลังพลาสติก และถังขยะด้วยการฉีดขึ้นรูป อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570
 
 - อุณหภูมิน้ำหล่อเย็นแม่พิมพ์คงที่ ชิ้นงานและรอบการผลิตสม่ำเสมอ
 - จัดกลุ่มภาระตามอุณหภูมิที่ต้องการจริง ไม่ใช้ชิลเลอร์ในจุดที่น้ำจากคูลลิ่งทาวเวอร์ใช้ได้
@@ -2178,14 +2180,14 @@ URL: https://infinitycoolmaster.com/th/office-buildings/
 ### บริการชิลเลอร์แบบไม่ต้องลงทุนสำหรับอาคารสำนักงาน
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
-- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา อุปกรณ์จึงไม่อยู่ในงบดุลของคุณ
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
 - คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
 ### ทำไมเจ้าของอาคารและกองทรัสต์จึงเลือกบริการนี้
 
-- ไม่ต้องใช้เงินลงทุน และไม่มีอุปกรณ์ในงบดุล
+- ไม่ต้องใช้เงินลงทุน และในหลายกรณีไม่ต้องบันทึกอุปกรณ์เป็นสินทรัพย์ในงบดุล (ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี)
 - ต้นทุนดำเนินงานลดลงตั้งแต่วันแรก พร้อมรับประกันผลประหยัดเป็นลายลักษณ์อักษร
 - ข้อมูลพลังงานรายเดือนที่ตรวจสอบได้ ใช้ประกอบการขอรับรองอาคารเขียวและรายงาน ESG
 - ความสบายของผู้เช่าดูแลโดยระบบ CPMS และศูนย์เฝ้าระวังตลอด 24 ชั่วโมง
@@ -2214,7 +2216,7 @@ URL: https://infinitycoolmaster.com/th/data-centers/
 ### บริการระบบทำความเย็นแบบไม่ต้องลงทุนสำหรับดาต้าเซ็นเตอร์
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
-- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา อุปกรณ์จึงไม่อยู่ในงบดุลของคุณ
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
 - คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
@@ -2246,6 +2248,8 @@ Cooling-as-a-Service ไม่มีเงินลงทุนล่วงห�
 ### คุณจ่ายค่าอะไร
 
 ในรูปแบบ Cooling-as-a-Service คุณไม่ต้องซื้อชิลเลอร์ Infinity CoolMaster เป็นผู้ออกแบบ ลงทุน ติดตั้ง เป็นเจ้าของ และดูแลระบบ คุณจ่ายค่าบริการความเย็นประสิทธิภาพสูง โดยสัญญาออกแบบให้ค่าบริการจ่ายจากผลประหยัดพลังงานที่ระบบใหม่สร้างขึ้น
+
+หากต้องการ เรายังมีรูปแบบคิดค่าบริการตามปริมาณความเย็นที่ใช้ (ต่อหน่วยความเย็น) ให้เลือกแทนการคิดจากผลประหยัด สอบถามทีมงานได้เมื่อขอรับการประเมิน
 
 เพราะผลประหยัดขั้นต่ำรับประกันเป็นลายลักษณ์อักษร ต้นทุนความเย็นรวมของคุณ (ค่าไฟบวกค่าบริการ) จึงออกแบบให้ต่ำกว่าที่จ่ายอยู่ในวันนี้
 
@@ -2305,7 +2309,7 @@ URL: https://infinitycoolmaster.com/th/caas-vs-buying-chiller/
 |  | ซื้อ | เช่า | สัญญา ESCO | Cooling-as-a-Service |
 | เงินลงทุนล่วงหน้า | เต็มจำนวน | น้อยหรือไม่มี | แตกต่างกัน มักร่วมลงทุน | ไม่มี |
 | กรรมสิทธิ์ระบบ | คุณ | ผู้ให้เช่า | ส่วนใหญ่เป็นของคุณ | ผู้ให้บริการ ตลอดอายุสัญญา |
-| อยู่ในงบดุลของคุณ | ใช่ | ส่วนใหญ่ใช่ | ส่วนใหญ่ใช่ | ไม่มีอุปกรณ์ในงบดุล |
+| อยู่ในงบดุลของคุณ | ใช่ | ส่วนใหญ่ใช่ | ส่วนใหญ่ใช่ | ในหลายกรณีไม่มีอุปกรณ์ในงบดุล (ขึ้นกับสัญญาและผู้สอบบัญชี) |
 | การดูแลและบำรุงรักษา | คุณ | คุณ | แตกต่างกัน | ผู้ให้บริการ |
 | ความเสี่ยงด้านผลประหยัด | คุณ | คุณ | แบ่งกันตามสัญญา | ผู้ให้บริการ พร้อมผลประหยัดขั้นต่ำในสัญญา |
 | การตรวจวัดผลประหยัด | ไม่บังคับ | น้อยมาก | มักใช้ IPMVP | ทุกเดือน ตามแนวทาง IPMVP |
@@ -2344,7 +2348,7 @@ URL: https://infinitycoolmaster.com/th/chiller-replacement/
 ### เปลี่ยนระบบโดยไม่ต้องใช้งบลงทุน
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
-- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา อุปกรณ์จึงไม่อยู่ในงบดุลของคุณ
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
 - คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
@@ -2473,7 +2477,7 @@ A: ขอรับการตรวจประเมินระบบทำ�
 ## ระบบทำความเย็นแบบไม่ต้องลงทุนสำหรับโรงงานในเขตระเบียงเศรษฐกิจพิเศษภาคตะวันออก (EEC)
 URL: https://infinitycoolmaster.com/th/eastern-economic-corridor/
 
-Infinity CoolMaster ออกแบบ ลงทุน ติดตั้ง และดูแลระบบชิลเลอร์ให้โรงงานในระยอง ชลบุรี และฉะเชิงเทรา โดยไม่ต้องลงทุนล่วงหน้า พร้อมรับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษร โครงการแรกของเราสำหรับแพลตตินั่ม โปร พลาสติก อำเภอนิคมพัฒนา จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบในเดือนพฤศจิกายน 2569
+Infinity CoolMaster ออกแบบ ลงทุน ติดตั้ง และดูแลระบบชิลเลอร์ให้โรงงานในระยอง ชลบุรี และฉะเชิงเทรา โดยไม่ต้องลงทุนล่วงหน้า พร้อมรับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษร โครงการแรกของเราสำหรับแพลตตินั่ม โปร พลาสติก อำเภอนิคมพัฒนา จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570
 
 ### ทำไมต้อง EEC
 
@@ -3270,7 +3274,7 @@ Cooling-as-a-Service (CaaS) หรือบริการชิลเลอร�
 
 CaaS เหมาะกับอาคารที่มีระบบน้ำเย็นส่วนกลางและใช้ความเย็นมากอย่างต่อเนื่อง:
 
-- โรงแรมและรีสอร์ต ที่ระบบทำความเย็นทำงานทั้งปี และผลประหยัดเพิ่ม GOP โดยตรง
+- โรงแรมและรีสอร์ท ที่ระบบทำความเย็นทำงานทั้งปี และผลประหยัดเพิ่ม GOP โดยตรง
 - โรงพยาบาล ที่ต้องการความเย็นตลอด 24 ชั่วโมง และต้องการใช้งบลงทุนกับเครื่องมือแพทย์
 - ห้างสรรพสินค้า ที่ระบบทำความเย็นเป็นต้นทุนที่ควบคุมได้มากที่สุด
 - โรงงานและคลังสินค้าห้องเย็น ที่ทั้งความเชื่อถือได้และเป้าหมายการใช้พลังงานสำคัญ
@@ -3803,7 +3807,7 @@ PUE เท่ากับ 1.0 หมายถึงพลังงานทุ�
 
 Infinity CoolMaster ออกแบบ ลงทุน ติดตั้ง และดูแลระบบทำความเย็นประสิทธิภาพสูงพร้อมระบบสำรอง โดยไม่ต้องลงทุนล่วงหน้า การปรับระบบเริ่มจากโหมดเงา ข้อมูลพลังงานตรวจสอบทุกเดือนและใช้รายงานค่า PUE ได้ และรับประกันผลประหยัดขั้นต่ำ 10% เป็นลายลักษณ์อักษร
 
-## โรงแรมและรีสอร์ตลดค่าไฟระบบทำความเย็นได้อย่างไร โดยแขกยังสบาย
+## โรงแรมและรีสอร์ทลดค่าไฟระบบทำความเย็นได้อย่างไร โดยแขกยังสบาย
 URL: https://infinitycoolmaster.com/th/insights/hotel-resort-cooling-cost-reduction/
 Published: 2026-11-03
 
@@ -3812,7 +3816,7 @@ Published: 2026-11-03
 - ระบบปรับรอบ การปรับทั้งระบบร่วมกัน และการนำความร้อนกลับมาผลิตน้ำร้อน คือการประหยัดหลักระดับระบบ
 - ถือความสบายของแขกเป็นขอบเขตที่ห้ามข้าม และวัดผลประหยัดเทียบกับ Baseline ที่ปรับตามการเข้าพักและสภาพอากาศ
 
-สำหรับโรงแรมและรีสอร์ตในไทย ระบบปรับอากาศทำงานทุกวันตลอดปี และระบบชิลเลอร์มักเป็นภาระไฟฟ้าที่ใหญ่ที่สุด ทุกบาทที่ประหยัดได้เพิ่ม GOP โดยตรง ความท้าทายคือประหยัดโดยแขกไม่รู้สึกถึงความเปลี่ยนแปลง
+สำหรับโรงแรมและรีสอร์ทในไทย ระบบปรับอากาศทำงานทุกวันตลอดปี และระบบชิลเลอร์มักเป็นภาระไฟฟ้าที่ใหญ่ที่สุด ทุกบาทที่ประหยัดได้เพิ่ม GOP โดยตรง ความท้าทายคือประหยัดโดยแขกไม่รู้สึกถึงความเปลี่ยนแปลง
 
 ## ทำไมระบบทำความเย็นของโรงแรมจึงสิ้นเปลือง
 
@@ -3896,12 +3900,12 @@ Infinity CoolMaster ออกแบบระบบชิลเลอร์พร
 URL: https://infinitycoolmaster.com/th/insights/first-cooling-as-a-service-project-commissioning/
 Published: 2026-11-03
 
-- ระบบชิลเลอร์แบบ Cooling-as-a-Service แห่งแรกของ Infinity CoolMaster สำหรับแพลตตินั่ม โปร พลาสติก จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบในเดือนพฤศจิกายน 2569
+- ระบบชิลเลอร์แบบ Cooling-as-a-Service แห่งแรกของ Infinity CoolMaster สำหรับแพลตตินั่ม โปร พลาสติก จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570
 - Infinity CoolMaster เป็นผู้ลงทุน เป็นเจ้าของ และดูแลระบบ ลูกค้าจ่ายค่าความเย็นพร้อมการรับประกันผลประหยัดขั้นต่ำเป็นลายลักษณ์อักษร
 - ผลประหยัดจะตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP ที่ปรับตามการผลิตและสภาพอากาศ
 - ผลที่ตรวจวัดแล้วจะเผยแพร่เป็นกรณีศึกษาฉบับเต็มเมื่อลูกค้าอนุมัติ
 
-ระบบชิลเลอร์แบบ Cooling-as-a-Service แห่งแรกของ Infinity CoolMaster ที่โรงงานพลาสติกในอำเภอนิคมพัฒนา จังหวัดระยอง อยู่ระหว่างการทดสอบและเดินระบบ (Testing & Commissioning) ในเดือนพฤศจิกายน 2569 ลูกค้าคือ แพลตตินั่ม โปร พลาสติก (https://platinumproplastic.com/th/) ผู้ผลิตชิ้นงานพลาสติกฉีดขึ้นรูปของไทย ทั้งพาเลท ลังพลาสติก ถังขยะ และงาน OEM/ODM มีโรงงานที่จังหวัดระยอง ภายใต้สัญญานี้ Infinity CoolMaster เป็นผู้ลงทุน ติดตั้ง เป็นเจ้าของ และดูแลระบบ ลูกค้าจ่ายค่าความเย็นประสิทธิภาพสูง พร้อมการรับประกันผลประหยัดพลังงานขั้นต่ำเป็นลายลักษณ์อักษร
+ระบบชิลเลอร์แบบ Cooling-as-a-Service แห่งแรกของ Infinity CoolMaster ที่โรงงานพลาสติกในอำเภอนิคมพัฒนา จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570 ลูกค้าคือ แพลตตินั่ม โปร พลาสติก (https://platinumproplastic.com/th/) ผู้ผลิตชิ้นงานพลาสติกฉีดขึ้นรูปของไทย ทั้งพาเลท ลังพลาสติก ถังขยะ และงาน OEM/ODM มีโรงงานที่จังหวัดระยอง ภายใต้สัญญานี้ Infinity CoolMaster เป็นผู้ลงทุน ติดตั้ง เป็นเจ้าของ และดูแลระบบ ลูกค้าจ่ายค่าความเย็นประสิทธิภาพสูง พร้อมการรับประกันผลประหยัดพลังงานขั้นต่ำเป็นลายลักษณ์อักษร
 
 ## การทดสอบและเดินระบบคืออะไร
 
@@ -3982,7 +3986,7 @@ Published: 2026-11-03
 
 ## โดยไม่ต้องใช้งบลงทุน
 
-ด้วย Cooling-as-a-Service Infinity CoolMaster ออกแบบ ลงทุน ติดตั้ง และดูแลระบบชิลเลอร์ให้โรงงาน โรงงานจ่ายค่าความเย็นจากผลประหยัด พร้อมการรับประกันผลประหยัดขั้นต่ำเป็นลายลักษณ์อักษรและตรวจวัดทุกเดือน โครงการแรกของเราสำหรับ แพลตตินั่ม โปร พลาสติก อยู่ระหว่างทดสอบและเดินระบบในเดือนพฤศจิกายน 2569
+ด้วย Cooling-as-a-Service Infinity CoolMaster ออกแบบ ลงทุน ติดตั้ง และดูแลระบบชิลเลอร์ให้โรงงาน โรงงานจ่ายค่าความเย็นจากผลประหยัด พร้อมการรับประกันผลประหยัดขั้นต่ำเป็นลายลักษณ์อักษรและตรวจวัดทุกเดือน โครงการแรกของเราสำหรับ แพลตตินั่ม โปร พลาสติก อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570
 
 ## คู่มือ Cooling-as-a-Service สำหรับ CFO
 URL: https://infinitycoolmaster.com/th/insights/cfo-guide-cooling-as-a-service/
