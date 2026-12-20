@@ -139,6 +139,7 @@ export interface LeadRow {
   contact_person: string;
   email: string;
   phone: string;
+  line_id?: string;
   current_bill: string;
   industry: string;
   status: string;

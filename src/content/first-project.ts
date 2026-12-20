@@ -27,7 +27,37 @@ export const FIRST_PROJECT = {
     th: 'ผู้ผลิตชิ้นงานพลาสติกในประเทศไทย',
   },
   status: { en: 'testing and commissioning', th: 'ทดสอบและเดินระบบ' },
-  month: { en: 'November 2026', th: 'พฤศจิกายน 2569' },
+  /**
+   * The one status sentence used everywhere (home, Case Studies, About, the
+   * project article, page descriptions, llms.txt). Update it here when the
+   * project moves on.
+   */
+  statusLine: {
+    en: 'Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.',
+    th: 'อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570',
+  },
+  /**
+   * Fill this in once the first monthly M&V report is signed off, and a
+   * "verified savings" line appears next to the status on every page that
+   * shows it. Leave null until then: no figure is published without a report.
+   *   verifiedSavings: { month: { en: 'February 2027', th: 'กุมภาพันธ์ 2570' }, percent: 12.4, kwh: 85000 }
+   */
+  verifiedSavings: null as null | {
+    month: { en: string; th: string };
+    percent: number;
+    kwh: number;
+  },
+};
+
+/** Status sentence plus, once available, the verified-savings figure. */
+export const projectStatusText = (locale: Locale): string => {
+  const v = FIRST_PROJECT.verifiedSavings;
+  const status = FIRST_PROJECT.statusLine[locale];
+  if (!v) return status;
+  const kwh = v.kwh.toLocaleString('en-US');
+  return locale === 'th'
+    ? `${status} ผลประหยัดที่ตรวจวัดแล้ว: ประหยัดพลังงาน ${v.percent}% (${kwh} kWh) ในเดือน${v.month.th}`
+    : `${status} Verified savings: ${v.percent}% energy saved (${kwh} kWh) in ${v.month.en}.`;
 };
 
 /** How the client is referred to in running text, per the consent switch. */

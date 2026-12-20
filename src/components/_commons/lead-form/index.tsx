@@ -25,11 +25,38 @@ export interface LeadFormProps {
 
 type SubmitState = 'idle' | 'submitting' | 'success' | 'error';
 
-const BILL_RANGES = [
-  '< 500,000 THB / month',
-  '500,000 – 1,000,000 THB / month',
-  '1,000,000 – 5,000,000 THB / month',
-  '> 5,000,000 THB / month',
+// `value` is what gets stored (always the English band, so the estimator
+// prefill and the leads inbox stay consistent); `label` is what the visitor
+// reads in their own language.
+const BILL_RANGES: { value: string; label: Record<Locale, string> }[] = [
+  {
+    value: '< 500,000 THB / month',
+    label: {
+      en: '< 500,000 THB / month',
+      th: 'ต่ำกว่า 500,000 บาท/เดือน',
+    },
+  },
+  {
+    value: '500,000 – 1,000,000 THB / month',
+    label: {
+      en: '500,000 – 1,000,000 THB / month',
+      th: '500,000 – 1,000,000 บาท/เดือน',
+    },
+  },
+  {
+    value: '1,000,000 – 5,000,000 THB / month',
+    label: {
+      en: '1,000,000 – 5,000,000 THB / month',
+      th: '1,000,000 – 5,000,000 บาท/เดือน',
+    },
+  },
+  {
+    value: '> 5,000,000 THB / month',
+    label: {
+      en: '> 5,000,000 THB / month',
+      th: 'มากกว่า 5,000,000 บาท/เดือน',
+    },
+  },
 ];
 
 const inputClass =
@@ -44,6 +71,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
   const [contactPerson, setContactPerson] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
+  const [lineId, setLineId] = useState('');
   // Pre-filled when the visitor came from the savings estimator.
   const prefill = getLeadPrefill();
   const [currentBill, setCurrentBill] = useState(() =>
@@ -85,6 +113,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
           contact_person: contactPerson.trim(),
           email: email.trim(),
           phone: phone.trim(),
+          line_id: lineId.trim(),
           current_bill: currentBill,
           industry,
           website,
@@ -102,6 +131,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
       contactPerson,
       email,
       phone,
+      lineId,
       currentBill,
       industry,
       website,
@@ -198,6 +228,20 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
         </label>
         <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
           <span className="text-sm font-medium text-text-muted">
+            {t('form.line-id')}
+          </span>
+          <input
+            className={inputClass}
+            type="text"
+            name="line_id"
+            value={lineId}
+            onChange={(e) => setLineId(e.target.value)}
+            maxLength={100}
+            autoComplete="off"
+          />
+        </label>
+        <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
+          <span className="text-sm font-medium text-text-muted">
             {t('form.current-bill')}
           </span>
           <select
@@ -210,8 +254,8 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
               {t('form.select-placeholder')}
             </option>
             {BILL_RANGES.map((range) => (
-              <option key={range} value={range}>
-                {range}
+              <option key={range.value} value={range.value}>
+                {range.label[locale]}
               </option>
             ))}
           </select>

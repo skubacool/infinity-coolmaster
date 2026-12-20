@@ -294,6 +294,7 @@ const postLead = async (request: Request, env: Env): Promise<Response> => {
     contact_person: textField(body.contact_person, 'Contact person', 200, true),
     email: textField(body.email, 'Email', 254, true),
     phone: textField(body.phone, 'Phone', 50, false),
+    line_id: textField(body.line_id, 'LINE ID', 100, false),
     current_bill: textField(body.current_bill, 'Monthly bill', 100, false),
     industry: textField(body.industry, 'Industry', 100, true),
   };
@@ -313,13 +314,14 @@ const postLead = async (request: Request, env: Env): Promise<Response> => {
   }
 
   await env.DB.prepare(
-    "INSERT INTO leads (company_name, contact_person, email, phone, current_bill, industry, status) VALUES (?, ?, ?, ?, ?, ?, 'new')"
+    "INSERT INTO leads (company_name, contact_person, email, phone, line_id, current_bill, industry, status) VALUES (?, ?, ?, ?, ?, ?, ?, 'new')"
   )
     .bind(
       lead.company_name,
       lead.contact_person,
       lead.email,
       lead.phone,
+      lead.line_id,
       lead.current_bill,
       lead.industry
     )
@@ -461,7 +463,7 @@ const upload = async (
 
 const listLeads = async (env: Env): Promise<Response> => {
   const { results } = await env.DB.prepare(
-    'SELECT id, company_name, contact_person, email, phone, current_bill, industry, status, created_at FROM leads ORDER BY id DESC LIMIT 1000'
+    'SELECT id, company_name, contact_person, email, phone, line_id, current_bill, industry, status, created_at FROM leads ORDER BY id DESC LIMIT 1000'
   ).all();
   return json(results);
 };

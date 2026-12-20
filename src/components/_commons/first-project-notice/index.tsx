@@ -4,7 +4,10 @@ import { Locale } from '../../../models/_commons/localized';
 import { paths } from '../../../config/routes';
 import { siteMeta } from '../../../seo/pages';
 import Icon from '../icon';
-import { firstProjectClient } from '../../../content/first-project';
+import {
+  firstProjectClient,
+  projectStatusText,
+} from '../../../content/first-project';
 
 export interface FirstProjectNoticeProps {
   locale: Locale;
@@ -29,7 +32,9 @@ const FirstProjectNotice = (props: FirstProjectNoticeProps) => {
         {meta.firstProjectTitle}
       </h3>
       <p className="text-base lg:text-lg text-text-muted">
-        {meta.firstProjectText.replace('{client}', firstProjectClient(locale))}
+        {meta.firstProjectText
+          .replace('{client}', firstProjectClient(locale))
+          .replace('{status}', projectStatusText(locale))}
       </p>
       <div className="gap-x-6 gap-y-2 flex flex-col sm:flex-row">
         <Link

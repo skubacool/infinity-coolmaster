@@ -1,4 +1,5 @@
 import { SiteMeta } from './types';
+import { FIRST_PROJECT } from '../content/first-project';
 
 /**
  * English titles, descriptions and page copy. Edit here; every page's
@@ -10,7 +11,7 @@ const meta: SiteMeta = {
   home: {
     title: 'Chiller as a Service in Thailand | Infinity CoolMaster',
     description:
-      'We install and own a high-efficiency chiller plant at your building with zero CapEx. You pay per unit of cooling, with IPMVP-verified savings. Book a free audit.',
+      'We install and own a high-efficiency chiller plant at your building with zero CapEx. You pay our service fee from the energy savings it delivers, or per unit of cooling if you prefer, with savings measured to IPMVP. Book a free audit.',
   },
   about: {
     label: 'About',
@@ -56,7 +57,7 @@ const meta: SiteMeta = {
   firstProjectKicker: 'Project status',
   firstProjectTitle: 'Our first project is in testing and commissioning',
   firstProjectText:
-    'Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, for {client} in Rayong, is in testing and commissioning in November 2026. Once it is running, its savings will be measured every month against an IPMVP-aligned baseline, and we will publish the verified results here.',
+    'Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, for {client} in Rayong, {status} Once it is running, its savings will be measured every month against an IPMVP-aligned baseline, and we will publish the verified results here.',
   firstProjectLink: 'How we measure and verify savings',
   firstProjectUpdateLink: 'Read the project update',
   faqTitle: 'Frequently asked questions',
@@ -88,7 +89,7 @@ const meta: SiteMeta = {
       label: 'Hotels & Resorts',
       title: 'Hotel Chiller as a Service, Thailand | Infinity CoolMaster',
       description:
-        'Chiller-as-a-service for hotels and resorts in Thailand: a new, efficient cooling plant with zero CapEx, paid per unit of cooling. Request a free audit today.',
+        'Chiller-as-a-service for hotels and resorts in Thailand: a new, efficient cooling plant with zero CapEx, paid from the energy savings. Request a free audit today.',
       h1: 'Chiller as a service for hotels and resorts',
       intro:
         'Infinity CoolMaster, a chiller-as-a-service provider in Bangkok, installs and operates a high-efficiency chiller plant at your hotel or resort with no upfront cost. You pay for efficient cooling out of the savings, with a minimum 10% energy saving guaranteed in writing and verified every month.',
@@ -115,7 +116,7 @@ const meta: SiteMeta = {
       label: 'Factories',
       title: 'Factory & Industrial Cooling Service | Infinity CoolMaster',
       description:
-        'Process and comfort cooling for Thai factories as a service: we fund, install and operate the chiller plant, you pay per unit of cooling. Request an audit.',
+        'Process and comfort cooling for Thai factories as a service: we fund, install and operate the chiller plant, you pay our service fee from the energy savings. Request an audit.',
       h1: 'Cooling as a service for factories',
       intro:
         'We fund, install and operate the chiller plant for your factory or cold-chain facility, and you pay for efficient cooling out of the savings. Reliability comes first, and a minimum 10% energy saving is guaranteed in writing.',
@@ -124,7 +125,7 @@ const meta: SiteMeta = {
       label: 'Office Buildings',
       title: 'Office Building Chiller as a Service | Infinity CoolMaster',
       description:
-        'Replace an ageing office-tower chiller plant with zero CapEx. We own and run the new plant, you pay per unit of cooling with savings verified to IPMVP.',
+        'Replace an ageing office-tower chiller plant with zero CapEx. We own and run the new plant, you pay our service fee from the savings, measured to IPMVP.',
       h1: 'Chiller as a service for office buildings',
       intro:
         'Replace an ageing office-building chiller plant without capital spending. Infinity CoolMaster funds, owns and operates the new plant for a 5–10 year contract, you pay for cooling out of the savings, and a minimum 10% saving is guaranteed in writing.',
@@ -140,9 +141,9 @@ const meta: SiteMeta = {
     },
     'pricing-model': {
       label: 'How Pricing Works',
-      title: 'Pay-per-Use Cooling Pricing Explained | Infinity CoolMaster',
+      title: 'Pay From Savings: Cooling Pricing Explained | Infinity CoolMaster',
       description:
-        'How chiller-as-a-service pricing works: no upfront cost, a rate per unit of cooling, and a worked example in Thai baht. See what a contract looks like.',
+        'How chiller-as-a-service pricing works: no upfront cost, a service fee paid from the energy savings (or priced per unit of cooling, if you prefer), and a worked example in Thai baht. See what a contract looks like.',
       h1: 'How cooling-as-a-service pricing works',
       intro:
         'Cooling-as-a-Service has no upfront cost. Infinity CoolMaster funds, owns and operates the chiller plant; you pay a service fee for efficient cooling that is covered by the energy savings, with a minimum 10% saving guaranteed in writing.',
@@ -217,7 +218,7 @@ const meta: SiteMeta = {
         'Chiller-as-a-service for factories in Rayong, Chonburi and Chachoengsao: we fund, install and run the plant, you pay from the savings. First project in Rayong.',
       h1: 'Cooling as a service for factories in the Eastern Economic Corridor',
       intro:
-        'Infinity CoolMaster designs, funds, installs and operates chiller plants for factories in Rayong, Chonburi and Chachoengsao, with no upfront investment and a minimum 10% energy saving guaranteed in writing. Our first plant, for Platinum Pro Plastic in Nikhom Phatthana, Rayong, is in testing and commissioning in November 2026.',
+        'Infinity CoolMaster designs, funds, installs and operates chiller plants for factories in Rayong, Chonburi and Chachoengsao, with no upfront investment and a minimum 10% energy saving guaranteed in writing. Our first plant, for Platinum Pro Plastic in Nikhom Phatthana, Rayong. ' + FIRST_PROJECT.statusLine.en,
     },
     'cooling-contract-calculator': {
       label: 'CaaS or Lease Calculator',

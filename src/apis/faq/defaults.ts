@@ -7,8 +7,8 @@ const faqs: Faq[] = [
     seq: 1,
     question: { en: 'Who owns the equipment?', th: 'ใครเป็นเจ้าของอุปกรณ์?' },
     answer: {
-      en: 'Infinity CoolMaster owns, insures and maintains the plant for the full contract term — it never sits on your balance sheet. At the end of the contract you can renew, or take ownership under agreed transfer terms.',
-      th: 'Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาระบบตลอดอายุสัญญา — ไม่อยู่ในงบดุลของคุณ เมื่อครบสัญญาสามารถต่ออายุ หรือรับโอนกรรมสิทธิ์ตามเงื่อนไขที่ตกลงกัน',
+      en: 'Infinity CoolMaster owns, insures and maintains the plant for the full contract term. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16. At the end of the contract you can renew, or take ownership under agreed transfer terms.',
+      th: 'Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาระบบตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16) เมื่อครบสัญญาสามารถต่ออายุ หรือรับโอนกรรมสิทธิ์ตามเงื่อนไขที่ตกลงกัน',
     },
   },
   {

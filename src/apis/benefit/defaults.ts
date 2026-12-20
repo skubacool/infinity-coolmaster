@@ -7,8 +7,8 @@ const benefits: Benefit[] = [
     icon: 'zero-capex',
     title: { en: 'Zero CapEx', th: 'ไม่ต้องลงทุน' },
     excerpt: {
-      en: 'No upfront investment. We fund, build and own the plant — you simply pay for efficient cooling.',
-      th: 'ไม่มีเงินลงทุนเริ่มต้น เราเป็นผู้ลงทุน ติดตั้ง และเป็นเจ้าของระบบ คุณจ่ายเฉพาะความเย็นที่มีประสิทธิภาพ',
+      en: 'No upfront investment. We fund, build and own the plant — you pay our service fee from the savings it actually delivers.',
+      th: 'ไม่มีเงินลงทุนเริ่มต้น เราเป็นผู้ลงทุน ติดตั้ง และเป็นเจ้าของระบบ คุณจ่ายค่าบริการจากผลประหยัดที่เกิดขึ้นจริง',
     },
   },
   {

@@ -6,8 +6,8 @@ const client = firstProjectClient('en');
 export const en3 = {
   firstProject: {
     title: 'Our first Cooling-as-a-Service plant enters commissioning',
-    excerpt: `Infinity CoolMaster’s first chiller-as-a-service plant, for ${client}, is in testing and commissioning in November 2026. What is being installed, how savings will be measured, and what comes next.`,
-    body: `Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, at a plastics factory in Nikhom Phatthana, Rayong, is in testing and commissioning in November 2026. The client is <a href="${FIRST_PROJECT.clientUrl}" rel="noopener">${client}</a>, ${FIRST_PROJECT.clientDescription.en}. Under the contract, Infinity CoolMaster funds, installs, owns and operates the plant; the client pays for efficient cooling, with a minimum energy saving guaranteed in writing.
+    excerpt: `Infinity CoolMaster’s first chiller-as-a-service plant, for ${client}. ${FIRST_PROJECT.statusLine.en} What is being installed, how savings will be measured, and what comes next.`,
+    body: `Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, at a plastics factory in Nikhom Phatthana, Rayong. ${FIRST_PROJECT.statusLine.en} The client is <a href="${FIRST_PROJECT.clientUrl}" rel="noopener">${client}</a>, ${FIRST_PROJECT.clientDescription.en}. Under the contract, Infinity CoolMaster funds, installs, owns and operates the plant; the client pays for efficient cooling, with a minimum energy saving guaranteed in writing.
 
 ## What testing and commissioning means
 
@@ -85,6 +85,6 @@ A common source of waste is running every load from one low-temperature chilled-
 
 ## Without capital spending
 
-With Cooling-as-a-Service, Infinity CoolMaster designs, funds, installs and operates the chiller plant for the factory, and the factory pays for efficient cooling out of the savings, with a minimum saving guaranteed in writing and measured monthly. Our first project, for ${client}, is in testing and commissioning in November 2026.`,
+With Cooling-as-a-Service, Infinity CoolMaster designs, funds, installs and operates the chiller plant for the factory, and the factory pays for efficient cooling out of the savings, with a minimum saving guaranteed in writing and measured monthly. Our first project, for ${client}. ${FIRST_PROJECT.statusLine.en}`,
   },
 };

@@ -22,6 +22,7 @@ CREATE TABLE IF NOT EXISTS leads (
   contact_person TEXT NOT NULL,
   email          TEXT NOT NULL,
   phone          TEXT NOT NULL DEFAULT '',
+  line_id        TEXT NOT NULL DEFAULT '', -- optional; added by migrations/0002-lead-line-id.sql
   current_bill   TEXT NOT NULL DEFAULT '',
   industry       TEXT NOT NULL,
   status         TEXT NOT NULL DEFAULT 'new', -- new | contacted | qualified | won | lost

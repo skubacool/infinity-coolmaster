@@ -4,6 +4,8 @@ export interface LeadPayload {
   contact_person: string;
   email: string;
   phone: string;
+  /** Optional LINE ID, so sales can follow up on LINE. */
+  line_id?: string;
   /** Approximate current monthly electricity bill (free-form / range label). */
   current_bill: string;
   industry: string;

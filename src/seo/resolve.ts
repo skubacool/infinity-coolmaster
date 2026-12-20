@@ -468,11 +468,10 @@ export const resolvePage = async (
         seed['projectList.projects'] = projects;
         seed['projectList.projectSummary'] = projectSummary;
       }
-      // Until the first verified case study exists the page holds only a
-      // status notice: keep it out of search results (thin content).
-      const hasProjects = (await listProjects()).length > 0;
+      // Indexable (and in the sitemap) even before the first verified case
+      // study: the page states the status of the first project in plain text.
       const head = base(meta.caseStudies, bothLocales(paths.caseStudies), {
-        noindex: !hasProjects,
+        noindex: false,
       });
       head.jsonLd.push(
         breadcrumbLd([

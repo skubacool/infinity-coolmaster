@@ -1,6 +1,8 @@
 @font-face {
   font-family: 'NotoSansThai';
-  src: url('NotoSansThai.ttf');
+  src:
+    url('NotoSansThai.woff2') format('woff2'),
+    url('NotoSansThai.ttf') format('truetype');
   font-variation-settings: 'wght' 400;
   font-weight: normal;
   font-style: normal;
@@ -9,7 +11,9 @@
 
 @font-face {
   font-family: 'NotoSansThai';
-  src: url('NotoSansThai.ttf');
+  src:
+    url('NotoSansThai.woff2') format('woff2'),
+    url('NotoSansThai.ttf') format('truetype');
   font-variation-settings: 'wght' 300;
   font-weight: 300;
   font-style: normal;
@@ -18,7 +22,9 @@
 
 @font-face {
   font-family: 'NotoSansThai';
-  src: url('NotoSansThai.ttf');
+  src:
+    url('NotoSansThai.woff2') format('woff2'),
+    url('NotoSansThai.ttf') format('truetype');
   font-variation-settings: 'wght' 325;
   font-weight: 325;
   font-style: normal;
@@ -27,7 +33,9 @@
 
 @font-face {
   font-family: 'NotoSansThai';
-  src: url('NotoSansThai.ttf');
+  src:
+    url('NotoSansThai.woff2') format('woff2'),
+    url('NotoSansThai.ttf') format('truetype');
   font-variation-settings: 'wght' 350;
   font-weight: 350;
   font-style: normal;
@@ -36,7 +44,9 @@
 
 @font-face {
   font-family: 'NotoSansThai';
-  src: url('NotoSansThai.ttf');
+  src:
+    url('NotoSansThai.woff2') format('woff2'),
+    url('NotoSansThai.ttf') format('truetype');
   font-variation-settings: 'wght' 500;
   font-weight: 500;
   font-style: normal;
@@ -45,7 +55,9 @@
 
 @font-face {
   font-family: 'NotoSansThai';
-  src: url('NotoSansThai.ttf');
+  src:
+    url('NotoSansThai.woff2') format('woff2'),
+    url('NotoSansThai.ttf') format('truetype');
   font-variation-settings: 'wght' 600;
   font-weight: 600;
   font-style: normal;
@@ -54,7 +66,9 @@
 
 @font-face {
   font-family: 'NotoSansThai';
-  src: url('NotoSansThai.ttf');
+  src:
+    url('NotoSansThai.woff2') format('woff2'),
+    url('NotoSansThai.ttf') format('truetype');
   font-variation-settings: 'wght' 600;
   font-weight: bold;
   font-style: normal;

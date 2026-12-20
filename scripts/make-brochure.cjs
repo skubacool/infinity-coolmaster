@@ -52,7 +52,7 @@ const TEXT = {
     ],
     projectTitle: 'First project',
     project:
-      'Our first Cooling-as-a-Service plant, for Platinum Pro Plastic in Rayong, is in testing and commissioning in November 2026.',
+      'Our first Cooling-as-a-Service plant, for Platinum Pro Plastic in Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.',
     contactTitle: 'Request a free audit',
     company:
       'Infinity CoolMaster Co., Ltd. · Company registration no. 0105566016285',
@@ -102,7 +102,7 @@ const TEXT = {
     ],
     projectTitle: 'โครงการแรก',
     project:
-      'ระบบ Cooling-as-a-Service แห่งแรกของเรา สำหรับ แพลตตินั่ม โปร พลาสติก จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบในเดือนพฤศจิกายน 2569',
+      'ระบบ Cooling-as-a-Service แห่งแรกของเรา สำหรับ แพลตตินั่ม โปร พลาสติก จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570',
     contactTitle: 'ขอรับการประเมินฟรี',
     company:
       'บริษัท อินฟินิตี คูลมาสเตอร์ จำกัด · เลขทะเบียนนิติบุคคล 0105566016285',

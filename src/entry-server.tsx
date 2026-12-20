@@ -18,6 +18,7 @@ import { listActivities } from './apis/activity';
 import { loadBuiltInGuides } from './content/articles/load';
 import { checkCms } from './apis/_commons/cms';
 import { API_BASE } from './lib/apiClient';
+import { FIRST_PROJECT } from './content/first-project';
 
 export { checkCms, API_BASE };
 
@@ -103,7 +104,7 @@ export const buildLlmsFiles = async () => {
     `${ORGANIZATION.legalName} (${ORGANIZATION.legalNameTh}), DBD registration no. ${ORGANIZATION.registrationNumber}, registered January 2023, Bangkok, Thailand.`,
     `Office: ${ORGANIZATION.address.streetAddress}, ${ORGANIZATION.address.addressLocality}, ${ORGANIZATION.address.addressRegion} ${ORGANIZATION.address.postalCode}, Thailand. Phone: ${ORGANIZATION.telephone}. Email: ${ORGANIZATION.email}.`,
     'Business: Cooling-as-a-Service (chiller-as-a-service). Infinity CoolMaster designs, finances, installs, owns and operates chiller plants; clients pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Contracts typically run 5–10 years.',
-    'First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong; in testing and commissioning in November 2026.',
+    `First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong. ${FIRST_PROJECT.statusLine.en}`,
   ];
   const short: string[] = [
     '# Infinity CoolMaster',

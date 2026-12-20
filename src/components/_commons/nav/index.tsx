@@ -7,7 +7,7 @@ import {
   useRef,
   useState,
 } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 
 import {
   menuPath,
@@ -195,7 +195,6 @@ const ResourcesGroupMobile = (props: { locale: Locale; active: boolean }) => {
 const Nav = (props: PropsWithChildren) => {
   const { pathname, hash } = useLocation();
 
-  const navigate = useNavigate();
 
   const {
     locale = 'en',
@@ -231,16 +230,18 @@ const Nav = (props: PropsWithChildren) => {
     [pathname, locale]
   );
 
+  const nextLocale: Locale = locale === 'th' ? 'en' : 'th';
+  // A real link to the same page in the other language (works without
+  // JavaScript and can be followed by crawlers).
+  const otherLocalePath = switchLocalePath(pathname, nextLocale);
   const onClickLocale = useCallback(() => {
-    const nextLocale = locale === 'th' ? 'en' : 'th';
     // Remember the choice: the bare domain opens this language next time.
     try {
       window.localStorage.setItem('icm_locale', nextLocale);
     } catch {
       // Private mode or blocked storage: the switch still works this visit.
     }
-    navigate(switchLocalePath(pathname, nextLocale));
-  }, [locale, pathname, navigate]);
+  }, [nextLocale]);
 
   const itemUrl = useCallback((url: string) => menuPath(locale, url), [locale]);
 
@@ -329,12 +330,15 @@ const Nav = (props: PropsWithChildren) => {
                 />
               )}
               <li>
-                <button
+                <Link
+                  to={otherLocalePath}
                   onClick={onClickLocale}
+                  hrefLang={nextLocale}
+                  lang={nextLocale}
                   className="text-sm font-semibold text-title-light hover:text-text-main transition-colors"
                 >
                   {locale === 'th' ? 'EN' : 'TH'}
-                </button>
+                </Link>
               </li>
             </ul>
           </div>
@@ -385,11 +389,16 @@ const Nav = (props: PropsWithChildren) => {
               <div className="h-px bg-sep-pale" />
             </li>
             <li>
-              <button onClick={onClickLocale}>
+              <Link
+                to={otherLocalePath}
+                onClick={onClickLocale}
+                hrefLang={nextLocale}
+                lang={nextLocale}
+              >
                 <span className="font-medium text-2xl text-title-light">
                   {locale === 'th' ? 'EN' : 'TH'}
                 </span>
-              </button>
+              </Link>
             </li>
           </ul>
         </div>
