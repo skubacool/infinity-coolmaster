@@ -390,6 +390,10 @@ const localizations: LocalizedKeyText[] = [
       en: 'Approx. monthly electricity bill',
     },
   },
+  {
+    key: 'form.industry-other',
+    text: { th: 'อื่น ๆ', en: 'Other' },
+  },
   { key: 'form.industry', text: { th: 'กลุ่มอุตสาหกรรม', en: 'Industry' } },
   {
     key: 'form.select-placeholder',

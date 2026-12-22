@@ -91,6 +91,18 @@ const paths: Record<string, ReactElement> = {
       <path d="M9 11V6a3 3 0 0 1 6 0v5" />
     </>
   ),
+  'food-beverage': (
+    <>
+      <path d="M9 3h6M10 3v4.5L8 11v8.5A1.5 1.5 0 0 0 9.500 21h5a1.500 1.500 0 0 0 1.500-1.500V11l-2-3.500V3" />
+      <path d="M8 13h8M8 17h8" />
+    </>
+  ),
+  warehouse: (
+    <>
+      <path d="M3 21V9l9-5 9 5v12" />
+      <path d="M7 21v-8h10v8M7 17h10" />
+    </>
+  ),
   'data-center': (
     <>
       <rect x="4" y="3" width="16" height="6" rx="1.5" />

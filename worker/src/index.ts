@@ -20,6 +20,9 @@ export interface Env {
   AUTH_SECRET: string;
   ADMIN_EMAIL: string;
   ADMIN_PASSWORD: string;
+  /** Email binding and the verified address new leads are announced to. */
+  LEAD_EMAIL?: SendEmail;
+  LEAD_ALERT_TO?: string;
   /** Comma-separated browser origins allowed to call the API (CORS). */
   ALLOWED_ORIGINS: string;
 }
@@ -29,6 +32,7 @@ const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const MAX_FAILURES_PER_IP = 5;
 const MAX_FAILURES_GLOBAL = 30;
 const MAX_LEADS_PER_HOUR = 100;
+const LEAD_ALERT_FROM = 'website@infinitycoolmaster.com';
 const MAX_UPLOAD_BYTES = 10 * 1024 * 1024;
 const MAX_ROW_CHARS = 200_000;
 const MAX_BULK_ROWS = 200;
@@ -283,7 +287,46 @@ const getCms = async (env: Env): Promise<Response> => {
   return json(bundle, 200, { 'Cache-Control': 'no-cache' });
 };
 
-const postLead = async (request: Request, env: Env): Promise<Response> => {
+/**
+ * Tells the owner about a new lead. The lead is already saved, so a mail
+ * problem is logged and never shown to the visitor.
+ */
+const alertLead = async (
+  env: Env,
+  lead: Record<string, string | null>
+): Promise<void> => {
+  if (!env.LEAD_EMAIL || !env.LEAD_ALERT_TO) return;
+  const rows: [string, string | null][] = [
+    ['Company', lead.company_name],
+    ['Contact', lead.contact_person],
+    ['Email', lead.email],
+    ['Phone', lead.phone],
+    ['LINE ID', lead.line_id],
+    ['Monthly bill', lead.current_bill],
+    ['Industry', lead.industry],
+  ];
+  const company = (lead.company_name ?? '').replace(/[\r\n]+/g, ' ');
+  try {
+    await env.LEAD_EMAIL.send({
+      from: { email: LEAD_ALERT_FROM, name: 'Infinity CoolMaster website' },
+      to: env.LEAD_ALERT_TO,
+      subject: `New audit request: ${company}`,
+      text: [
+        ...rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`),
+        '',
+        'Manage leads: https://infinitycoolmaster.com/admin/',
+      ].join('\n'),
+    });
+  } catch (error) {
+    console.error('Lead alert failed', error);
+  }
+};
+
+const postLead = async (
+  request: Request,
+  env: Env,
+  ctx: ExecutionContext
+): Promise<Response> => {
   const body = await readJson(request, 10_000);
   // Honeypot: real visitors never see or fill this field, bots do.
   if (typeof body.website === 'string' && body.website.trim() !== '') {
@@ -326,6 +369,7 @@ const postLead = async (request: Request, env: Env): Promise<Response> => {
       lead.industry
     )
     .run();
+  ctx.waitUntil(alertLead(env, lead));
   return json({ ok: true }, 201);
 };
 
@@ -484,7 +528,11 @@ const patchLead = async (
 
 // -------------------------------------------------------------- router ----
 
-const route = async (request: Request, env: Env): Promise<Response> => {
+const route = async (
+  request: Request,
+  env: Env,
+  ctx: ExecutionContext
+): Promise<Response> => {
   const url = new URL(request.url);
   const { pathname } = url;
   const { method } = request;
@@ -493,7 +541,7 @@ const route = async (request: Request, env: Env): Promise<Response> => {
     return json({ service: 'infinity-coolmaster-api', ok: true });
   }
   if (pathname === '/api/cms' && method === 'GET') return getCms(env);
-  if (pathname === '/api/leads' && method === 'POST') return postLead(request, env);
+  if (pathname === '/api/leads' && method === 'POST') return postLead(request, env, ctx);
   if (pathname.startsWith('/img/') && (method === 'GET' || method === 'HEAD')) {
     return getImage(request, env, decodeURIComponent(pathname.slice('/img/'.length)));
   }
@@ -527,14 +575,18 @@ const route = async (request: Request, env: Env): Promise<Response> => {
 };
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(
+    request: Request,
+    env: Env,
+    ctx: ExecutionContext
+  ): Promise<Response> {
     const cors = corsHeaders(request, env);
     if (request.method === 'OPTIONS') {
       return new Response(null, { status: 204, headers: cors });
     }
     let response: Response;
     try {
-      response = await route(request, env);
+      response = await route(request, env, ctx);
     } catch (error) {
       if (error instanceof HttpError) {
         response = json({ error: error.message }, error.status);

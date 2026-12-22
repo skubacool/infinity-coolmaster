@@ -23,6 +23,7 @@ Set once with `npx wrangler secret put <NAME>` — the value is typed at a hidde
 | --- | --- |
 | `AUTH_SECRET` | long random value that signs admin login tokens (24 h) |
 | `ADMIN_EMAIL` | admin login email |
+| `LEAD_ALERT_TO` | address told about each new lead; must be a verified Email Routing destination |
 | `ADMIN_PASSWORD` | admin login password |
 
 For local development copy `.dev.vars.example` to `.dev.vars` (git-ignored) and use fake values.

@@ -97,7 +97,7 @@ const meta: SiteMeta = {
         'Mission-critical chiller plants for Thai hospitals, financed, installed and run by us with zero CapEx and verified savings. Request a free cooling audit today.',
       h1: 'Chiller as a service for hospitals',
       intro:
-        'We design, finance, install and run a redundant, high-efficiency chiller plant at your hospital with no upfront cost. Cooling stays on 24/7, the capital budget stays free for medical equipment, and a minimum 10% energy saving is guaranteed in writing.',
+        'We design, finance, install and run a redundant, high-efficiency chiller plant at your hospital with no upfront cost. Backup capacity is planned with your engineers, the capital budget stays free for medical equipment, and a minimum 10% energy saving is guaranteed in writing.',
     },
     'shopping-malls': {
       label: 'Shopping Malls',
@@ -207,6 +207,33 @@ const meta: SiteMeta = {
       h1: 'How efficient is your chiller plant?',
       intro:
         'Enter your plant’s electrical power and cooling output to calculate its kW/TR and COP and see how it compares with rough industry bands. Use readings taken at the same moment, under normal load.',
+    },
+    warehouses: {
+      label: 'Warehouses',
+      title: 'Warehouse Cooling as a Service, Thailand | Infinity CoolMaster',
+      description:
+        'Cooling as a service for air-conditioned warehouses and logistics centres in Thailand: which sites fit, what it covers and what to agree before signing.',
+      h1: 'Cooling as a service for warehouses and logistics centres',
+      intro:
+        'Infinity CoolMaster funds, installs and runs chilled-water plants for temperature-controlled warehouses in Thailand. There is no upfront investment, and a minimum 10% energy saving is guaranteed in writing.',
+    },
+    'food-beverage': {
+      label: 'Food & Beverage',
+      title: 'Food & Beverage Plant Cooling Service | Infinity CoolMaster',
+      description:
+        'Cooling as a service for beverage, brewery and food plants in Thailand: which loads fit, how production is protected and how savings are measured.',
+      h1: 'Cooling as a service for food and beverage plants',
+      intro:
+        'Infinity CoolMaster funds, installs and runs chilled-water plants for food and beverage factories in Thailand. There is no upfront investment, and a minimum 10% energy saving is guaranteed in writing against a baseline that follows your production.',
+    },
+    'enterprise-procurement': {
+      label: 'For Large Companies',
+      title: 'Cooling as a Service for Large Companies | Infinity CoolMaster',
+      description:
+        'For procurement, legal and engineering teams: how to evaluate a cooling-as-a-service provider in Thailand, what the contract should settle and how to start.',
+      h1: 'Evaluating cooling as a service in a large company',
+      intro:
+        'A large company has to approve the supplier and the contract as well as the engineering. This page sets out how an evaluation runs, what the contract should settle, and where Infinity CoolMaster stands today.',
     },
     'eastern-economic-corridor': {
       label: 'EEC Factories',

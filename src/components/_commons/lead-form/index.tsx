@@ -272,6 +272,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
                 {sector.title[locale]}
               </option>
             ))}
+            <option value="other">{t('form.industry-other')}</option>
           </select>
         </label>
         <label className="lg:col-span-2 gap-y-1.5 flex flex-col justify-start items-stretch">

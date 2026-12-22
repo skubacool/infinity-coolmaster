@@ -52,9 +52,9 @@ const PageBodyView = (props: PageBodyViewProps) => {
                   </ul>
                 )}
                 {section.table && (
-                  <div className="overflow-x-auto rounded-lg border border-sep-light">
-                    <table className="w-full min-w-[560px] text-left text-sm lg:text-base">
-                      <thead className="bg-bg-soft">
+                  <div className="rounded-lg border border-sep-light overflow-hidden">
+                    <table className="block sm:table w-full text-left text-base sm:text-sm lg:text-base">
+                      <thead className="hidden sm:table-header-group bg-bg-soft">
                         <tr>
                           {section.table.headers.map((header, index) => (
                             <th
@@ -67,23 +67,29 @@ const PageBodyView = (props: PageBodyViewProps) => {
                           ))}
                         </tr>
                       </thead>
-                      <tbody>
+                      <tbody className="block sm:table-row-group">
                         {section.table.rows.map((row) => (
-                          <tr key={row[0]} className="border-t border-sep-pale">
+                          <tr
+                            key={row[0]}
+                            className="block sm:table-row border-t border-sep-light first:border-t-0 sm:first:border-t py-3 sm:py-0"
+                          >
                             {row.map((cell, index) =>
                               index === 0 ? (
                                 <th
                                   key={index}
                                   scope="row"
-                                  className="px-4 py-3 font-medium text-text-main"
+                                  className="block sm:table-cell px-4 py-1 sm:py-3 font-semibold sm:font-medium text-text-main"
                                 >
                                   {cell}
                                 </th>
                               ) : (
                                 <td
                                   key={index}
-                                  className="px-4 py-3 text-text-muted"
+                                  className="block sm:table-cell px-4 py-1 sm:py-3 text-text-muted"
                                 >
+                                  <span className="sm:hidden block text-sm text-title-light">
+                                    {section.table?.headers[index]}
+                                  </span>
                                   {cell}
                                 </td>
                               )

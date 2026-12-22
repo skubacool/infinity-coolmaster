@@ -33,6 +33,13 @@ const TEXT: Record<Locale, { title: string; roles: Role[] }> = {
         links: ['chiller-efficiency-check', 'engineer-downloads'],
       },
       {
+        who: 'Procurement',
+        question: 'Can we approve a new provider for a long contract?',
+        answer:
+          'Start with one site. We set out the points a 5–10 year contract should settle, including what happens if the provider fails, and we go through your supplier questionnaire at the start.',
+        links: ['enterprise-procurement', 'measurement-verification'],
+      },
+      {
         who: 'Management',
         question: 'Is this the right model for our site?',
         answer:
@@ -57,6 +64,13 @@ const TEXT: Record<Locale, { title: string; roles: Role[] }> = {
         answer:
           'เราวางแผนระบบสำรองและการสลับระบบร่วมกับทีมของคุณก่อนเริ่มงาน วิศวกรของคุณตรวจสอบค่าฐาน มิเตอร์ และข้อมูลรายเดือนได้',
         links: ['chiller-efficiency-check', 'engineer-downloads'],
+      },
+      {
+        who: 'ฝ่ายจัดซื้อ',
+        question: 'จะอนุมัติผู้ให้บริการรายใหม่สำหรับสัญญาระยะยาวได้อย่างไร',
+        answer:
+          'เริ่มจากหนึ่งแห่งก่อน เราสรุปเรื่องที่สัญญา 5–10 ปีควรตกลงให้ชัดเจน รวมถึงกรณีที่ผู้ให้บริการดำเนินงานต่อไม่ได้ และตอบแบบประเมินผู้ขายของคุณตั้งแต่ต้น',
+        links: ['enterprise-procurement', 'measurement-verification'],
       },
       {
         who: 'ผู้บริหาร',

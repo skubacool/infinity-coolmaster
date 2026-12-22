@@ -111,7 +111,7 @@ export const buildLlmsFiles = async () => {
     `Office: ${ORGANIZATION.address.streetAddress}, ${ORGANIZATION.address.addressLocality}, ${ORGANIZATION.address.addressRegion} ${ORGANIZATION.address.postalCode}, Thailand. Phone: ${ORGANIZATION.telephone}. Email: ${ORGANIZATION.email}.`,
     'Business: Cooling-as-a-Service (chiller-as-a-service). Infinity CoolMaster designs, finances, installs, owns and operates chiller plants; clients pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Contracts typically run 5–10 years.',
     `Leadership: ${AUTHOR.name.en}, ${AUTHOR.jobTitle.en}. ${AUTHOR.description}`,
-    'Offered to: hotels, hospitals, shopping malls, factories, office buildings and data centers in Thailand, including the Eastern Economic Corridor.',
+    'Offered to: factories, food and beverage plants, warehouses, hotels, hospitals, shopping malls, office buildings and data centers in Thailand, including the Eastern Economic Corridor.',
     `First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong. ${FIRST_PROJECT.statusLine.en}`,
   ];
   const short: string[] = [

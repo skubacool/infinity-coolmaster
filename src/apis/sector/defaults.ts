@@ -67,6 +67,28 @@ const sectors: Sector[] = [
       th: 'ระบบสำรองพร้อมใช้ ผู้ปฏิบัติงานของคุณอนุมัติทุกการเปลี่ยนแปลง และมีข้อมูลรายเดือนสำหรับรายงาน PUE',
     },
   },
+  {
+    id: 7,
+    seq: 7,
+    key: 'food-beverage',
+    icon: 'food-beverage',
+    title: { en: 'Food & Beverage', th: 'อาหารและเครื่องดื่ม' },
+    excerpt: {
+      en: 'Chilled water for product cooling and filling halls, with a baseline that follows production.',
+      th: 'น้ำเย็นสำหรับลดอุณหภูมิสินค้าและห้องบรรจุ พร้อมค่าฐานที่ปรับตามการผลิต',
+    },
+  },
+  {
+    id: 8,
+    seq: 8,
+    key: 'warehouse',
+    icon: 'warehouse',
+    title: { en: 'Warehouse & Logistics', th: 'คลังสินค้าและโลจิสติกส์' },
+    excerpt: {
+      en: 'Temperature-controlled storage and packing halls, whether you own or rent the building.',
+      th: 'คลังควบคุมอุณหภูมิและพื้นที่แพ็กสินค้า ทั้งอาคารที่เป็นเจ้าของและอาคารเช่า',
+    },
+  },
 ];
 
 export default sectors;

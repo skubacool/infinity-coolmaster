@@ -211,7 +211,7 @@ export const builtInGuides: Activity[] = [
     type: typeTechnical,
     nextActivityId: 1019,
     thumbnail: 'assets/guides/snowflake.svg',
-    relatedPages: ['factories', 'eastern-economic-corridor'],
+    relatedPages: ['food-beverage', 'factories'],
   }),
   guide(1019, 'pharmaCleanroom', 'pharmaceutical-cleanroom-cooling', {
     tag: tagTech,
