@@ -3,9 +3,40 @@
 Infinity CoolMaster Co., Ltd. (บริษัท อินฟินิตี คูลมาสเตอร์ จำกัด), DBD registration no. 0105566016285, registered January 2023, Bangkok, Thailand.
 Office: 444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330, Thailand. Phone: +66 82 096 6595. Email: sales@infinitycoolmaster.com.
 Business: Cooling-as-a-Service (chiller-as-a-service). Infinity CoolMaster designs, finances, installs, owns and operates chiller plants; clients pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Contracts typically run 5–10 years.
+Leadership: Panuwat Thongrompo, Co-CEO & Co-Founder. Co-CEO and Co-Founder of Infinity CoolMaster. Leads energy infrastructure investment in Thailand, including 22 operating rooftop-solar PPA projects (about 8.2 MW).
+Offered to: hotels, hospitals, shopping malls, factories, office buildings and data centers in Thailand, including the Eastern Economic Corridor.
 First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.
 
 # English
+
+## Chiller as a Service in Thailand | Infinity CoolMaster
+URL: https://infinitycoolmaster.com/en/
+
+We install and own a high-efficiency chiller plant at your building with zero CapEx. You pay our service fee from the energy savings it delivers, or per unit of cooling if you prefer, with savings measured to IPMVP. Book a free audit.
+
+1. Free audit: We analyse 12 months of electricity bills and survey your plant to find the real savings potential.
+2. Written offer: It states the guaranteed saving, the fee and the contract terms, with a baseline agreed before any work begins.
+3. We install: We pay for the plant. Installation and switchover are planned around your operating schedule.
+4. We operate: We run and maintain the plant for the whole contract, tuned continuously and monitored 24/7.
+5. We report, monthly: You get an IPMVP-aligned savings report. If savings fall short of the guarantee, we pay the difference.
+
+Q: Who owns the equipment?
+A: Infinity CoolMaster owns, insures and maintains the plant for the full contract term. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16. At the end of the contract you can renew, or take ownership under agreed transfer terms.
+
+Q: What happens if savings fall below the guarantee?
+A: We compensate the shortfall. The minimum saving is written into the contract and measured against a baseline that a third party can verify.
+
+Q: How are the savings actually measured?
+A: Before any work begins we agree a baseline model with you, built from at least 12 months of interval data and aligned with the international IPMVP protocol. Every month, actual consumption is compared with the adjusted baseline and reported. You or a third party can audit the numbers.
+
+Q: Do we need to invest anything?
+A: No. Design, equipment, installation, and lifetime operation are all financed by us. You pay our service fee from the savings the system creates.
+
+Q: How long is the contract?
+A: Typically 5–10 years, depending on plant size and scope. Longer terms let us invest in deeper upgrades and guarantee larger savings.
+
+Q: Will installation disrupt our operations?
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
 
 ## Chiller as a service for hotels and resorts
 URL: https://infinitycoolmaster.com/en/hotels/
@@ -22,7 +53,7 @@ Occupancy swings between check-in waves, events and quiet nights, while tropical
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
 - Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
-- You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
+- You pay for efficient cooling out of the savings the new plant creates.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
@@ -40,7 +71,7 @@ Q: Will guests notice any change in comfort?
 A: Comfort limits are part of the contract. The plant is optimised inside them, and our monitoring center watches the plant around the clock.
 
 Q: Will installation disrupt our operations?
-A: No. Work is planned around your operating schedule, switchovers happen off-hours, and redundancy is kept in place throughout, so cooling never stops.
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
 
 Q: What happens at the end of the contract?
 A: You choose: renew the service, or take ownership of the plant under transfer terms agreed in the original contract.
@@ -60,7 +91,7 @@ At the same time, an ageing chiller plant is one of a hospital’s largest utili
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
 - Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
-- You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
+- You pay for efficient cooling out of the savings the new plant creates.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
@@ -98,7 +129,7 @@ Not every mall needs new chillers. Where the existing plant is in good condition
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
 - Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
-- You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
+- You pay for efficient cooling out of the savings the new plant creates.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
@@ -115,7 +146,7 @@ Q: Do we have to replace our chillers?
 A: Not necessarily. After the free audit we recommend either optimising the existing plant or replacing equipment, whichever gives the better guaranteed result.
 
 Q: Will installation disrupt our operations?
-A: No. Work is planned around your operating schedule, switchovers happen off-hours, and redundancy is kept in place throughout, so cooling never stops.
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
 
 Q: What happens if savings fall below the guarantee?
 A: We compensate the shortfall. The minimum saving is written into the contract and measured each month against a baseline agreed before any work starts.
@@ -133,7 +164,7 @@ In a factory or cold-chain facility, cooling protects product quality and throug
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
 - Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
-- You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
+- You pay for efficient cooling out of the savings the new plant creates.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
@@ -156,7 +187,7 @@ Q: Do we need to invest anything?
 A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
 
 Q: Will installation disrupt our operations?
-A: No. Work is planned around your operating schedule, switchovers happen off-hours, and redundancy is kept in place throughout, so cooling never stops.
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
 
 Q: What happens if savings fall below the guarantee?
 A: We compensate the shortfall. The minimum saving is written into the contract and measured each month against a baseline agreed before any work starts.
@@ -179,7 +210,7 @@ Chiller-as-a-service replaces that capital bill with a service: we fund the new 
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
 - Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
-- You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
+- You pay for efficient cooling out of the savings the new plant creates.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
@@ -197,7 +228,7 @@ Q: Who owns the equipment?
 A: Infinity CoolMaster owns, insures and maintains the plant for the full contract term. At the end you can renew, or take ownership under agreed transfer terms.
 
 Q: Will installation disrupt our operations?
-A: No. Work is planned around your operating schedule, switchovers happen off-hours, and redundancy is kept in place throughout, so cooling never stops.
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
 
 Q: What happens if savings fall below the guarantee?
 A: We compensate the shortfall. The minimum saving is written into the contract and measured each month against a baseline agreed before any work starts.
@@ -215,7 +246,7 @@ In a data center, cooling is the largest load after the IT equipment itself, so 
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
 - Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
-- You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
+- You pay for efficient cooling out of the savings the new plant creates.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
@@ -347,7 +378,7 @@ Older chillers lose efficiency every year, break down more often and may use ref
 
 - We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
 - Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
-- You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.
+- You pay for efficient cooling out of the savings the new plant creates.
 - A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
 - Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
 
@@ -363,7 +394,7 @@ Q: Do we need to invest anything?
 A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
 
 Q: Will installation disrupt our operations?
-A: No. Work is planned around your operating schedule, switchovers happen off-hours, and redundancy is kept in place throughout, so cooling never stops.
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
 
 Q: Do we have to replace every chiller?
 A: No. The audit shows whether full replacement, partial replacement or control optimisation of the existing plant gives the best guaranteed result.
@@ -374,7 +405,7 @@ A: You choose: renew the service, or take ownership of the plant under transfer 
 ## Chiller energy savings calculator
 URL: https://infinitycoolmaster.com/en/savings-calculator/
 
-Enter your monthly electricity bill and facility type to see an estimated annual savings range. The figure is a rough estimate; a free on-site audit confirms your exact savings.
+Enter your monthly electricity bill to see an estimated annual savings range. The figure is a rough estimate; a free on-site audit confirms your exact savings.
 
 ## How we measure and verify savings (IPMVP)
 URL: https://infinitycoolmaster.com/en/measurement-verification/
@@ -2009,6 +2040,35 @@ Every month, the adjusted baseline is computed from actual conditions and compar
 
 # ภาษาไทย
 
+## ชิลเลอร์ไม่ต้องลงทุน จ่ายจากผลประหยัด | Infinity CoolMaster
+URL: https://infinitycoolmaster.com/th/
+
+ชิลเลอร์ไม่ต้องลงทุน (Cooling-as-a-Service) เราลงทุน ติดตั้ง และดูแลระบบทำความเย็นให้อาคารของคุณ จ่ายค่าบริการจากผลประหยัดที่เกิดขึ้นจริง ตรวจวัดตามแนวทาง IPMVP
+
+1. ตรวจประเมินฟรี: เราวิเคราะห์ค่าไฟย้อนหลัง 12 เดือนและสำรวจหน้างาน เพื่อหาศักยภาพการประหยัดที่แท้จริง
+2. ข้อเสนอเป็นลายลักษณ์อักษร: ระบุผลประหยัดที่รับประกัน ค่าบริการ และเงื่อนไขสัญญา พร้อมค่าฐานที่ตกลงกันก่อนเริ่มงาน
+3. ติดตั้งระบบ: เราเป็นผู้ลงทุน และวางแผนการติดตั้งกับการสลับระบบตามตารางการทำงานของคุณ
+4. ดูแลเดินระบบ: เราเดินระบบและบำรุงรักษาตลอดอายุสัญญา ปรับการทำงานต่อเนื่อง และเฝ้าติดตามตลอด 24 ชั่วโมง
+5. รายงานผลทุกเดือน: รับรายงานผลประหยัดตามแนวทาง IPMVP หากต่ำกว่าที่รับประกัน เราชดเชยส่วนต่าง
+
+Q: ใครเป็นเจ้าของอุปกรณ์?
+A: Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาระบบตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16) เมื่อครบสัญญาสามารถต่ออายุ หรือรับโอนกรรมสิทธิ์ตามเงื่อนไขที่ตกลงกัน
+
+Q: ถ้าผลประหยัดต่ำกว่าการันตีจะเกิดอะไรขึ้น?
+A: เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำระบุไว้ในสัญญาและตรวจวัดเทียบกับ Baseline ที่บุคคลที่สามตรวจสอบได้
+
+Q: วัดผลประหยัดอย่างไร?
+A: ก่อนเริ่มงาน เราตกลงโมเดล Baseline ร่วมกัน สร้างจากข้อมูลย้อนหลังอย่างน้อย 12 เดือน ตามมาตรฐานสากล IPMVP ทุกเดือนจะเทียบการใช้พลังงานจริงกับ Baseline และออกรายงานที่คุณหรือผู้ตรวจสอบอิสระตรวจสอบได้
+
+Q: เราต้องลงทุนอะไรบ้าง?
+A: ไม่ต้องลงทุน ค่าออกแบบ อุปกรณ์ การติดตั้ง และการดูแลตลอดอายุสัญญา เราเป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าบริการจากผลประหยัดที่ระบบสร้างขึ้น
+
+Q: สัญญานานแค่ไหน?
+A: โดยทั่วไป 5–10 ปี ขึ้นอยู่กับขนาดระบบและขอบเขตงาน สัญญาที่ยาวขึ้นทำให้เราลงทุนปรับปรุงได้ลึกขึ้นและการันตีผลประหยัดที่สูงขึ้นได้
+
+Q: การติดตั้งกระทบการทำงานหรือไม่?
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
+
 ## ระบบชิลเลอร์สำหรับโรงแรมและรีสอร์ท แบบไม่ต้องลงทุน
 URL: https://infinitycoolmaster.com/th/hotels/
 
@@ -2024,7 +2084,7 @@ Infinity CoolMaster ผู้ให้บริการชิลเลอร์
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
 - Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
-- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
@@ -2042,7 +2102,7 @@ Q: แขกจะรู้สึกถึงความเปลี่ยน�
 A: ขอบเขตความสบายเป็นส่วนหนึ่งของสัญญา เราปรับระบบภายในขอบเขตนั้น และศูนย์เฝ้าระวังของเราดูแลระบบตลอด 24 ชั่วโมง
 
 Q: การติดตั้งจะรบกวนการดำเนินงานหรือไม่?
-A: ไม่ งานติดตั้งวางแผนตามเวลาทำการของคุณ การสลับระบบทำนอกเวลาทำการ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน ความเย็นจึงไม่หยุด
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
 
 Q: เมื่อครบสัญญาแล้วจะเป็นอย่างไร?
 A: คุณเลือกได้ว่าจะต่อสัญญาบริการ หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้ในสัญญาตั้งแต่แรก
@@ -2062,7 +2122,7 @@ URL: https://infinitycoolmaster.com/th/hospitals/
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
 - Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
-- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
@@ -2100,7 +2160,7 @@ URL: https://infinitycoolmaster.com/th/shopping-malls/
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
 - Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
-- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
@@ -2117,7 +2177,7 @@ Q: ต้องเปลี่ยนชิลเลอร์หรือไม�
 A: ไม่จำเป็นเสมอไป หลังการตรวจประเมินฟรี เราจะแนะนำว่าควรปรับระบบเดิมหรือเปลี่ยนอุปกรณ์ แล้วแต่ทางเลือกใดให้ผลประหยัดที่รับประกันได้ดีกว่า
 
 Q: การติดตั้งจะรบกวนการดำเนินงานหรือไม่?
-A: ไม่ งานติดตั้งวางแผนตามเวลาทำการของคุณ การสลับระบบทำนอกเวลาทำการ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน ความเย็นจึงไม่หยุด
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
 
 Q: ถ้าผลประหยัดต่ำกว่าที่รับประกันจะเป็นอย่างไร?
 A: เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำเขียนไว้ในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ที่ตกลงกันก่อนเริ่มงาน
@@ -2135,7 +2195,7 @@ URL: https://infinitycoolmaster.com/th/factories/
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
 - Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
-- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
@@ -2158,7 +2218,7 @@ Q: เราต้องลงทุนอะไรบ้างไหม?
 A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
 
 Q: การติดตั้งจะรบกวนการดำเนินงานหรือไม่?
-A: ไม่ งานติดตั้งวางแผนตามเวลาทำการของคุณ การสลับระบบทำนอกเวลาทำการ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน ความเย็นจึงไม่หยุด
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
 
 Q: ถ้าผลประหยัดต่ำกว่าที่รับประกันจะเป็นอย่างไร?
 A: เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำเขียนไว้ในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ที่ตกลงกันก่อนเริ่มงาน
@@ -2181,7 +2241,7 @@ URL: https://infinitycoolmaster.com/th/office-buildings/
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
 - Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
-- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
@@ -2199,7 +2259,7 @@ Q: ใครเป็นเจ้าของอุปกรณ์?
 A: Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาระบบตลอดอายุสัญญา เมื่อครบสัญญาคุณเลือกต่อสัญญาหรือรับโอนกรรมสิทธิ์ตามเงื่อนไขที่ตกลงไว้
 
 Q: การติดตั้งจะรบกวนการดำเนินงานหรือไม่?
-A: ไม่ งานติดตั้งวางแผนตามเวลาทำการของคุณ การสลับระบบทำนอกเวลาทำการ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน ความเย็นจึงไม่หยุด
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
 
 Q: ถ้าผลประหยัดต่ำกว่าที่รับประกันจะเป็นอย่างไร?
 A: เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำเขียนไว้ในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ที่ตกลงกันก่อนเริ่มงาน
@@ -2217,7 +2277,7 @@ URL: https://infinitycoolmaster.com/th/data-centers/
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
 - Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
-- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
@@ -2349,7 +2409,7 @@ URL: https://infinitycoolmaster.com/th/chiller-replacement/
 
 - เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
 - Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
-- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น กระแสเงินสดจึงเป็นบวกตั้งแต่เดือนแรก
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
 - รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
 - สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
 
@@ -2365,7 +2425,7 @@ Q: เราต้องลงทุนอะไรบ้างไหม?
 A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
 
 Q: การติดตั้งจะรบกวนการดำเนินงานหรือไม่?
-A: ไม่ งานติดตั้งวางแผนตามเวลาทำการของคุณ การสลับระบบทำนอกเวลาทำการ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน ความเย็นจึงไม่หยุด
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
 
 Q: ต้องเปลี่ยนชิลเลอร์ทุกเครื่องหรือไม่?
 A: ไม่จำเป็น ผลการตรวจประเมินจะบอกว่าการเปลี่ยนทั้งหมด เปลี่ยนบางส่วน หรือปรับระบบควบคุมของระบบเดิม แบบใดให้ผลประหยัดที่รับประกันได้ดีที่สุด
@@ -2376,7 +2436,7 @@ A: คุณเลือกได้ว่าจะต่อสัญญาบ�
 ## เครื่องคำนวณผลประหยัดค่าไฟชิลเลอร์
 URL: https://infinitycoolmaster.com/th/savings-calculator/
 
-กรอกค่าไฟฟ้าต่อเดือนและประเภทอาคาร เพื่อดูช่วงผลประหยัดโดยประมาณต่อปี ตัวเลขนี้เป็นการประมาณการเบื้องต้น การตรวจประเมินหน้างานฟรีจะยืนยันผลประหยัดที่แท้จริงของคุณ
+กรอกค่าไฟฟ้าต่อเดือน เพื่อดูช่วงผลประหยัดโดยประมาณต่อปี ตัวเลขนี้เป็นการประมาณการเบื้องต้น การตรวจประเมินหน้างานฟรีจะยืนยันผลประหยัดที่แท้จริงของคุณ
 
 ## การตรวจวัดและพิสูจน์ผลประหยัดตาม IPMVP
 URL: https://infinitycoolmaster.com/th/measurement-verification/
