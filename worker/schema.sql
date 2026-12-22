@@ -37,3 +37,30 @@ CREATE TABLE IF NOT EXISTS login_failures (
   at INTEGER NOT NULL -- epoch milliseconds
 );
 CREATE INDEX IF NOT EXISTS login_failures_at ON login_failures (at);
+
+-- People the owner has invited to the content manager. The owner's own login
+-- is in the Worker's secrets, not here.
+CREATE TABLE IF NOT EXISTS staff (
+  id             INTEGER PRIMARY KEY AUTOINCREMENT,
+  email          TEXT    NOT NULL UNIQUE,
+  name           TEXT    NOT NULL,
+  access         TEXT    NOT NULL DEFAULT 'projects', -- projects | content
+  can_leads      INTEGER NOT NULL DEFAULT 0,
+  active         INTEGER NOT NULL DEFAULT 1,
+  password_salt  TEXT,             -- null until the invite is accepted
+  password_hash  TEXT,             -- keyed with AUTH_SECRET, see staffHash()
+  session_no     INTEGER NOT NULL DEFAULT 1, -- raised to sign the person out
+  invite_hash    TEXT,
+  invite_expires INTEGER,          -- epoch milliseconds
+  last_login_at  TEXT,
+  created_at     TEXT    NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+);
+
+-- Who changed what in the content manager.
+CREATE TABLE IF NOT EXISTS activity_log (
+  id     INTEGER PRIMARY KEY AUTOINCREMENT,
+  at     TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')),
+  email  TEXT NOT NULL,
+  action TEXT NOT NULL,
+  detail TEXT NOT NULL DEFAULT ''
+);

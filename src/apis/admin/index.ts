@@ -18,15 +18,132 @@ export const onAuthChange = (
   callback: (session: AdminSession | null) => void
 ): (() => void) => subscribeSession(callback);
 
+/**
+ * Slow hash of a staff password, done here because the API's CPU allowance is
+ * too small for it. The API stores only a keyed hash of the result.
+ */
+const stretchPassword = async (
+  email: string,
+  password: string
+): Promise<string> => {
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    'raw',
+    encoder.encode(password.normalize('NFKC')),
+    'PBKDF2',
+    false,
+    ['deriveBits']
+  );
+  const bits = await crypto.subtle.deriveBits(
+    {
+      name: 'PBKDF2',
+      hash: 'SHA-256',
+      salt: encoder.encode(`icm-staff-v1:${email.trim().toLowerCase()}`),
+      iterations: 600_000,
+    },
+    key,
+    256
+  );
+  return btoa(String.fromCharCode(...new Uint8Array(bits)))
+    .replace(/\+/g, '-')
+    .replace(/\//g, '_')
+    .replace(/=+$/, '');
+};
+
 export const signIn = async (
   email: string,
   password: string
 ): Promise<void> => {
   const session = await apiFetch<AdminSession>('/api/admin/login', {
     method: 'POST',
-    json: { email, password },
+    json: { email, password, proof: await stretchPassword(email, password) },
   });
   storeSession(session);
+};
+
+/** Picks up access the owner has changed since this person signed in. */
+export const refreshSession = async (): Promise<void> => {
+  const session = readSession();
+  if (!session) return;
+  const me = await apiFetch<Omit<AdminSession, 'token'>>('/api/admin/me', {
+    auth: true,
+  });
+  storeSession({ ...session, ...me });
+};
+
+export const readInvite = (
+  token: string
+): Promise<{ email: string; name: string }> =>
+  apiFetch('/api/admin/accept-invite', { method: 'POST', json: { token } });
+
+/** Sets the invited person's password and signs them in. */
+export const acceptInvite = async (
+  token: string,
+  email: string,
+  password: string
+): Promise<void> => {
+  const session = await apiFetch<AdminSession>('/api/admin/accept-invite', {
+    method: 'POST',
+    json: { token, proof: await stretchPassword(email, password) },
+  });
+  storeSession(session);
+};
+
+// --------------------------------------------------------------- staff ----
+
+export type StaffAccess = 'projects' | 'content';
+
+export interface StaffMember {
+  id: number;
+  email: string;
+  name: string;
+  access: StaffAccess;
+  can_leads: number;
+  active: number;
+  /** 1 once the person has set a password. */
+  joined: number;
+  invite_expires: number | null;
+  last_login_at: string | null;
+}
+
+export interface ActivityEntry {
+  id: number;
+  at: string;
+  email: string;
+  action: string;
+  detail: string;
+}
+
+export const listStaff = (): Promise<{
+  staff: StaffMember[];
+  log: ActivityEntry[];
+}> => apiFetch('/api/admin/staff', { auth: true });
+
+/** Both return the token for a one-time link. */
+export const inviteStaff = (person: {
+  name: string;
+  email: string;
+  access: StaffAccess;
+  canLeads: boolean;
+}): Promise<{ token: string }> =>
+  apiFetch('/api/admin/staff', { method: 'POST', json: person, auth: true });
+
+export const renewInvite = (id: number): Promise<{ token: string }> =>
+  apiFetch(`/api/admin/staff/${id}/invite`, { method: 'POST', auth: true });
+
+export const updateStaff = async (
+  id: number,
+  changes: { access?: StaffAccess; canLeads?: boolean; active?: boolean }
+): Promise<void> => {
+  await apiFetch(`/api/admin/staff/${id}`, {
+    method: 'PATCH',
+    json: changes,
+    auth: true,
+  });
+};
+
+export const removeStaff = async (id: number): Promise<void> => {
+  await apiFetch(`/api/admin/staff/${id}`, { method: 'DELETE', auth: true });
 };
 
 export const signOut = async (): Promise<void> => {

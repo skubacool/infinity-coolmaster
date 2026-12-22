@@ -10,7 +10,13 @@
  *          POST /api/admin/upload
  *          GET  /api/admin/leads     PATCH /api/admin/leads/:id
  *
- * Every /api/admin/* route except login needs `Authorization: Bearer <token>`.
+ *          POST /api/admin/accept-invite   a staff member sets their password
+ * Owner    GET | POST /api/admin/staff     PATCH | DELETE /api/admin/staff/:id
+ *          POST /api/admin/staff/:id/invite
+ *
+ * Every /api/admin/* route except login and accept-invite needs
+ * `Authorization: Bearer <token>`. The owner signs in with the ADMIN_* secrets;
+ * staff are rows in D1, with access checked on every request.
  */
 
 export interface Env {
@@ -28,6 +34,7 @@ export interface Env {
 }
 
 const TOKEN_TTL_SECONDS = 24 * 60 * 60;
+const INVITE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const MAX_FAILURES_PER_IP = 5;
 const MAX_FAILURES_GLOBAL = 30;
@@ -124,6 +131,33 @@ const textField = (
 interface TokenPayload {
   sub: string;
   exp: number;
+  /** Staff only: row id and session number. The owner's token has neither. */
+  sid?: number;
+  sno?: number;
+}
+
+/** The signed-in person and what they may do. */
+interface Session {
+  email: string;
+  name: string;
+  exp: number;
+  role: 'owner' | 'staff';
+  access: 'all' | StaffAccess;
+  canLeads: boolean;
+}
+
+type StaffAccess = 'projects' | 'content';
+
+interface StaffRow {
+  id: number;
+  email: string;
+  name: string;
+  access: StaffAccess;
+  can_leads: number;
+  active: number;
+  password_salt: string | null;
+  password_hash: string | null;
+  session_no: number;
 }
 
 const toBase64Url = (bytes: Uint8Array): string => {
@@ -151,11 +185,11 @@ const hmacKey = (secret: string, usage: 'sign' | 'verify'): Promise<CryptoKey> =
 
 const signToken = async (
   env: Env,
-  email: string
+  who: Omit<TokenPayload, 'exp'>
 ): Promise<{ token: string; exp: number }> => {
   const exp = Math.floor(Date.now() / 1000) + TOKEN_TTL_SECONDS;
   const payload = toBase64Url(
-    encoder.encode(JSON.stringify({ sub: email, exp } satisfies TokenPayload))
+    encoder.encode(JSON.stringify({ ...who, exp } satisfies TokenPayload))
   );
   const key = await hmacKey(env.AUTH_SECRET, 'sign');
   const signature = new Uint8Array(
@@ -190,17 +224,82 @@ const verifyToken = async (
   }
 };
 
+const STAFF_COLUMNS =
+  'id, email, name, access, can_leads, active, password_salt, password_hash, session_no';
+
+const isOwner = (env: Env, email: string): boolean =>
+  email.trim().toLowerCase() === env.ADMIN_EMAIL.trim().toLowerCase();
+
+const ownerSession = (env: Env, exp: number): Session => ({
+  email: env.ADMIN_EMAIL.trim(),
+  name: 'Owner',
+  exp,
+  role: 'owner',
+  access: 'all',
+  canLeads: true,
+});
+
+const staffSession = (staff: StaffRow, exp: number): Session => ({
+  email: staff.email,
+  name: staff.name,
+  exp,
+  role: 'staff',
+  access: staff.access,
+  canLeads: staff.can_leads === 1,
+});
+
+/** What the browser needs to know about the person who signed in. */
+const sessionBody = ({ exp, ...session }: Session) => ({
+  ...session,
+  expiresAt: exp,
+});
+
 const requireAdmin = async (
   request: Request,
   env: Env
-): Promise<TokenPayload> => {
+): Promise<Session> => {
   if (!env.AUTH_SECRET) throw new HttpError(500, 'Admin login is not configured');
   const header = request.headers.get('Authorization') ?? '';
   const token = header.startsWith('Bearer ') ? header.slice(7) : '';
-  const session = token ? await verifyToken(env, token) : null;
-  if (!session) throw new HttpError(401, 'Not signed in');
-  return session;
+  const payload = token ? await verifyToken(env, token) : null;
+  if (!payload) throw new HttpError(401, 'Not signed in');
+  if (payload.sid === undefined) {
+    if (!isOwner(env, payload.sub)) throw new HttpError(401, 'Not signed in');
+    return ownerSession(env, payload.exp);
+  }
+  // Read every time, so blocking someone takes effect on their next click.
+  const staff = await env.DB.prepare(
+    `SELECT ${STAFF_COLUMNS} FROM staff WHERE id = ? AND active = 1 AND session_no = ?`
+  )
+    .bind(payload.sid, payload.sno ?? 0)
+    .first<StaffRow>();
+  if (!staff) throw new HttpError(401, 'Not signed in');
+  return staffSession(staff, payload.exp);
 };
+
+const PROJECT_COLLECTIONS = ['first_project', 'projects'];
+
+const requireCollection = (session: Session, collection: string): void => {
+  if (session.access === 'projects' && !PROJECT_COLLECTIONS.includes(collection)) {
+    throw new HttpError(403, 'Your login does not include this part of the site');
+  }
+};
+
+const requireLeads = (session: Session): void => {
+  if (!session.canLeads) {
+    throw new HttpError(403, 'Your login does not include customer leads');
+  }
+};
+
+const logStatement = (
+  env: Env,
+  email: string,
+  action: string,
+  detail = ''
+): D1PreparedStatement =>
+  env.DB.prepare(
+    'INSERT INTO activity_log (email, action, detail) VALUES (?, ?, ?)'
+  ).bind(email, action, detail.slice(0, 200));
 
 const sha256 = async (value: string): Promise<Uint8Array> =>
   new Uint8Array(await crypto.subtle.digest('SHA-256', encoder.encode(value)));
@@ -209,10 +308,33 @@ const sha256 = async (value: string): Promise<Uint8Array> =>
 const safeEqual = async (a: string, b: string): Promise<boolean> =>
   crypto.subtle.timingSafeEqual(await sha256(a), await sha256(b));
 
-const login = async (request: Request, env: Env): Promise<Response> => {
-  if (!env.AUTH_SECRET || !env.ADMIN_EMAIL || !env.ADMIN_PASSWORD) {
-    throw new HttpError(500, 'Admin login is not configured');
-  }
+/**
+ * The browser stretches a staff password with 600,000 rounds of PBKDF2 and
+ * sends the result (`proof`), because that work does not fit in a Worker's CPU
+ * allowance. Only this keyed hash of the proof is stored, so a copy of the
+ * database is of no use for guessing without AUTH_SECRET. Changing AUTH_SECRET
+ * therefore means sending every staff member a new link.
+ */
+const staffHash = async (
+  env: Env,
+  salt: string,
+  proof: string
+): Promise<string> => {
+  const key = await hmacKey(env.AUTH_SECRET, 'sign');
+  const mac = await crypto.subtle.sign(
+    'HMAC',
+    key,
+    encoder.encode(`staff-password:${salt}:${proof}`)
+  );
+  return toBase64Url(new Uint8Array(mac));
+};
+
+const PROOF_PATTERN = /^[A-Za-z0-9_-]{43}$/;
+
+const randomToken = (): string =>
+  toBase64Url(crypto.getRandomValues(new Uint8Array(32)));
+
+const checkAttempts = async (request: Request, env: Env): Promise<string> => {
   const ip = request.headers.get('CF-Connecting-IP') ?? 'unknown';
   const windowStart = Date.now() - LOGIN_WINDOW_MS;
 
@@ -232,29 +354,250 @@ const login = async (request: Request, env: Env): Promise<Response> => {
   ) {
     throw new HttpError(429, 'Too many attempts. Try again in 15 minutes.');
   }
+  return ip;
+};
+
+const recordFailure = async (env: Env, ip: string): Promise<void> => {
+  await env.DB.batch([
+    env.DB.prepare('INSERT INTO login_failures (ip, at) VALUES (?, ?)').bind(
+      ip,
+      Date.now()
+    ),
+    env.DB.prepare('DELETE FROM login_failures WHERE at < ?').bind(
+      Date.now() - 24 * 60 * 60 * 1000
+    ),
+  ]);
+};
+
+const signInStaff = async (
+  env: Env,
+  staff: StaffRow,
+  action: string
+): Promise<Response> => {
+  const { token, exp } = await signToken(env, {
+    sub: staff.email,
+    sid: staff.id,
+    sno: staff.session_no,
+  });
+  await env.DB.batch([
+    env.DB.prepare(
+      "UPDATE staff SET last_login_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now') WHERE id = ?"
+    ).bind(staff.id),
+    logStatement(env, staff.email, action),
+    env.DB.prepare(
+      "DELETE FROM activity_log WHERE at < strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-1 year')"
+    ),
+  ]);
+  return json({ token, ...sessionBody(staffSession(staff, exp)) });
+};
+
+const login = async (request: Request, env: Env): Promise<Response> => {
+  if (!env.AUTH_SECRET || !env.ADMIN_EMAIL || !env.ADMIN_PASSWORD) {
+    throw new HttpError(500, 'Admin login is not configured');
+  }
+  const ip = await checkAttempts(request, env);
 
   const body = await readJson(request, 2_000);
   const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
   const password = typeof body.password === 'string' ? body.password : '';
+  const proof = typeof body.proof === 'string' ? body.proof : '';
+
+  if (!isOwner(env, email)) {
+    const staff = await env.DB.prepare(
+      `SELECT ${STAFF_COLUMNS} FROM staff WHERE email = ? AND active = 1`
+    )
+      .bind(email)
+      .first<StaffRow>();
+    const hash = await staffHash(env, staff?.password_salt ?? 'none', proof);
+    const match = await safeEqual(hash, staff?.password_hash ?? '');
+    if (!staff || !staff.password_hash || !match) {
+      await recordFailure(env, ip);
+      throw new HttpError(401, 'Invalid login credentials');
+    }
+    return signInStaff(env, staff, 'signed in');
+  }
+
   const emailOk = await safeEqual(email, env.ADMIN_EMAIL.trim().toLowerCase());
   const passwordOk = await safeEqual(password, env.ADMIN_PASSWORD);
 
   if (!emailOk || !passwordOk) {
-    await env.DB.batch([
-      env.DB.prepare('INSERT INTO login_failures (ip, at) VALUES (?, ?)').bind(
-        ip,
-        Date.now()
-      ),
-      env.DB.prepare('DELETE FROM login_failures WHERE at < ?').bind(
-        Date.now() - 24 * 60 * 60 * 1000
-      ),
-    ]);
+    await recordFailure(env, ip);
     throw new HttpError(401, 'Invalid login credentials');
   }
 
   await env.DB.prepare('DELETE FROM login_failures WHERE ip = ?').bind(ip).run();
-  const { token, exp } = await signToken(env, env.ADMIN_EMAIL.trim());
-  return json({ token, email: env.ADMIN_EMAIL.trim(), expiresAt: exp });
+  const { token, exp } = await signToken(env, { sub: env.ADMIN_EMAIL.trim() });
+  return json({ token, ...sessionBody(ownerSession(env, exp)) });
+};
+
+// --------------------------------------------------------------- staff ----
+
+const hashInvite = async (token: string): Promise<string> =>
+  toBase64Url(await sha256(token));
+
+/** Who an invite is for: the browser needs the email to stretch the password. */
+const readInvite = async (request: Request, env: Env): Promise<Response> => {
+  const ip = await checkAttempts(request, env);
+  const body = await readJson(request, 2_000);
+  const token = typeof body.token === 'string' ? body.token : '';
+  const inviteHash = await hashInvite(token);
+  const staff = await env.DB.prepare(
+    `SELECT ${STAFF_COLUMNS} FROM staff WHERE invite_hash = ? AND invite_expires > ? AND active = 1`
+  )
+    .bind(inviteHash, Date.now())
+    .first<StaffRow>();
+  if (!staff) {
+    await recordFailure(env, ip);
+    throw new HttpError(
+      410,
+      'This link has expired or was already used. Ask the owner for a new one.'
+    );
+  }
+  if (body.proof === undefined) {
+    return json({ email: staff.email, name: staff.name });
+  }
+  const proof = typeof body.proof === 'string' ? body.proof : '';
+  if (!PROOF_PATTERN.test(proof)) throw new HttpError(400, 'Invalid password');
+  const salt = randomToken();
+  // The invite is part of the condition, so one link sets one password.
+  const { meta } = await env.DB.prepare(
+    `UPDATE staff SET password_salt = ?, password_hash = ?, invite_hash = NULL,
+       invite_expires = NULL WHERE id = ? AND invite_hash = ?`
+  )
+    .bind(salt, await staffHash(env, salt, proof), staff.id, inviteHash)
+    .run();
+  if (!meta.changes) throw new HttpError(410, 'This link was already used.');
+  return signInStaff(env, staff, 'set a password');
+};
+
+const listStaff = async (env: Env): Promise<Response> => {
+  const [staff, log] = await env.DB.batch([
+    env.DB.prepare(
+      `SELECT id, email, name, access, can_leads, active, last_login_at,
+         password_hash IS NOT NULL AS joined, invite_expires
+       FROM staff ORDER BY name COLLATE NOCASE`
+    ),
+    env.DB.prepare(
+      'SELECT id, at, email, action, detail FROM activity_log ORDER BY id DESC LIMIT 50'
+    ),
+  ]);
+  return json({ staff: staff.results, log: log.results });
+};
+
+const parseAccess = (value: unknown): StaffAccess => {
+  if (value !== 'projects' && value !== 'content') {
+    throw new HttpError(400, 'Choose what this person can edit');
+  }
+  return value;
+};
+
+const addStaff = async (
+  request: Request,
+  env: Env,
+  session: Session
+): Promise<Response> => {
+  const body = await readJson(request, 2_000);
+  const name = textField(body.name, 'Name', 100, true);
+  const email = textField(body.email, 'Email', 254, true).toLowerCase();
+  const access = parseAccess(body.access);
+  if (!/^\S+@\S+\.\S+$/.test(email)) {
+    throw new HttpError(400, 'Email address is not valid');
+  }
+  const taken = await env.DB.prepare('SELECT 1 FROM staff WHERE email = ?')
+    .bind(email)
+    .first();
+  if (taken || isOwner(env, email)) {
+    throw new HttpError(409, 'This email already has a login');
+  }
+  const token = randomToken();
+  await env.DB.batch([
+    env.DB.prepare(
+      `INSERT INTO staff (email, name, access, can_leads, invite_hash, invite_expires)
+       VALUES (?, ?, ?, ?, ?, ?)`
+    ).bind(
+      email,
+      name,
+      access,
+      body.canLeads === true ? 1 : 0,
+      await hashInvite(token),
+      Date.now() + INVITE_TTL_MS
+    ),
+    logStatement(env, session.email, 'invited', email),
+  ]);
+  return json({ token }, 201);
+};
+
+const findStaff = async (env: Env, id: number): Promise<StaffRow> => {
+  const staff = await env.DB.prepare(
+    `SELECT ${STAFF_COLUMNS} FROM staff WHERE id = ?`
+  )
+    .bind(id)
+    .first<StaffRow>();
+  if (!staff) throw new HttpError(404, 'This person is no longer on the list');
+  return staff;
+};
+
+const patchStaff = async (
+  request: Request,
+  env: Env,
+  session: Session,
+  id: number
+): Promise<Response> => {
+  const staff = await findStaff(env, id);
+  const body = await readJson(request, 1_000);
+  const access =
+    body.access === undefined ? staff.access : parseAccess(body.access);
+  const canLeads =
+    typeof body.canLeads === 'boolean' ? Number(body.canLeads) : staff.can_leads;
+  const active =
+    typeof body.active === 'boolean' ? Number(body.active) : staff.active;
+  const action =
+    active === staff.active
+      ? 'changed access for'
+      : active
+        ? 'unblocked'
+        : 'blocked';
+  await env.DB.batch([
+    // Blocking also ends open sessions, so unblocking later does not revive them.
+    env.DB.prepare(
+      `UPDATE staff SET access = ?, can_leads = ?, active = ?,
+         session_no = session_no + ? WHERE id = ?`
+    ).bind(access, canLeads, active, active === staff.active ? 0 : 1, id),
+    logStatement(env, session.email, action, staff.email),
+  ]);
+  return json({ ok: true });
+};
+
+/** New link: the old password and every open session stop working at once. */
+const renewInvite = async (
+  env: Env,
+  session: Session,
+  id: number
+): Promise<Response> => {
+  const staff = await findStaff(env, id);
+  const token = randomToken();
+  await env.DB.batch([
+    env.DB.prepare(
+      `UPDATE staff SET password_salt = NULL, password_hash = NULL,
+         session_no = session_no + 1, invite_hash = ?, invite_expires = ?
+       WHERE id = ?`
+    ).bind(await hashInvite(token), Date.now() + INVITE_TTL_MS, id),
+    logStatement(env, session.email, 'sent a new link to', staff.email),
+  ]);
+  return json({ token });
+};
+
+const removeStaff = async (
+  env: Env,
+  session: Session,
+  id: number
+): Promise<Response> => {
+  const staff = await findStaff(env, id);
+  await env.DB.batch([
+    env.DB.prepare('DELETE FROM staff WHERE id = ?').bind(id),
+    logStatement(env, session.email, 'removed', staff.email),
+  ]);
+  return json({ ok: true });
 };
 
 // -------------------------------------------------------------- public ----
@@ -452,11 +795,16 @@ const upsertStatement = (env: Env, row: RowRecord): D1PreparedStatement =>
        seq = excluded.seq, data = excluded.data, updated_at = excluded.updated_at`
   ).bind(row.collection, row.key, row.seq, row.data);
 
-const listRows = async (url: URL, env: Env): Promise<Response> => {
+const listRows = async (
+  url: URL,
+  env: Env,
+  session: Session
+): Promise<Response> => {
   const collection = url.searchParams.get('collection') ?? '';
   if (!COLLECTION_PATTERN.test(collection)) {
     throw new HttpError(400, 'Invalid collection name');
   }
+  requireCollection(session, collection);
   const { results } = await env.DB.prepare(
     'SELECT collection, "key" AS key, seq, data FROM cms_content WHERE collection = ? ORDER BY seq, id'
   )
@@ -469,32 +817,61 @@ const listRows = async (url: URL, env: Env): Promise<Response> => {
   return json(rows);
 };
 
-const putRow = async (request: Request, env: Env): Promise<Response> => {
+const putRow = async (
+  request: Request,
+  env: Env,
+  session: Session
+): Promise<Response> => {
   const row = parseRow(await readJson(request, MAX_ROW_CHARS + 1_000));
-  await upsertStatement(env, row).run();
+  requireCollection(session, row.collection);
+  await env.DB.batch([
+    upsertStatement(env, row),
+    logStatement(env, session.email, 'saved', `${row.collection} / ${row.key}`),
+  ]);
   return json({ ok: true });
 };
 
-const putRowsBulk = async (request: Request, env: Env): Promise<Response> => {
+const putRowsBulk = async (
+  request: Request,
+  env: Env,
+  session: Session
+): Promise<Response> => {
   const body = await readJson(request, MAX_ROW_CHARS * 20);
   if (!Array.isArray(body.rows) || body.rows.length === 0) {
     throw new HttpError(400, 'rows must be a non-empty array');
   }
   if (body.rows.length > MAX_BULK_ROWS) throw new HttpError(413, 'Too many rows');
   const rows = body.rows.map(parseRow);
-  await env.DB.batch(rows.map((row) => upsertStatement(env, row)));
+  for (const row of rows) requireCollection(session, row.collection);
+  await env.DB.batch([
+    ...rows.map((row) => upsertStatement(env, row)),
+    logStatement(
+      env,
+      session.email,
+      'saved',
+      `${rows[0].collection} (${rows.length} items)`
+    ),
+  ]);
   return json({ ok: true, count: rows.length });
 };
 
-const deleteRow = async (url: URL, env: Env): Promise<Response> => {
+const deleteRow = async (
+  url: URL,
+  env: Env,
+  session: Session
+): Promise<Response> => {
   const collection = url.searchParams.get('collection') ?? '';
   const key = url.searchParams.get('key') ?? '';
   if (!COLLECTION_PATTERN.test(collection) || !key) {
     throw new HttpError(400, 'collection and key are required');
   }
-  await env.DB.prepare('DELETE FROM cms_content WHERE collection = ? AND "key" = ?')
-    .bind(collection, key)
-    .run();
+  requireCollection(session, collection);
+  await env.DB.batch([
+    env.DB.prepare(
+      'DELETE FROM cms_content WHERE collection = ? AND "key" = ?'
+    ).bind(collection, key),
+    logStatement(env, session.email, 'deleted', `${collection} / ${key}`),
+  ]);
   return json({ ok: true });
 };
 
@@ -532,14 +909,16 @@ const listLeads = async (env: Env): Promise<Response> => {
 const patchLead = async (
   request: Request,
   env: Env,
+  session: Session,
   id: number
 ): Promise<Response> => {
   const body = await readJson(request, 1_000);
   const status = typeof body.status === 'string' ? body.status : '';
   if (!LEAD_STATUSES.includes(status)) throw new HttpError(400, 'Invalid status');
-  await env.DB.prepare('UPDATE leads SET status = ? WHERE id = ?')
-    .bind(status, id)
-    .run();
+  await env.DB.batch([
+    env.DB.prepare('UPDATE leads SET status = ? WHERE id = ?').bind(status, id),
+    logStatement(env, session.email, 'marked a lead', `#${id} ${status}`),
+  ]);
   return json({ ok: true });
 };
 
@@ -565,27 +944,54 @@ const route = async (
   if (pathname === '/api/admin/login' && method === 'POST') {
     return login(request, env);
   }
+  if (pathname === '/api/admin/accept-invite' && method === 'POST') {
+    return readInvite(request, env);
+  }
 
   if (pathname.startsWith('/api/admin/')) {
     const session = await requireAdmin(request, env);
     if (pathname === '/api/admin/me' && method === 'GET') {
-      return json({ email: session.sub, expiresAt: session.exp });
+      return json(sessionBody(session));
     }
     if (pathname === '/api/admin/rows') {
-      if (method === 'GET') return listRows(url, env);
-      if (method === 'PUT') return putRow(request, env);
-      if (method === 'DELETE') return deleteRow(url, env);
+      if (method === 'GET') return listRows(url, env, session);
+      if (method === 'PUT') return putRow(request, env, session);
+      if (method === 'DELETE') return deleteRow(url, env, session);
     }
     if (pathname === '/api/admin/rows/bulk' && method === 'PUT') {
-      return putRowsBulk(request, env);
+      return putRowsBulk(request, env, session);
     }
     if (pathname === '/api/admin/upload' && method === 'POST') {
       return upload(request, url, env);
     }
-    if (pathname === '/api/admin/leads' && method === 'GET') return listLeads(env);
+    if (pathname === '/api/admin/leads' && method === 'GET') {
+      requireLeads(session);
+      return listLeads(env);
+    }
     const leadMatch = pathname.match(/^\/api\/admin\/leads\/(\d+)$/);
     if (leadMatch && method === 'PATCH') {
-      return patchLead(request, env, Number(leadMatch[1]));
+      requireLeads(session);
+      return patchLead(request, env, session, Number(leadMatch[1]));
+    }
+    const staffMatch = pathname.match(
+      /^\/api\/admin\/staff(?:\/(\d+)(\/invite)?)?$/
+    );
+    if (staffMatch) {
+      if (session.role !== 'owner') {
+        throw new HttpError(403, 'Only the owner can manage the team');
+      }
+      const [, id, invite] = staffMatch;
+      if (!id && method === 'GET') return listStaff(env);
+      if (!id && method === 'POST') return addStaff(request, env, session);
+      if (invite && method === 'POST') {
+        return renewInvite(env, session, Number(id));
+      }
+      if (id && !invite && method === 'PATCH') {
+        return patchStaff(request, env, session, Number(id));
+      }
+      if (id && !invite && method === 'DELETE') {
+        return removeStaff(env, session, Number(id));
+      }
     }
   }
   throw new HttpError(404, 'Not found');

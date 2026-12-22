@@ -33,6 +33,11 @@ export interface AdminSession {
   email: string;
   /** Expiry as epoch seconds. */
   expiresAt: number;
+  name?: string;
+  /** Sessions saved before staff logins existed have none of these: the owner. */
+  role?: 'owner' | 'staff';
+  access?: 'all' | 'projects' | 'content';
+  canLeads?: boolean;
 }
 
 const SESSION_KEY = 'icm_admin_session';

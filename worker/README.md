@@ -33,10 +33,16 @@ For local development copy `.dev.vars.example` to `.dev.vars` (git-ignored) and 
 Public: `GET /api/cms` · `POST /api/leads` · `GET /img/<folder>/<file>`  
 Admin (header `Authorization: Bearer <token>` except login): `POST /api/admin/login` ·
 `GET /api/admin/me` · `GET | PUT | DELETE /api/admin/rows` · `PUT /api/admin/rows/bulk` ·
-`POST /api/admin/upload` · `GET /api/admin/leads` · `PATCH /api/admin/leads/:id`
+`POST /api/admin/upload` · `GET /api/admin/leads` · `PATCH /api/admin/leads/:id` ·
+`POST /api/admin/accept-invite` (no token needed)  
+Owner only: `GET | POST /api/admin/staff` · `PATCH | DELETE /api/admin/staff/:id` ·
+`POST /api/admin/staff/:id/invite`
 
 ## Notes
 
 - `ALLOWED_ORIGINS` (in `wrangler.jsonc`) lists the browser origins the API answers; add any new site address there.
 - Uploaded SVGs are served with a sandboxing Content-Security-Policy so scripts inside them can never run.
+- The owner signs in with `ADMIN_EMAIL` / `ADMIN_PASSWORD`; staff are rows in the `staff` table, invited from the Team tab.
+- Staff passwords are keyed with `AUTH_SECRET`. After changing it, send every staff member a new link.
+- Run `npm run db:remote` before deploying a version that adds tables.
 - Failed logins are recorded in `login_failures` to throttle guessing (5 per address / 30 total per 15 minutes).

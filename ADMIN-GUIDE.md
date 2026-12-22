@@ -9,7 +9,8 @@ Everything is done in a normal web page with forms and buttons.
 
 1. Open this address in your browser:
    **https://infinitycoolmaster.com/admin/**
-2. Type your **email** and **password** (given to you by the administrator).
+2. Type your **email** and **password**. First time? Open the invite link you
+   were sent and choose your own password. The link works once, for 7 days.
 3. Click **Sign in**.
 
 You now see the **Content Manager**. On the left is a menu:
@@ -25,6 +26,9 @@ You now see the **Content Manager**. On the left is a menu:
 | Partners & Clients | The logo strips |
 | Benefits / Services / Sectors | The home-page content blocks |
 | Contact Channels | Address, phone, email, social links |
+| Team | Owner only: staff logins and recent changes |
+
+You only see the items your login includes.
 
 **Golden rule:** when you press **Save**, the change is live immediately.
 Visitors see it the next time they open or refresh the page. There is no
@@ -201,7 +205,23 @@ Tip: check this tab **every working day** — fast replies win customers.
 
 ---
 
-## 9. If something goes wrong
+## 9. Team logins (owner only)
+
+**Never share your own login.** Give each person their own under **Team**:
+
+1. Type their name and email, choose what they can edit, and tick
+   **Can see customer leads** only if they need it.
+2. Click **Create invite link**, then **Copy link** and send it to them
+   privately (LINE or email). The website does not send it for you.
+3. They open it and choose their own password.
+
+- **Forgot the password?** Click **Reset password** and send the new link.
+- **Someone leaves?** Click **Block** or **Remove**. It takes effect at once.
+- **Recent changes** shows who saved or deleted what, and when.
+
+---
+
+## 10. If something goes wrong
 
 - A change doesn't appear? Refresh the website page (F5). On a phone,
   close and reopen the browser tab.

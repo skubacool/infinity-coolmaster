@@ -4,6 +4,7 @@ import { isApiConfigured } from '../../../lib/apiClient';
 import {
   AdminSession,
   getSession,
+  refreshSession,
   onAuthChange,
   signOut,
 } from '../../../apis/admin';
@@ -15,6 +16,8 @@ import SectionText from './sections/section-text';
 import SectionMedia from './sections/section-media';
 import SectionCollection from './sections/section-collection';
 import SectionLeads from './sections/section-leads';
+import SectionStaff from './sections/section-staff';
+import SectionInvite from './sections/section-invite';
 
 interface Tab {
   id: string;
@@ -28,12 +31,38 @@ const TABS: Tab[] = [
   ...listCollections.map((c) => ({ id: c.collection, label: c.label })),
 ];
 
+/** The API enforces the same rules; this only hides what would be refused. */
+const tabsFor = (session: AdminSession): Tab[] => {
+  const owner = (session.role ?? 'owner') === 'owner';
+  const tabs = TABS.filter((tab) => {
+    if (tab.id === 'leads') return owner || session.canLeads;
+    if (session.access !== 'projects') return true;
+    return tab.id === 'first_project' || tab.id === 'projects';
+  });
+  return owner ? [...tabs, { id: 'staff', label: 'Team' }] : tabs;
+};
+
+/** The one-time token from an invite link, taken out of the address at once. */
+const takeInvite = (): string => {
+  if (typeof window === 'undefined') return '';
+  const token = window.location.hash.match(/^#invite=([\w-]+)$/)?.[1] ?? '';
+  if (token) window.history.replaceState(null, '', window.location.pathname);
+  return token;
+};
+const inviteFromLink = takeInvite();
+
 /** Hidden content manager at /admin/ — protected by a signed login token (see /worker). */
 const ScreenAdmin = () => {
   const [session, setSession] = useState<AdminSession | null | undefined>(
     undefined
   );
-  const [activeTab, setActiveTab] = useState<string>('leads');
+  const [chosenTab, setActiveTab] = useState<string>('');
+  const [invite, setInvite] = useState(inviteFromLink);
+
+  const tabs = useMemo(() => (session ? tabsFor(session) : []), [session]);
+  const activeTab = tabs.some((tab) => tab.id === chosenTab)
+    ? chosenTab
+    : (tabs[0]?.id ?? '');
 
   useEffect(() => {
     document.title = 'Content Manager — Infinity CoolMaster';
@@ -45,6 +74,8 @@ const ScreenAdmin = () => {
     (async () => {
       setSession(await getSession());
       unsubscribe = onAuthChange(setSession);
+      // A 401 signs the person out; when offline the saved session stands.
+      refreshSession().catch(() => {});
     })();
     return () => unsubscribe();
   }, []);
@@ -53,6 +84,7 @@ const ScreenAdmin = () => {
     if (activeTab === 'text') return <SectionText />;
     if (activeTab === 'images') return <SectionMedia />;
     if (activeTab === 'leads') return <SectionLeads />;
+    if (activeTab === 'staff') return <SectionStaff />;
     const schema = listCollections.find((c) => c.collection === activeTab);
     if (!schema) return null;
     // key forces a clean reload when switching collections
@@ -80,6 +112,10 @@ const ScreenAdmin = () => {
         <Loading />
       </div>
     );
+  }
+
+  if (invite) {
+    return <SectionInvite token={invite} onDone={() => setInvite('')} />;
   }
 
   if (!session) return <SectionLogin />;
@@ -116,7 +152,7 @@ const ScreenAdmin = () => {
       <div className="mx-auto w-full max-w-[1280px] px-6 py-6 gap-6 flex-1 flex flex-col lg:flex-row items-stretch lg:items-start">
         <nav className="lg:w-56 flex-shrink-0">
           <ul className="gap-1 flex flex-row lg:flex-col flex-wrap">
-            {TABS.map((tab) => (
+            {tabs.map((tab) => (
               <li key={tab.id}>
                 <button
                   type="button"
