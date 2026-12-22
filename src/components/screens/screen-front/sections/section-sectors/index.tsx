@@ -1,52 +1,73 @@
+import { Link } from 'react-router-dom';
+
 import { l } from '../../../../../utils/localization-utils';
 import { useVmScreen } from '../../../../../stores/vm-screen';
 import { useVmScreenFront } from '../../../../../stores/vm-screen-front';
-import SafeArea from '../../../../_commons/safe-area';
-import { Link } from 'react-router-dom';
-
+import { SECTOR_PAGE_BY_KEY, siteMeta } from '../../../../../seo/pages';
 import { paths } from '../../../../../config/routes';
-import { SECTOR_PAGE_BY_KEY } from '../../../../../seo/pages';
-import SectorCard from '../../../../_commons/sector-card';
+import SafeArea from '../../../../_commons/safe-area';
+import Icon from '../../../../_commons/icon';
 
-/** Target market sectors served by the CaaS offering. */
+/** Every sector is one large link to its own page. */
 const SectionSectors = () => {
   const { locale = 'en', localizations = [] } = useVmScreen();
   const { sectors = [] } = useVmScreenFront();
+  const meta = siteMeta(locale);
 
-  if (!sectors.length) return null;
   return (
-    <section className="py-12 lg:py-20 bg-bg-base flex flex-col justify-start items-stretch">
+    <section className="py-14 lg:py-24 bg-bg-soft flex flex-col">
       <SafeArea>
-        <div className="gap-y-10 lg:gap-y-14 flex flex-col justify-start items-stretch">
-          <div className="gap-y-3 flex flex-col justify-start items-center">
-            <h2 className="text-center text-text-main text-2xl lg:text-4hxl font-semibold">
-              {l(locale, localizations, 'front.title-sectors')}
-            </h2>
-            <p className="text-center text-text-muted text-base lg:text-lg max-w-[720px]">
-              {l(locale, localizations, 'front.excerpt-sectors')}
-            </p>
-          </div>
-          <ul className="gap-5 lg:gap-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-            {sectors.map((sector) => {
-              const { id, key } = sector;
-              const page = SECTOR_PAGE_BY_KEY[key];
-              return (
-                <li key={id}>
-                  {page ? (
-                    <Link
-                      className="block h-full"
-                      to={paths.page(locale, page)}
-                    >
-                      <SectorCard locale={locale} sector={sector} />
-                    </Link>
-                  ) : (
-                    <SectorCard locale={locale} sector={sector} />
-                  )}
-                </li>
-              );
-            })}
-          </ul>
+        <div className="gap-y-4 flex flex-col">
+          <h2 className="section-title">
+            {l(locale, localizations, 'front.title-sectors')}
+          </h2>
+          <p className="section-lead">
+            {l(locale, localizations, 'front.excerpt-sectors')}
+          </p>
         </div>
+        <ul className="mt-8 border-t border-sep-smoke grid grid-cols-1 lg:grid-cols-2 lg:gap-x-12">
+          {sectors.map((sector) => {
+            const page = SECTOR_PAGE_BY_KEY[sector.key];
+            const row = (
+              <>
+                <Icon
+                  name={sector.icon}
+                  size={26}
+                  className="mt-0.5 flex-shrink-0 text-text-main"
+                />
+                <span className="flex-1">
+                  <span className="block text-lg lg:text-xl font-semibold text-text-main group-hover:underline underline-offset-4">
+                    {page ? meta.pages[page].label : sector.title[locale]}
+                  </span>
+                  <span className="mt-1 block leading-relaxed text-text-muted">
+                    {sector.excerpt[locale]}
+                  </span>
+                </span>
+              </>
+            );
+            return (
+              <li key={sector.id} className="border-b border-sep-smoke">
+                {page ? (
+                  <Link
+                    to={paths.page(locale, page)}
+                    className="group h-full py-5 gap-x-4 flex flex-row items-start"
+                  >
+                    {row}
+                    <Icon
+                      name="arrow-right"
+                      size={20}
+                      className="mt-1 flex-shrink-0 text-brand-blue-ink"
+                    />
+                  </Link>
+                ) : (
+                  <div className="py-5 gap-x-4 flex flex-row items-start">
+                    {row}
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ul>
       </SafeArea>
     </section>
   );

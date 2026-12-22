@@ -6,9 +6,9 @@ export default {
       colors: {
         // ---- Infinity CoolMaster corporate tokens ----
         'bg-base': '#FFFFFF',
-        'bg-soft': '#F8FAFC', // slate-50 — secondary surfaces
-        'text-main': '#0F172A', // deep corporate navy
-        'text-muted': '#475569', // slate-600 — secondary copy
+        'bg-soft': '#F1F6F6', // cool pale tint — secondary surfaces
+        'text-main': '#0E2438', // navy from the logo wordmark
+        'text-muted': '#44586A', // secondary copy
         'brand-green': '#10B981', // energy savings / sustainability
         'brand-blue': '#38BDF8', // chilled water / cooling dynamics
         'brand-green-soft': '#ECFDF5',
@@ -17,8 +17,8 @@ export default {
         'brand-green-ink': '#047F5C',
         'brand-blue-ink': '#0275B3',
         'brand-blue-soft': '#F0F9FF',
-        navy: '#0F172A',
-        'navy-800': '#1E293B',
+        navy: '#0E2438',
+        'navy-800': '#1C3A55',
 
         // Translucent helpers
         'navy-a70': 'rgba(15, 23, 42, .7)',
@@ -33,28 +33,24 @@ export default {
         'blue-a10': 'rgba(56, 189, 248, .1)',
 
         // Neutral separators / supporting grays (bright palette)
-        'sep-pale': '#F1F5F9',
-        'sep-light': '#E2E8F0',
-        'sep-smoke': '#CBD5E1',
-        'title-pale': '#64748B',
+        'sep-pale': '#E3EBEC',
+        'sep-light': '#CFDBDD',
+        'sep-smoke': '#B4C4C7',
+        'title-pale': '#566A7A',
         placeholder: '#94A3B8',
-        'title-light': '#64748B',
-        pale: '#F8FAFC',
-        'date-light': '#64748B',
+        'title-light': '#566A7A',
+        pale: '#F1F6F6',
+        'date-light': '#566A7A',
       },
       backgroundImage: {
-        // Signature gradient mirroring the infinity-loop logo (green -> blue)
-        'gradient-caas': 'linear-gradient(90deg, #10B981 0%, #38BDF8 100%)',
-        'gradient-caas-soft':
-          'linear-gradient(135deg, rgba(16,185,129,.08) 0%, rgba(56,189,248,.10) 100%)',
-        'gradient-hero':
-          'linear-gradient(160deg, #FFFFFF 0%, #F0F9FF 45%, #ECFDF5 100%)',
+        // Flat fills. The names are kept because many components use them.
+        'gradient-caas': 'linear-gradient(#047F5C, #047F5C)',
+        'gradient-caas-soft': 'linear-gradient(#F1F6F6, #F1F6F6)',
+        'gradient-hero': 'linear-gradient(#F1F6F6, #F1F6F6)',
       },
       boxShadow: {
-        premium:
-          '0 1px 2px rgba(15, 23, 42, .04), 0 8px 24px rgba(15, 23, 42, .06)',
-        'premium-md':
-          '0 2px 4px rgba(15, 23, 42, .04), 0 12px 32px rgba(15, 23, 42, .08)',
+        premium: '0 1px 2px rgba(14, 36, 56, .05)',
+        'premium-md': '0 6px 20px rgba(14, 36, 56, .10)',
       },
       fontSize: {
         '2xs': '.65rem',

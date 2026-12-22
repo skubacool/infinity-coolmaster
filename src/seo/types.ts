@@ -64,7 +64,4 @@ export interface SiteMeta {
   resourcesGuides: string;
   sectorsTitle: string;
   sectorLinkLabel: string;
-  calculatorTeaserTitle: string;
-  calculatorTeaserText: string;
-  calculatorTeaserLink: string;
 }

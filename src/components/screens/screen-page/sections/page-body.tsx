@@ -25,7 +25,7 @@ const PageBodyView = (props: PageBodyViewProps) => {
           <div className="w-full max-w-[880px] min-w-0 gap-y-12 flex flex-col justify-start items-stretch">
             {body.sections.map((section) => (
               <div key={section.heading} className="gap-y-4 flex flex-col">
-                <h2 className="text-2xl lg:text-3hxl font-semibold tracking-tight text-text-main">
+                <h2 className="text-2xl lg:text-[1.75rem] font-semibold text-text-main">
                   {section.heading}
                 </h2>
                 {section.paragraphs?.map((text) => (
@@ -44,7 +44,7 @@ const PageBodyView = (props: PageBodyViewProps) => {
                         className="gap-x-3 flex flex-row items-start text-base lg:text-lg text-text-muted"
                       >
                         <span className="mt-1 flex-shrink-0 text-brand-green-ink">
-                          <Icon name="guaranteed" size={18} />
+                          <Icon name="check" size={18} />
                         </span>
                         <span>{item}</span>
                       </li>
@@ -52,7 +52,7 @@ const PageBodyView = (props: PageBodyViewProps) => {
                   </ul>
                 )}
                 {section.table && (
-                  <div className="overflow-x-auto rounded-xl border border-sep-pale">
+                  <div className="overflow-x-auto rounded-lg border border-sep-light">
                     <table className="w-full min-w-[560px] text-left text-sm lg:text-base">
                       <thead className="bg-bg-soft">
                         <tr>
@@ -135,24 +135,24 @@ const PageBodyView = (props: PageBodyViewProps) => {
 
             {body.faqs && body.faqs.length > 0 && (
               <div className="gap-y-4 flex flex-col">
-                <h2 className="text-2xl lg:text-3hxl font-semibold tracking-tight text-text-main">
+                <h2 className="text-2xl lg:text-[1.75rem] font-semibold text-text-main">
                   {faqTitle}
                 </h2>
-                <div className="gap-y-3 flex flex-col">
+                <div className="border-t border-sep-smoke flex flex-col">
                   {body.faqs.map((faq) => (
                     <details
                       key={faq.question}
-                      className="card-premium group overflow-hidden"
+                      className="group border-b border-sep-smoke"
                     >
-                      <summary className="cursor-pointer select-none list-none px-6 py-5 gap-x-4 flex flex-row items-center">
+                      <summary className="cursor-pointer select-none list-none py-5 gap-x-4 flex flex-row items-center">
                         <h3 className="flex-1 text-base lg:text-lg font-semibold text-text-main">
                           {faq.question}
                         </h3>
                         <span className="flex-shrink-0 text-brand-blue-ink transition-transform duration-200 group-open:rotate-180">
-                          <Icon name="arrow-down" size={18} />
+                          <Icon name="chevron-down" size={18} />
                         </span>
                       </summary>
-                      <p className="px-6 pb-6 text-sm lg:text-base leading-relaxed text-text-muted">
+                      <p className="pb-6 leading-relaxed text-text-muted">
                         {faq.answer}
                       </p>
                     </details>

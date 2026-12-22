@@ -12,7 +12,7 @@ import { FIRST_PROJECT } from './first-project';
 const HOW_IT_WORKS = [
   'We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.',
   'Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.',
-  'You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.',
+  'You pay for efficient cooling out of the savings the new plant creates.',
   'A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.',
   'Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.',
 ];
@@ -31,7 +31,7 @@ const COMMON_FAQS = {
   disruption: {
     question: 'Will installation disrupt our operations?',
     answer:
-      'No. Work is planned around your operating schedule, switchovers happen off-hours, and redundancy is kept in place throughout, so cooling never stops.',
+      'We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.',
   },
   end: {
     question: 'What happens at the end of the contract?',
@@ -173,7 +173,8 @@ const pages: PageBodies = {
       {
         heading: 'Plastics and packaging manufacturers',
         paragraphs: [
-          'In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins. ' + FIRST_PROJECT.statusLine.en,
+          'In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins. ' +
+            FIRST_PROJECT.statusLine.en,
         ],
         bullets: [
           'Stable mould water temperatures for consistent parts and cycle times.',

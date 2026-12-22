@@ -16,7 +16,7 @@ export const KeyPointsBox = (props: { locale: Locale; text?: string }) => {
   return (
     <aside
       aria-label={siteMeta(locale).keyPointsTitle}
-      className="mb-10 rounded-2xl border border-sep-pale bg-gradient-caas-soft p-6 lg:p-7 gap-y-3 flex flex-col"
+      className="mb-10 rounded-lg border border-sep-pale bg-gradient-caas-soft p-6 lg:p-7 gap-y-3 flex flex-col"
     >
       <span className="text-sm font-semibold uppercase tracking-wider text-brand-green-ink">
         {siteMeta(locale).keyPointsTitle}
@@ -40,7 +40,7 @@ export const TableOfContents = (props: {
   return (
     <nav
       aria-label={siteMeta(locale).tocTitle}
-      className="mb-10 rounded-2xl border border-sep-pale p-6 gap-y-3 flex flex-col"
+      className="mb-10 rounded-lg border border-sep-pale p-6 gap-y-3 flex flex-col"
     >
       <span className="text-sm font-semibold uppercase tracking-wider text-title-light">
         {siteMeta(locale).tocTitle}
@@ -89,7 +89,7 @@ export const ShareBar = (props: {
     },
   ];
   const buttonClass =
-    'rounded-full border border-sep-light px-4 py-2 text-sm font-medium text-text-main hover:border-brand-blue hover:text-brand-blue-ink transition-colors';
+    'rounded-md border border-sep-light px-4 py-2 text-sm font-medium text-text-main hover:border-brand-blue hover:text-brand-blue-ink transition-colors';
   return (
     <div className="mt-10 gap-3 flex flex-row flex-wrap items-center">
       <span className="text-sm font-semibold uppercase tracking-wider text-title-light mr-1">

@@ -36,6 +36,54 @@ export const FIRST_PROJECT = {
     en: 'Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.',
     th: 'อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570',
   },
+  /** Client scale, from their own website (see clientFacts). */
+  scale: [
+    {
+      value: { en: '100+ machines', th: 'มากกว่า 100 เครื่อง' },
+      label: { en: 'Injection moulding', th: 'เครื่องฉีดพลาสติก' },
+    },
+    {
+      value: { en: '28,000+ tonnes', th: 'กว่า 28,000 ตัน' },
+      label: { en: 'Yearly production capacity', th: 'กำลังการผลิตต่อปี' },
+    },
+    {
+      value: { en: 'ISO 9001, 14001', th: 'ISO 9001, 14001' },
+      label: { en: 'Client certifications', th: 'การรับรองของลูกค้า' },
+    },
+  ],
+  /** The timeline shown with the project. Keep in step with statusLine. */
+  stages: [
+    {
+      title: { en: 'Design and installation', th: 'ออกแบบและติดตั้ง' },
+      when: { en: 'Before commissioning', th: 'ก่อนการทดสอบระบบ' },
+    },
+    {
+      title: { en: 'Testing and commissioning', th: 'ทดสอบและเดินระบบ' },
+      when: {
+        en: 'Until the end of January 2027',
+        th: 'ถึงสิ้นเดือนมกราคม 2570',
+      },
+    },
+    {
+      title: { en: 'Commercial operation', th: 'เดินระบบเชิงพาณิชย์' },
+      when: {
+        en: 'Expected around February 2027',
+        th: 'คาดว่าประมาณเดือนกุมภาพันธ์ 2570',
+      },
+    },
+    {
+      title: {
+        en: 'Verified savings published',
+        th: 'เผยแพร่ผลประหยัดที่พิสูจน์แล้ว',
+      },
+      when: {
+        en: 'After the first signed monthly reports',
+        th: 'หลังรายงานรายเดือนฉบับแรก ๆ ได้รับการลงนาม',
+      },
+    },
+  ],
+  /** Index in `stages` of the stage under way now. */
+  currentStage: 1,
   /**
    * Fill this in once the first monthly M&V report is signed off, and a
    * "verified savings" line appears next to the status on every page that

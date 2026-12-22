@@ -57,7 +57,7 @@ const ActivityBoxDetails = (
 
   const dateAndType = useMemo(() => {
     return (
-      <div className="mt-4 gap-x-3 flex flex-row justify-start items-center text-xs lg:text-sm uppercase tracking-wide">
+      <div className="mt-4 gap-x-3 flex flex-row justify-start items-center text-xs lg:text-sm">
         <span className="block text-date-light">
           {localizedDate(locale, publishedAt)}
         </span>
@@ -90,7 +90,7 @@ const ActivityBoxDetails = (
       <TitleTag
         className={`${
           mode === ActivityBoxDetailsMode.full
-            ? 'mt-4 text-xl lg:text-2xl'
+            ? 'mt-3 text-lg lg:text-xl'
             : 'mt-6 text-2xl lg:text-3hxl'
         } font-semibold leading-[1.25] text-text-main ${titleLineClamp}`}
       >
@@ -98,7 +98,7 @@ const ActivityBoxDetails = (
       </TitleTag>
       {mode === ActivityBoxDetailsMode.title ? dateAndType : null}
       {mode !== ActivityBoxDetailsMode.full || !excerpt ? null : (
-        <span className="mt-5 lg:mt-3 text-base text-text-muted line-clamp-3">
+        <span className="mt-3 text-base text-text-muted line-clamp-3">
           {localizedExcerpt}
         </span>
       )}

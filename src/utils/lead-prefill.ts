@@ -11,6 +11,8 @@ export interface LeadPrefill {
 }
 
 const KEY = 'icm_lead_prefill';
+/** Fired when the bill changes, so a form already on the page updates. */
+export const PREFILL_EVENT = 'icm:lead-prefill';
 let current: LeadPrefill | null = null;
 
 export const setLeadPrefill = (value: LeadPrefill): void => {
@@ -20,6 +22,7 @@ export const setLeadPrefill = (value: LeadPrefill): void => {
   } catch {
     /* storage can be blocked; the in-memory copy still works */
   }
+  window.dispatchEvent(new Event(PREFILL_EVENT));
 };
 
 export const getLeadPrefill = (): LeadPrefill | null => {

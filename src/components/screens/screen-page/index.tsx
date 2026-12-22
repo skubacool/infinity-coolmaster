@@ -19,6 +19,7 @@ import FitCheck from './sections/fit-check';
 import { useVmScreenPage } from '../../../stores/vm-screen-page';
 import ProjectGrid from '../../_commons/project-grid';
 import LayoutStandard from '../../layouts/layout-standard';
+import PageHead from '../../_commons/page-head';
 import SafeArea from '../../_commons/safe-area';
 import SectionEstimator from '../screen-front/sections/section-estimator';
 import SectionContact from '../screen-front/sections/section-contact';
@@ -73,26 +74,26 @@ const ScreenPage = () => {
 
   return (
     <LayoutStandard>
-      <section className="pt-16 lg:pt-24 pb-4 bg-bg-base flex flex-col justify-start items-stretch">
-        <SafeArea>
-          <div className="max-w-[880px] gap-y-5 flex flex-col justify-start items-start">
-            <nav aria-label="Breadcrumb" className="text-sm text-text-muted">
-              <Link
-                className="hover:text-brand-blue-ink"
-                to={paths.home(locale)}
-              >
-                {meta.homeLabel}
-              </Link>
-              <span className="mx-2">/</span>
-              <span>{text.label}</span>
-            </nav>
-            <h1 className="text-4xl lg:text-6hxl font-semibold leading-[1.15] text-text-main">
-              {text.h1}
-            </h1>
-            <p className="text-base lg:text-xl text-text-muted">{text.intro}</p>
-          </div>
-        </SafeArea>
-      </section>
+      <PageHead
+        locale={locale}
+        label={text.label}
+        title={text.h1}
+        intro={text.intro}
+      >
+        {SECTOR_PAGES.includes(page) && (
+          <>
+            <Link className="btn-caas" to={paths.contact(locale)}>
+              {meta.ctaAudit}
+            </Link>
+            <Link
+              className="btn-outline"
+              to={paths.page(locale, 'savings-calculator')}
+            >
+              {meta.pages['savings-calculator'].label}
+            </Link>
+          </>
+        )}
+      </PageHead>
 
       {page === 'savings-calculator' && <SectionEstimator />}
       {page === 'cooling-contract-calculator' && (
@@ -107,13 +108,13 @@ const ScreenPage = () => {
       {page === 'chiller-efficiency-check' && (
         <EfficiencyCheck locale={locale} />
       )}
-      {page === 'contact' && <SectionContact />}
+      {page === 'contact' && <SectionContact showPitch={false} />}
 
       {/* The savings calculator is the single entry point: no competing tool chips. */}
       {RESOURCE_TOOL_PAGES.includes(page) && page !== 'savings-calculator' && (
         <nav
           aria-label={meta.moreTools}
-          className="pb-4 flex flex-col justify-start items-stretch"
+          className="pt-8 flex flex-col justify-start items-stretch"
         >
           <SafeArea>
             <div className="max-w-[880px] gap-3 flex flex-row flex-wrap items-center">
@@ -123,7 +124,7 @@ const ScreenPage = () => {
               {RESOURCE_TOOL_PAGES.filter((key) => key !== page).map((key) => (
                 <Link
                   key={key}
-                  className="rounded-full border border-sep-light bg-white px-4 py-2 text-sm font-medium text-brand-blue-ink hover:border-brand-blue"
+                  className="rounded-md border border-sep-light bg-white px-4 py-2 text-sm font-medium text-brand-blue-ink hover:border-brand-blue-ink"
                   to={paths.page(locale, key)}
                 >
                   {meta.pages[key].label}
@@ -186,7 +187,7 @@ const ScreenPage = () => {
       {body && page !== 'contact' && (
         <section className="py-12 lg:py-16 flex flex-col justify-start items-stretch">
           <SafeArea>
-            <div className="mx-auto w-full max-w-[960px] card-premium bg-gradient-caas-soft p-7 lg:p-10 gap-6 flex flex-col lg:flex-row justify-between items-start lg:items-center">
+            <div className="w-full rounded-lg bg-[#E9F3F0] p-7 lg:p-10 gap-6 flex flex-col lg:flex-row justify-between items-start lg:items-center">
               <p className="text-xl lg:text-2xl font-semibold text-text-main">
                 {meta.pages.contact.intro}
               </p>
@@ -205,7 +206,7 @@ const ScreenPage = () => {
         <section className="py-12 lg:py-16 flex flex-col justify-start items-stretch">
           <SafeArea>
             <div className="max-w-[880px] gap-y-6 flex flex-col justify-start items-stretch">
-              <p className="rounded-xl border border-dashed border-sep-smoke bg-bg-soft p-5 text-sm text-text-muted">
+              <p className="rounded-lg border border-dashed border-sep-smoke bg-bg-soft p-5 text-sm text-text-muted">
                 {meta.draftNotice}
               </p>
               <ul className="gap-y-3 flex flex-col list-disc pl-6 text-base text-text-muted">

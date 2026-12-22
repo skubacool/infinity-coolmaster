@@ -4,13 +4,16 @@ import { useLocation } from 'react-router-dom';
 import { useVmScreenFront } from '../../../stores/vm-screen-front';
 import Nav from '../../_commons/nav';
 import Footer from '../../_commons/footer';
-import SectionSlogan from './sections/section-slogan';
-import SectionBenefits from './sections/section-benefits';
-import SectionBusiness from './sections/section-business';
+import SectionHero from './sections/section-hero';
+import SectionTerms from './sections/section-terms';
+import SectionFirstProject from './sections/section-first-project';
+import SectionProjects from './sections/section-projects';
+import SectionGuarantee from './sections/section-guarantee';
+import SectionCompare from './sections/section-compare';
 import SectionProcess from './sections/section-process';
 import SectionSectors from './sections/section-sectors';
-import SectionCalculatorTeaser from './sections/section-calculator-teaser';
-import SectionProjects from './sections/section-projects';
+import SectionRoles from './sections/section-roles';
+import SectionCompany from './sections/section-company';
 import SectionImpact from './sections/section-impact';
 import SectionActivities from './sections/section-activities';
 import SectionFaq from './sections/section-faq';
@@ -21,7 +24,7 @@ const ScreenFront = (): ReactElement => {
   const { hash } = useLocation();
 
   const vmScreenFront = useVmScreenFront();
-  const { loading, partners = [] } = vmScreenFront;
+  const { loading, partners = [], projects = [] } = vmScreenFront;
 
   useEffect(() => {
     if (!vmScreenFront.bind) return;
@@ -45,19 +48,22 @@ const ScreenFront = (): ReactElement => {
   return (
     <div className="flex flex-col justify-start items-stretch">
       <Nav />
-      <SectionSlogan />
+      <SectionHero />
+      <SectionTerms />
       {loading || (
         <>
-          <SectionBenefits />
-          <SectionBusiness />
+          {/* Case studies replace the first-project panel once they exist. */}
+          {projects.length ? <SectionProjects /> : <SectionFirstProject />}
+          <SectionGuarantee />
+          <SectionCompare />
           <SectionProcess />
           <SectionSectors />
-          <SectionCalculatorTeaser />
-          <SectionProjects />
+          <SectionRoles />
+          <SectionCompany />
           <SectionPartners partners={partners} />
           <SectionImpact />
-          <SectionActivities />
           <SectionFaq />
+          <SectionActivities />
           <SectionContact />
           <Footer />
         </>

@@ -2,6 +2,7 @@ import {
   FormEvent,
   PropsWithChildren,
   useCallback,
+  useEffect,
   useMemo,
   useState,
 } from 'react';
@@ -16,7 +17,11 @@ import { Link } from 'react-router-dom';
 import { paths } from '../../../config/routes';
 import { siteMeta } from '../../../seo/pages';
 import { trackLead } from '../../../utils/analytics';
-import { billToRange, getLeadPrefill } from '../../../utils/lead-prefill';
+import {
+  PREFILL_EVENT,
+  billToRange,
+  getLeadPrefill,
+} from '../../../utils/lead-prefill';
 
 export interface LeadFormProps {
   locale?: Locale;
@@ -60,7 +65,7 @@ const BILL_RANGES: { value: string; label: Record<Locale, string> }[] = [
 ];
 
 const inputClass =
-  'w-full rounded-xl border border-sep-light bg-white px-4 py-3 text-base text-text-main placeholder:text-placeholder focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue transition-shadow';
+  'w-full rounded-md border border-sep-smoke bg-white px-4 py-3 text-base text-text-main placeholder:text-placeholder focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue transition-shadow';
 
 const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
   const { locale = 'en', sectors = [] } = props;
@@ -78,6 +83,14 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
     prefill ? billToRange(prefill.bill) : ''
   );
   const [industry, setIndustry] = useState(prefill?.industry ?? '');
+  useEffect(() => {
+    const onPrefill = () => {
+      const next = getLeadPrefill();
+      if (next) setCurrentBill(billToRange(next.bill));
+    };
+    window.addEventListener(PREFILL_EVENT, onPrefill);
+    return () => window.removeEventListener(PREFILL_EVENT, onPrefill);
+  }, []);
   const [website, setWebsite] = useState(''); // honeypot — people never see it
   const [state, setState] = useState<SubmitState>('idle');
   const [validationError, setValidationError] = useState(false);
@@ -176,7 +189,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
       />
       <div className="gap-5 grid grid-cols-1 lg:grid-cols-2">
         <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
-          <span className="text-sm font-medium text-text-muted">
+          <span className="text-sm font-medium text-text-main">
             {t('form.company')} *
           </span>
           <input
@@ -189,7 +202,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
           />
         </label>
         <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
-          <span className="text-sm font-medium text-text-muted">
+          <span className="text-sm font-medium text-text-main">
             {t('form.contact-person')} *
           </span>
           <input
@@ -202,7 +215,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
           />
         </label>
         <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
-          <span className="text-sm font-medium text-text-muted">
+          <span className="text-sm font-medium text-text-main">
             {t('form.email')} *
           </span>
           <input
@@ -215,7 +228,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
           />
         </label>
         <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
-          <span className="text-sm font-medium text-text-muted">
+          <span className="text-sm font-medium text-text-main">
             {t('form.phone')}
           </span>
           <input
@@ -227,7 +240,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
           />
         </label>
         <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
-          <span className="text-sm font-medium text-text-muted">
+          <span className="text-sm font-medium text-text-main">
             {t('form.line-id')}
           </span>
           <input
@@ -241,27 +254,7 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
           />
         </label>
         <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
-          <span className="text-sm font-medium text-text-muted">
-            {t('form.current-bill')}
-          </span>
-          <select
-            className={inputClass}
-            name="current_bill"
-            value={currentBill}
-            onChange={(e) => setCurrentBill(e.target.value)}
-          >
-            <option value="" disabled>
-              {t('form.select-placeholder')}
-            </option>
-            {BILL_RANGES.map((range) => (
-              <option key={range.value} value={range.value}>
-                {range.label[locale]}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
-          <span className="text-sm font-medium text-text-muted">
+          <span className="text-sm font-medium text-text-main">
             {t('form.industry')} *
           </span>
           <select
@@ -281,12 +274,32 @@ const LeadForm = (props: PropsWithChildren<LeadFormProps>) => {
             ))}
           </select>
         </label>
+        <label className="lg:col-span-2 gap-y-1.5 flex flex-col justify-start items-stretch">
+          <span className="text-sm font-medium text-text-main">
+            {t('form.current-bill')}
+          </span>
+          <select
+            className={inputClass}
+            name="current_bill"
+            value={currentBill}
+            onChange={(e) => setCurrentBill(e.target.value)}
+          >
+            <option value="" disabled>
+              {t('form.select-placeholder')}
+            </option>
+            {BILL_RANGES.map((range) => (
+              <option key={range.value} value={range.value}>
+                {range.label[locale]}
+              </option>
+            ))}
+          </select>
+        </label>
       </div>
       {validationError && (
-        <p className="text-sm text-red-500">{t('form.required')}</p>
+        <p className="text-sm text-red-700">{t('form.required')}</p>
       )}
       {state === 'error' && (
-        <p className="text-sm text-red-500">{t('form.error-message')}</p>
+        <p className="text-sm text-red-700">{t('form.error-message')}</p>
       )}
       <button
         className="btn-caas disabled:opacity-60 disabled:cursor-not-allowed"

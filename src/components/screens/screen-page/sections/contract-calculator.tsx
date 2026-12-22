@@ -95,7 +95,7 @@ const annuity = (principal: number, ratePct: number, years: number): number => {
 };
 
 const inputClass =
-  'w-full rounded-xl border border-sep-light bg-white px-4 py-3 text-base text-text-main focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue';
+  'w-full rounded-lg border border-sep-light bg-white px-4 py-3 text-base text-text-main focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue';
 
 /** Line chart of cumulative benefit by year for both contracts. */
 const Chart = (props: {
@@ -283,7 +283,7 @@ const ContractCalculator = (props: { locale: Locale }) => {
             {field('rate', t.rate)}
           </div>
           <div
-            className="rounded-2xl bg-gradient-caas-soft p-6 gap-y-5 flex flex-col"
+            className="rounded-lg bg-gradient-caas-soft p-6 gap-y-5 flex flex-col"
             aria-live="polite"
           >
             <span className="text-sm font-semibold uppercase tracking-wider text-title-light">
@@ -292,7 +292,7 @@ const ContractCalculator = (props: { locale: Locale }) => {
             {result ? (
               <>
                 <div className="gap-4 grid grid-cols-1 sm:grid-cols-2">
-                  <div className="rounded-xl bg-white p-4 gap-y-1 flex flex-col ring-2 ring-brand-green">
+                  <div className="rounded-lg bg-white p-4 gap-y-1 flex flex-col ring-2 ring-brand-green">
                     <span className="gap-x-2 flex flex-row flex-wrap items-center text-sm font-semibold text-brand-green">
                       {t.caas}
                       <span className="rounded-full bg-brand-green px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-white">
@@ -316,7 +316,7 @@ const ContractCalculator = (props: { locale: Locale }) => {
                       {t.atMinimum}: {baht(result.caasMin)} / {t.perYear}
                     </span>
                   </div>
-                  <div className="rounded-xl bg-white p-4 gap-y-1 flex flex-col">
+                  <div className="rounded-lg bg-white p-4 gap-y-1 flex flex-col">
                     <span className="text-sm font-semibold text-brand-blue">
                       {t.lease}
                     </span>
@@ -359,7 +359,7 @@ const ContractCalculator = (props: { locale: Locale }) => {
                   labels={[t.caas, t.lease]}
                 />
                 {result.leaseYear !== null && (
-                  <p className="rounded-xl bg-white p-4 text-sm font-medium text-text-main">
+                  <p className="rounded-lg bg-white p-4 text-sm font-medium text-text-main">
                     {result.caasYear >= result.leaseYear
                       ? t.caasBetter(baht(result.caasYear - result.leaseYear))
                       : t.leaseBetter(

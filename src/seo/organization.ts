@@ -31,6 +31,14 @@ export const ORGANIZATION = {
   } | null,
   /** Mon–Fri 09:30–18:30; closed weekends and Thai public holidays. */
   openingHours: ['Mo-Fr 09:30-18:30'] as string[] | null,
+  /** Topics the site covers in depth. */
+  knowsAbout: [
+    'Cooling-as-a-Service',
+    'Chiller plant efficiency (kW/TR)',
+    'Chiller replacement',
+    'IPMVP measurement and verification',
+    'Energy performance contracting',
+  ],
   /** Fallback social profiles; the CMS contact list overrides these. */
   sameAs: [
     'https://www.linkedin.com/company/infinity-coolmaster',

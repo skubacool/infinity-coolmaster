@@ -8,8 +8,8 @@ const sectors: Sector[] = [
     icon: 'commercial',
     title: { en: 'Commercial', th: 'อาคารพาณิชย์' },
     excerpt: {
-      en: 'Office towers and mixed-use estates — comfort cooling at the lowest cost per square meter.',
-      th: 'อาคารสำนักงานและโครงการมิกซ์ยูส — ความเย็นสบายในต้นทุนต่อตารางเมตรที่ต่ำที่สุด',
+      en: 'Replace an ageing plant without a capital request, and lower the common-area energy cost.',
+      th: 'เปลี่ยนระบบเก่าโดยไม่ต้องขอตั้งงบลงทุน และลดค่าพลังงานส่วนกลาง',
     },
   },
   {
@@ -19,8 +19,8 @@ const sectors: Sector[] = [
     icon: 'industrial',
     title: { en: 'Industrial', th: 'โรงงานอุตสาหกรรม' },
     excerpt: {
-      en: 'Process and cold-chain cooling engineered for reliability, throughput and energy intensity targets.',
-      th: 'ความเย็นสำหรับกระบวนการผลิตและคลังความเย็น ออกแบบเพื่อความเสถียรและเป้าหมายการใช้พลังงาน',
+      en: 'Process cooling where stable temperatures decide cycle time and product quality.',
+      th: 'ความเย็นในกระบวนการผลิต ที่อุณหภูมิคงที่มีผลต่อรอบการผลิตและคุณภาพสินค้า',
     },
   },
   {
@@ -30,8 +30,8 @@ const sectors: Sector[] = [
     icon: 'healthcare',
     title: { en: 'Healthcare', th: 'โรงพยาบาล' },
     excerpt: {
-      en: 'Hospitals demand 24/7 uptime and strict air quality — we guarantee both, while cutting the bill.',
-      th: 'โรงพยาบาลต้องการความพร้อม 24/7 และคุณภาพอากาศที่เข้มงวด — เราการันตีทั้งสองพร้อมลดค่าไฟ',
+      en: 'Round-the-clock cooling with redundancy planned in, and the capital budget kept for medical equipment.',
+      th: 'ความเย็นตลอด 24 ชั่วโมงพร้อมแผนระบบสำรอง และเก็บงบลงทุนไว้สำหรับอุปกรณ์การแพทย์',
     },
   },
   {
@@ -41,8 +41,8 @@ const sectors: Sector[] = [
     icon: 'hospitality',
     title: { en: 'Hospitality', th: 'โรงแรมและรีสอร์ท' },
     excerpt: {
-      en: 'Hotels and resorts: guest comfort first, with savings that flow straight to GOP.',
-      th: 'โรงแรมและรีสอร์ท: ความสบายของแขกมาก่อน พร้อมผลประหยัดที่ส่งตรงถึงกำไรขั้นต้น',
+      en: 'Guest comfort first, with lower energy cost going straight to gross operating profit.',
+      th: 'ความสบายของแขกมาก่อน และค่าพลังงานที่ลดลงส่งผลตรงถึงกำไรจากการดำเนินงาน (GOP)',
     },
   },
   {
@@ -52,8 +52,8 @@ const sectors: Sector[] = [
     icon: 'retail',
     title: { en: 'Retail', th: 'ศูนย์การค้า' },
     excerpt: {
-      en: 'Malls and big-box retail — stable comfort across huge, variable footfall at minimum kW/TR.',
-      th: 'ศูนย์การค้าและค้าปลีกขนาดใหญ่ — ความเย็นสม่ำเสมอรองรับผู้ใช้บริการที่ผันผวน ด้วย kW/TR ต่ำสุด',
+      en: 'Steady comfort through large swings in visitor numbers, at a lower kW/TR.',
+      th: 'ความเย็นสม่ำเสมอแม้จำนวนผู้ใช้บริการขึ้นลงมาก ด้วยค่า kW/TR ที่ต่ำลง',
     },
   },
   {
@@ -63,8 +63,8 @@ const sectors: Sector[] = [
     icon: 'data-center',
     title: { en: 'Data Centers', th: 'ดาต้าเซ็นเตอร์' },
     excerpt: {
-      en: 'Mission-critical cooling with redundancy, predictive maintenance and PUE you can report.',
-      th: 'ความเย็นสำหรับระบบสำคัญยิ่งยวด พร้อมความซ้ำซ้อน การบำรุงรักษาเชิงคาดการณ์ และค่า PUE ที่รายงานได้',
+      en: 'Redundant cooling, changes approved by your operators, and monthly data for PUE reporting.',
+      th: 'ระบบสำรองพร้อมใช้ ผู้ปฏิบัติงานของคุณอนุมัติทุกการเปลี่ยนแปลง และมีข้อมูลรายเดือนสำหรับรายงาน PUE',
     },
   },
 ];

@@ -153,6 +153,16 @@ const organizationLd = (contacts: Contact[]) => {
     email: ORGANIZATION.email,
     telephone: ORGANIZATION.telephone,
     address: { '@type': 'PostalAddress', ...ORGANIZATION.address },
+    areaServed: { '@type': 'Country', name: 'Thailand' },
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      email: ORGANIZATION.email,
+      telephone: ORGANIZATION.telephone,
+      areaServed: 'TH',
+      availableLanguage: ['Thai', 'English'],
+    },
+    knowsAbout: ORGANIZATION.knowsAbout,
     sameAs: social.length ? social : ORGANIZATION.sameAs,
     founder: {
       '@type': 'Person',
@@ -184,6 +194,46 @@ const localBusinessLd = () => ({
   areaServed: { '@type': 'Country', name: 'Thailand' },
   parentOrganization: { '@id': ORG_ID },
 });
+
+/** Site identity: search engines read the site name from this. */
+const websiteLd = () => ({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${SITE_ORIGIN}/#website`,
+  name: ORGANIZATION.name,
+  alternateName: ORGANIZATION.legalNameTh,
+  url: ORGANIZATION.url,
+  inLanguage: ['th', 'en'],
+  publisher: { '@id': ORG_ID },
+});
+
+/** What is sold, in the same terms the homepage shows. */
+const homeServiceLd = (locale: Locale) => {
+  const meta = siteMeta(locale);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${SITE_ORIGIN}/#service`,
+    name: 'Chiller as a Service (Cooling-as-a-Service)',
+    serviceType: 'Chiller as a Service (Cooling-as-a-Service)',
+    description: meta.home.description,
+    provider: { '@id': ORG_ID },
+    areaServed: { '@type': 'Country', name: 'Thailand' },
+    url: absoluteUrl(paths.home(locale)),
+    termsOfService: absoluteUrl(paths.page(locale, 'pricing-model')),
+    audience: SECTOR_PAGES.map((page) => ({
+      '@type': 'BusinessAudience',
+      audienceType: meta.pages[page].label,
+    })),
+    offers: {
+      '@type': 'Offer',
+      name: meta.ctaAudit,
+      price: '0',
+      priceCurrency: 'THB',
+      url: absoluteUrl(paths.contact(locale)),
+    },
+  };
+};
 
 const breadcrumbLd = (items: { name: string; path: string }[]) => ({
   '@context': 'https://schema.org',
@@ -437,21 +487,32 @@ export const resolvePage = async (
       const faqs = await listFaqs();
       if (withSeed) Object.assign(seed, await frontSeed());
       const head = base(meta.home, bothLocales(paths.home));
-      head.jsonLd.push(localBusinessLd());
+      head.jsonLd.push(websiteLd(), localBusinessLd(), homeServiceLd(locale));
       if (faqs.length) head.jsonLd.push(faqLd(faqs, locale));
       return { match, status: 200, seed, head };
     }
     case 'about': {
       if (withSeed) {
-        const [projectSummary, partners] = await Promise.all([
+        const [projectSummary, partners, services] = await Promise.all([
           findProjectSummary(),
           listPartners(),
+          listHeroBanners(),
         ]);
+        seed['front.heroBanners'] = services ?? [];
         seed['about.projectSummary'] = projectSummary;
         seed['about.partners'] = [...partners].sort((a, b) => a.seq - b.seq);
       }
       const head = base(meta.about, bothLocales(paths.about));
       head.jsonLd.push(
+        {
+          '@context': 'https://schema.org',
+          '@type': 'AboutPage',
+          name: meta.about.title,
+          url: absoluteUrl(paths.about(locale)),
+          inLanguage: locale,
+          mainEntity: { '@id': ORG_ID },
+        },
+        { '@context': 'https://schema.org', ...authorLd(locale) },
         breadcrumbLd([
           home,
           { name: meta.about.label, path: paths.about(locale) },

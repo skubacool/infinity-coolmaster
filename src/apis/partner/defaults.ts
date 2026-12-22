@@ -40,7 +40,10 @@ const partners: Partner[] = [
   {
     id: 6,
     logo: p('assets/partners/client-apextowers.svg'),
-    name: { en: 'Apex Towers Property Group', th: 'Apex Towers Property Group' },
+    name: {
+      en: 'Apex Towers Property Group',
+      th: 'Apex Towers Property Group',
+    },
     type: 'client',
     seq: 6,
   },

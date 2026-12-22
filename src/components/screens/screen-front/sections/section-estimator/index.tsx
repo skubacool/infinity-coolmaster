@@ -8,30 +8,20 @@ import Icon from '../../../../_commons/icon';
 import { paths } from '../../../../../config/routes';
 import { setLeadPrefill } from '../../../../../utils/lead-prefill';
 import { trackEvent } from '../../../../../utils/analytics';
+import {
+  SAVINGS_HIGH,
+  SAVINGS_LOW,
+  formatBillInput,
+  formatThb,
+} from '../../../../../utils/savings-estimate';
 import { TGO_GRID_FACTOR } from '../../../screen-page/sections/quick-calculators';
 
-/**
- * Savings estimator — a lightweight lead magnet.
- *
- * The visitor enters their monthly electricity bill and sees
- * an estimated annual-savings RANGE. The percentages are deliberately
- * conservative and expressed as a share of the TOTAL electricity bill:
- * cooling is typically ~40–55% of a facility's electricity, and we save
- * ~10–35% of the cooling load, so savings land at roughly 8–18% of the total
- * bill. We show a range (never a single false-precision figure) and frame it
- * as an estimate a free audit confirms — credibility matters more than a big
- * number to a B2B buyer.
- */
-const SAVINGS_LOW = 0.08;
-const SAVINGS_HIGH = 0.18;
+/** Savings calculator page tool; the maths is in utils/savings-estimate. */
 /** Rough average Thai commercial/industrial tariff incl. Ft, used only to turn THB into kWh. */
 const AVG_TARIFF_THB_PER_KWH = 4.5;
 
 const inputClass =
-  'w-full rounded-xl border border-sep-light bg-white px-4 py-3 text-base text-text-main placeholder:text-placeholder focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue';
-
-const formatThb = (value: number): string =>
-  '฿' + Math.round(value).toLocaleString('en-US');
+  'w-full rounded-md border border-sep-smoke bg-white px-4 py-3 text-base text-text-main placeholder:text-placeholder focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue';
 
 const formatT = (value: number): string =>
   value >= 100 ? Math.round(value).toLocaleString('en-US') : value.toFixed(1);
@@ -80,9 +70,9 @@ const SectionEstimator = () => {
   };
 
   return (
-    <section className="py-16 lg:py-24 bg-bg-base flex flex-col justify-start items-stretch">
+    <section className="py-10 lg:py-14 bg-bg-base flex flex-col justify-start items-stretch">
       <SafeArea>
-        <div className="mx-auto w-full max-w-[960px] card-premium overflow-hidden bg-gradient-caas-soft flex flex-col lg:flex-row justify-start items-stretch">
+        <div className="w-full max-w-[960px] card-premium overflow-hidden bg-gradient-caas-soft flex flex-col lg:flex-row justify-start items-stretch">
           {/* Left: intro + inputs */}
           <div className="flex-1 p-7 lg:p-10 gap-y-5 flex flex-col justify-center items-stretch">
             <div className="gap-y-2 flex flex-col">
@@ -107,7 +97,7 @@ const SectionEstimator = () => {
                 inputMode="numeric"
                 placeholder={t('estimator.bill-placeholder')}
                 value={bill}
-                onChange={(e) => setBill(e.target.value)}
+                onChange={(e) => setBill(formatBillInput(e.target.value))}
               />
             </label>
           </div>
@@ -116,17 +106,17 @@ const SectionEstimator = () => {
           <div className="flex-1 p-7 lg:p-10 bg-white border-t lg:border-t-0 lg:border-l border-sep-pale flex flex-col justify-center items-stretch">
             {result ? (
               <div className="gap-y-3 flex flex-col justify-center items-start">
-                <span className="text-sm font-medium text-text-muted uppercase tracking-wider">
+                <span className="text-sm font-medium text-text-muted">
                   {t('estimator.result-label')}
                 </span>
-                <span className="text-3xl lg:text-5xl font-semibold tracking-tight text-gradient-caas leading-tight">
+                <span className="text-3xl lg:text-5xl font-semibold tracking-tight text-brand-green-ink leading-tight">
                   {formatThb(result.low)} – {formatThb(result.high)}
                 </span>
                 <span className="text-sm text-text-muted">
                   {t('estimator.result-per-year')}
                 </span>
                 <ul className="mt-1 w-full gap-y-3 flex flex-col text-sm text-text-main">
-                  <li className="rounded-xl bg-bg-base border border-sep-pale px-4 py-3">
+                  <li className="rounded-md bg-bg-base border border-sep-pale px-4 py-3">
                     <span className="block text-text-muted">
                       {t('estimator.wait-text')}
                     </span>
@@ -136,7 +126,7 @@ const SectionEstimator = () => {
                     </span>
                     {t('estimator.per-month')}
                   </li>
-                  <li className="rounded-xl bg-bg-base border border-sep-pale px-4 py-3">
+                  <li className="rounded-md bg-bg-base border border-sep-pale px-4 py-3">
                     <span className="block text-text-muted">
                       {t('estimator.carbon-text')}
                     </span>
@@ -164,7 +154,7 @@ const SectionEstimator = () => {
               </div>
             ) : (
               <div className="gap-y-3 flex flex-col justify-center items-center text-center">
-                <div className="w-14 h-14 rounded-2xl bg-gradient-caas-soft border border-sep-pale flex flex-col justify-center items-center text-brand-green">
+                <div className="w-14 h-14 rounded-lg bg-gradient-caas-soft border border-sep-pale flex flex-col justify-center items-center text-brand-green">
                   <Icon name="bolt" size={28} />
                 </div>
                 <p className="text-sm text-text-muted max-w-[260px]">
