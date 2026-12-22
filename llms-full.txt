@@ -4,7 +4,7 @@ Infinity CoolMaster Co., Ltd. (บริษัท อินฟินิตี �
 Office: 444, 11th Floor, MBK Tower, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok 10330, Thailand. Phone: +66 82 096 6595. Email: sales@infinitycoolmaster.com.
 Business: Cooling-as-a-Service (chiller-as-a-service). Infinity CoolMaster designs, finances, installs, owns and operates chiller plants; clients pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Contracts typically run 5–10 years.
 Leadership: Panuwat Thongrompo, Co-CEO & Co-Founder. Co-CEO and Co-Founder of Infinity CoolMaster. Leads energy infrastructure investment in Thailand, including 22 operating rooftop-solar PPA projects (about 8.2 MW).
-Offered to: hotels, hospitals, shopping malls, factories, office buildings and data centers in Thailand, including the Eastern Economic Corridor.
+Offered to: factories, food and beverage plants, warehouses, hotels, hospitals, shopping malls, office buildings and data centers in Thailand, including the Eastern Economic Corridor.
 First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027.
 
 # English
@@ -64,6 +64,13 @@ Occupancy swings between check-in waves, events and quiet nights, while tropical
 - Guest comfort first: setpoints stay inside agreed comfort limits, with alarms watched by our 24/7 monitoring center.
 - Monthly savings reports your finance team and owners can audit.
 
+### What to settle before you sign
+
+- Temperature and humidity limits for guest rooms, ballrooms and back-of-house areas.
+- Quiet hours, high season and event dates when no switchover may take place.
+- How the baseline is adjusted for occupancy as well as weather.
+- How the contract passes to a new owner or operator if the hotel is sold or rebranded.
+
 Q: Do we need to invest anything?
 A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
 
@@ -79,7 +86,7 @@ A: You choose: renew the service, or take ownership of the plant under transfer 
 ## Chiller as a service for hospitals
 URL: https://infinitycoolmaster.com/en/hospitals/
 
-We design, finance, install and run a redundant, high-efficiency chiller plant at your hospital with no upfront cost. Cooling stays on 24/7, the capital budget stays free for medical equipment, and a minimum 10% energy saving is guaranteed in writing.
+We design, finance, install and run a redundant, high-efficiency chiller plant at your hospital with no upfront cost. Backup capacity is planned with your engineers, the capital budget stays free for medical equipment, and a minimum 10% energy saving is guaranteed in writing.
 
 ### Hospital cooling cannot stop
 
@@ -99,14 +106,21 @@ At the same time, an ageing chiller plant is one of a hospital’s largest utili
 
 - Redundant plant design (for example N+1) agreed with your engineering team.
 - Predictive fault detection in our CPMS flags anomalies before they become failures.
-- A 24/7 monitoring center and on-call engineers.
+- 24/7 monitoring, with response times written into the contract.
 - Capital that would have gone into chillers stays available for clinical equipment.
+
+### What to settle before you sign
+
+- The list of critical areas, with the temperature and humidity limits for each.
+- Backup capacity, how often it is tested, and what is supplied by emergency power.
+- Infection-control rules, access permits and approved hours for any work on site.
+- Response times and who is called first when an alarm comes in.
 
 Q: Do we need to invest anything?
 A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
 
 Q: How do you protect uptime during installation?
-A: Switchovers are scheduled off-hours and redundancy is maintained throughout the transition, so critical areas keep their cooling.
+A: Switchovers are scheduled with your engineering team, and backup cooling for critical areas is in place and tested before any work starts.
 
 Q: What happens if savings fall below the guarantee?
 A: We compensate the shortfall. The minimum saving is written into the contract and measured each month against a baseline agreed before any work starts.
@@ -138,6 +152,13 @@ Not every mall needs new chillers. Where the existing plant is in good condition
 - Retrofit: we add our CPMS control layer and machine-learning optimisation to the existing plant and air-handling units.
 - Replace: where chillers are near end of life, we fund and install a new high-efficiency plant.
 - Either way the saving is guaranteed in the contract and verified every month.
+
+### What to settle before you sign
+
+- Opening hours, cinema hours and sale periods when the plant must not be touched.
+- How cooling is charged to tenants today, and how the service fee fits with it.
+- How the baseline is adjusted for visitor numbers, vacant units and new anchor tenants.
+- Which equipment is included: the central plant only, or air-handling units as well.
 
 Q: Do we need to invest anything?
 A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
@@ -183,6 +204,13 @@ In injection moulding, blow moulding and extrusion, chilled water cools the moul
 - Loads grouped by the temperature they really need, so chillers are not used where cooling-tower water will do.
 - Plant output that follows the production schedule across shifts.
 
+### What to settle before you sign
+
+- The supply temperature and flow each process needs, and the limits that trigger an alarm.
+- Planned shutdowns when work can take place, and your permit-to-work rules.
+- How the baseline is adjusted for production volume and new machines.
+- What a cooling failure costs your line, so backup capacity matches the real risk.
+
 Q: Do we need to invest anything?
 A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
 
@@ -217,9 +245,16 @@ Chiller-as-a-service replaces that capital bill with a service: we fund the new 
 ### Why owners and REITs choose it
 
 - No capital outlay, and in many cases no equipment asset on the balance sheet (depending on contract terms and your auditor’s view).
-- Lower operating cost from day one, with the saving guaranteed in writing.
+- Lower energy use for cooling, with the minimum saving guaranteed in writing.
 - Monthly, auditable energy data that supports green-building certification and ESG reporting.
 - Tenant comfort managed by our CPMS and 24/7 monitoring center.
+
+### What to settle before you sign
+
+- Whether leases let you recover the service fee through the common-area charge.
+- After-hours cooling: who can request it and how it is metered.
+- How the baseline is adjusted for vacancy and changes of tenant.
+- How the contract transfers if the building is sold or moved into a fund.
 
 Q: Do we need to invest anything?
 A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
@@ -518,7 +553,7 @@ Our first Cooling-as-a-Service plant is in Nikhom Phatthana, Rayong, for Platinu
 
 - Free audit: 12 months of electricity bills, production data and a survey of the plant.
 - Written proposal with the guaranteed saving, contract terms and an IPMVP-aligned baseline adjusted for production and weather.
-- We fund and install the plant around your production schedule, keeping cooling running throughout.
+- We fund and install the plant around your production schedule, with backup cooling during the switchover.
 - We own, operate and maintain the plant for a typical 5–10 year term, with 24/7 monitoring.
 - Monthly savings reports; if the saving falls below the guarantee, we pay the difference.
 
@@ -533,10 +568,179 @@ Q: Do you only work in the EEC?
 A: No. We serve buildings and factories across Thailand; this page covers the eastern industrial provinces, where our first project is.
 
 Q: Will installation stop production?
-A: No. Work is planned around your production schedule, switchovers happen outside production hours where possible, and redundancy is kept in place throughout.
+A: We plan the work so that it does not. It follows your production schedule, switchovers happen outside production hours where possible, and backup cooling is kept in place during the transition.
 
 Q: Do we need to invest anything?
 A: No. Infinity CoolMaster funds the plant and you pay for cooling from the savings, with a minimum 10% energy saving guaranteed in writing.
+
+## Cooling as a service for food and beverage plants
+URL: https://infinitycoolmaster.com/en/food-beverage/
+
+Infinity CoolMaster funds, installs and runs chilled-water plants for food and beverage factories in Thailand. There is no upfront investment, and a minimum 10% energy saving is guaranteed in writing against a baseline that follows your production.
+
+### Which cooling loads fit the service
+
+A beverage or food plant usually has several cooling systems at different temperatures. Cooling-as-a-Service suits the chilled-water loads best. We say early if a load is better left on its existing system.
+
+| Load | Typical system | Fit for the service |
+| Cooling after pasteurising, blending or cooking | Chilled water, often after a cooling-tower stage | Strong |
+| Filling and packing halls, offices and laboratories | Chilled water for air conditioning | Strong |
+| Bottle blowing, compressors and other utilities | Chilled or cooling-tower water | Strong; some loads may not need a chiller |
+| Fermentation and maturation | Often glycol, below normal chilled-water temperature | Assessed case by case |
+| Cold stores and freezers | Usually separate ammonia or other refrigeration | Normally outside the service |
+
+### Where the energy usually goes
+
+- One cold loop serving every load, because a few loads need the lowest temperature.
+- Chillers and pumps at fixed settings while lines start, stop and change product.
+- Fouled heat exchangers and cooling towers, which push chiller power up.
+- A plant sized for a peak that happens a few days a year.
+
+### How we protect production and quality
+
+- Critical temperatures, flows and alarm limits are agreed line by line before design starts.
+- Backup capacity and the switchover plan are reviewed with your production and quality teams.
+- Work inside production areas follows your hygiene, permit-to-work and contractor rules.
+- Temperature and energy records are available for your own audits.
+
+### A baseline that follows production
+
+Energy use rises and falls with volume, product mix and weather. The baseline is therefore adjusted for production as well as temperature, so a busy month is not counted as a loss and a quiet month is not counted as a saving. The method is agreed in writing before work begins and is aligned with IPMVP.
+
+### How the service works
+
+- We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
+- You pay for efficient cooling out of the savings the new plant creates.
+- A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
+- Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
+
+Q: Can cooling as a service cover a brewery or beverage plant?
+A: Yes, for its chilled-water loads, such as product cooling, filling halls and utilities. Low-temperature glycol systems for fermentation are assessed case by case, and ammonia cold stores are normally outside the service.
+
+Q: How is the saving measured when production changes every month?
+A: The baseline is adjusted for production volume and weather using a method agreed in the contract. Each monthly report shows the inputs, so your engineers or a third party can check it.
+
+Q: Will installation disrupt our operations?
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
+
+Q: What happens if savings fall below the guarantee?
+A: We compensate the shortfall. The minimum saving is written into the contract and measured each month against a baseline agreed before any work starts.
+
+Q: What happens at the end of the contract?
+A: You choose: renew the service, or take ownership of the plant under transfer terms agreed in the original contract.
+
+## Cooling as a service for warehouses and logistics centres
+URL: https://infinitycoolmaster.com/en/warehouses/
+
+Infinity CoolMaster funds, installs and runs chilled-water plants for temperature-controlled warehouses in Thailand. There is no upfront investment, and a minimum 10% energy saving is guaranteed in writing.
+
+### Which warehouses the service suits
+
+It depends on the temperature you hold and how the cooling is made. The service suits sites with a central chilled-water plant and long running hours.
+
+| Type of space | Typical cooling | Fit for the service |
+| Air-conditioned storage, such as medicines, cosmetics and electronics | Chilled water | Strong |
+| Pick, pack and sorting halls with many staff | Chilled water or packaged units | Good if there is, or could be, a central plant |
+| Warehouse with offices or a factory on the same site | Shared chilled-water plant | Strong |
+| Cold rooms and freezers | Separate refrigeration | Normally outside the service |
+| Ventilated storage without cooling | Fans only | Not suitable |
+
+### Where the energy usually goes
+
+- Warm, humid air entering through dock doors all day.
+- Tall spaces cooled to the roof when only the lower levels need it.
+- Cooling that runs at full output on nights and weekends with little activity.
+- Several small units working against each other at different settings.
+
+### How the service works
+
+- We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.
+- Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.
+- You pay for efficient cooling out of the savings the new plant creates.
+- A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.
+- Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.
+
+### What to settle before you sign
+
+- Temperature and humidity limits for each zone, and the records your customers or auditors need.
+- The match between the contract term and your lease, if you rent the building.
+- The landlord’s consent to install the plant and to who owns it.
+- How the baseline is adjusted for stock levels, shifts and door openings.
+
+Q: Can you do this if we rent the warehouse?
+A: Often, if the landlord agrees and the remaining lease is long enough for the contract. We check both before preparing an offer.
+
+Q: Do you cover cold storage and freezers?
+A: Normally not. Cold rooms and freezers use separate refrigeration systems. We can still assess the chilled-water and air-conditioning loads on the same site.
+
+Q: Do we need to invest anything?
+A: No. Design, equipment, installation and operation for the life of the contract are financed by Infinity CoolMaster. You pay for cooling from the savings the system creates.
+
+Q: Will installation disrupt our operations?
+A: We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.
+
+Q: What happens if savings fall below the guarantee?
+A: We compensate the shortfall. The minimum saving is written into the contract and measured each month against a baseline agreed before any work starts.
+
+## Evaluating cooling as a service in a large company
+URL: https://infinitycoolmaster.com/en/enterprise-procurement/
+
+A large company has to approve the supplier and the contract as well as the engineering. This page sets out how an evaluation runs, what the contract should settle, and where Infinity CoolMaster stands today.
+
+### How an evaluation runs
+
+We suggest starting with one site. You see the figures for that site before deciding on any other, and the first two steps are free.
+
+| Step | What you receive | Who is usually involved |
+| 1. Site shortlist | A view of which sites suit the model, from plant age, running hours and bills | Energy or engineering |
+| 2. Free audit | Findings on the current plant and its savings potential | Site engineering |
+| 3. Written offer | Guaranteed saving, fee, term, scope and proposed baseline | Finance and procurement |
+| 4. Vendor and contract review | Our registration documents and answers to your questionnaires | Procurement, legal, safety and IT |
+| 5. First site | Installation, commissioning and monthly savings reports | Site team |
+| 6. Decide on more sites | Measured results from the first site to judge by | Management |
+
+### What the contract should settle
+
+A 5–10 year service contract has to answer difficult questions before it is signed. These are the points we expect a large buyer to raise. The signed contract sets the final terms.
+
+| Topic | What to agree |
+| Savings guarantee | The minimum saving (at least 10%), how a shortfall is calculated and when it is paid |
+| Baseline changes | What happens if production, operating hours or the building change |
+| Uptime and backup | Temperature limits, backup capacity, response times and remedies |
+| Provider default | Your right to step in and keep the plant running, and access to its documents and controls |
+| Early exit | When either side can end the contract, and the buyout price for each year |
+| End of term | Renewal, or transfer of ownership and the condition of the plant at handover |
+| Insurance and liability | Policies, limits and who is responsible for what on site |
+| Data | Who owns the plant data, who can see it, and how remote access is controlled |
+
+### Vendor registration
+
+- Legal entity: Infinity CoolMaster Co., Ltd., registration no. 0105566016285, which you can check at the Department of Business Development.
+- Company registration and tax documents are available on request. Confidential information is shared under a non-disclosure agreement.
+- Send us your supplier code of practice, safety rules and assessment questionnaire at the start. We would rather find a gap early than at signing.
+
+### Energy and carbon reporting
+
+When the plant runs on electricity your site buys, that electricity normally stays in your Scope 2 emissions, so using less of it lowers them. The monthly report gives the metered kWh to support your calculation. Agree at the start who reports refrigerant leaks, since we own the equipment and it runs at your site. Your sustainability team or auditor decides the final treatment.
+
+### Where we stand today
+
+Infinity CoolMaster is a young company and our first plant is at Platinum Pro Plastic in Rayong. Testing and commissioning until the end of January 2027; commercial operation expected around February 2027. We do not have verified savings from it to show yet, and we will publish them once they are measured and signed.
+
+That is why we suggest one site first, with a written guarantee and clear step-in and exit terms.
+
+Q: Can we start with one site before a group agreement?
+A: Yes, and we recommend it. One site gives you measured results, a tested contract and a working relationship before you decide on others.
+
+Q: What happens to our cooling if the provider fails?
+A: Settle this before signing. The contract should give you the right to step in and keep the plant running, with access to its documents and controls and a clear route to take ownership.
+
+Q: Who should join the first meeting?
+A: Someone from engineering or energy and someone from finance. Procurement, legal, safety and IT usually join once there is a written offer to review.
+
+Q: What do you need from us to begin?
+A: Twelve months of electricity bills, a list of the chillers with their age and capacity, and basic operating hours. Production data helps for factories.
 
 ## Cooling-as-a-Service or lease: which contract suits you?
 URL: https://infinitycoolmaster.com/en/cooling-contract-calculator/
@@ -2095,6 +2299,13 @@ Infinity CoolMaster ผู้ให้บริการชิลเลอร์
 - ความสบายของแขกมาก่อน ค่าที่ตั้งอยู่ในขอบเขตความสบายที่ตกลงไว้ และมีศูนย์เฝ้าระวังตลอด 24 ชั่วโมง
 - รายงานผลประหยัดรายเดือนที่ฝ่ายการเงินและเจ้าของตรวจสอบได้
 
+### เรื่องที่ควรตกลงก่อนลงนาม
+
+- ช่วงอุณหภูมิและความชื้นของห้องพัก ห้องจัดเลี้ยง และพื้นที่ส่วนหลัง
+- ช่วงเวลาห้ามใช้เสียง ฤดูท่องเที่ยว และวันจัดงาน ที่จะไม่มีการสลับระบบ
+- วิธีปรับค่าฐานตามอัตราการเข้าพักควบคู่กับสภาพอากาศ
+- การโอนสัญญาไปยังเจ้าของหรือผู้บริหารโรงแรมรายใหม่ หากมีการขายหรือเปลี่ยนแบรนด์
+
 Q: เราต้องลงทุนอะไรบ้างไหม?
 A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
 
@@ -2130,14 +2341,21 @@ URL: https://infinitycoolmaster.com/th/hospitals/
 
 - ออกแบบระบบสำรอง (เช่น N+1) ร่วมกับทีมวิศวกรรมของโรงพยาบาล
 - ระบบ CPMS ตรวจจับความผิดปกติเชิงคาดการณ์ แจ้งเตือนก่อนเกิดเหตุขัดข้อง
-- ศูนย์เฝ้าระวังตลอด 24 ชั่วโมง พร้อมวิศวกรสแตนด์บาย
+- เฝ้าระวังตลอด 24 ชั่วโมง พร้อมกำหนดเวลาตอบสนองไว้ในสัญญา
 - งบลงทุนที่ต้องใช้กับชิลเลอร์ นำไปใช้กับเครื่องมือแพทย์ได้
+
+### เรื่องที่ควรตกลงก่อนลงนาม
+
+- รายชื่อพื้นที่วิกฤต พร้อมช่วงอุณหภูมิและความชื้นของแต่ละพื้นที่
+- กำลังสำรอง ความถี่ในการทดสอบ และอุปกรณ์ที่ใช้ไฟฟ้าฉุกเฉิน
+- กฎการควบคุมการติดเชื้อ การขออนุญาตเข้าพื้นที่ และเวลาที่อนุญาตให้ทำงาน
+- เวลาตอบสนอง และผู้ที่ต้องติดต่อเป็นคนแรกเมื่อมีสัญญาณเตือน
 
 Q: เราต้องลงทุนอะไรบ้างไหม?
 A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
 
 Q: ระหว่างติดตั้ง จะรักษาความพร้อมใช้งานอย่างไร?
-A: การสลับระบบทำนอกเวลาทำการ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน พื้นที่สำคัญจึงมีความเย็นต่อเนื่อง
+A: เรากำหนดเวลาสลับระบบร่วมกับทีมวิศวกรรมของโรงพยาบาล และเตรียมพร้อมทดสอบระบบทำความเย็นสำรองสำหรับพื้นที่วิกฤตก่อนเริ่มงาน
 
 Q: ถ้าผลประหยัดต่ำกว่าที่รับประกันจะเป็นอย่างไร?
 A: เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำเขียนไว้ในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ที่ตกลงกันก่อนเริ่มงาน
@@ -2169,6 +2387,13 @@ URL: https://infinitycoolmaster.com/th/shopping-malls/
 - ปรับปรุง: เราติดตั้งระบบควบคุม CPMS และ Machine Learning เข้ากับระบบชิลเลอร์และเครื่องส่งลมเย็น (AHU) เดิม
 - เปลี่ยนใหม่: หากชิลเลอร์ใกล้หมดอายุ เราลงทุนติดตั้งระบบใหม่ประสิทธิภาพสูง
 - ทั้งสองแบบ ผลประหยัดรับประกันในสัญญาและตรวจวัดทุกเดือน
+
+### เรื่องที่ควรตกลงก่อนลงนาม
+
+- เวลาเปิดห้าง รอบโรงภาพยนตร์ และช่วงลดราคา ที่ห้ามแตะต้องระบบ
+- วิธีเก็บค่าความเย็นจากผู้เช่าในปัจจุบัน และการจัดค่าบริการให้สอดคล้องกัน
+- วิธีปรับค่าฐานตามจำนวนผู้ใช้บริการ พื้นที่ว่าง และผู้เช่าหลักรายใหม่
+- ขอบเขตอุปกรณ์: เฉพาะระบบส่วนกลาง หรือรวมเครื่องส่งลมเย็น (AHU) ด้วย
 
 Q: เราต้องลงทุนอะไรบ้างไหม?
 A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
@@ -2214,6 +2439,13 @@ URL: https://infinitycoolmaster.com/th/factories/
 - จัดกลุ่มภาระตามอุณหภูมิที่ต้องการจริง ไม่ใช้ชิลเลอร์ในจุดที่น้ำจากคูลลิ่งทาวเวอร์ใช้ได้
 - กำลังผลิตความเย็นตามตารางการผลิตในแต่ละกะ
 
+### เรื่องที่ควรตกลงก่อนลงนาม
+
+- อุณหภูมิและอัตราการไหลที่แต่ละกระบวนการต้องการ และค่าที่ต้องแจ้งเตือน
+- ช่วงหยุดผลิตตามแผนที่เข้าทำงานได้ และกฎใบอนุญาตทำงานของโรงงาน
+- วิธีปรับค่าฐานตามปริมาณการผลิตและเครื่องจักรใหม่
+- ความเสียหายต่อสายการผลิตหากระบบทำความเย็นขัดข้อง เพื่อกำหนดกำลังสำรองให้ตรงกับความเสี่ยงจริง
+
 Q: เราต้องลงทุนอะไรบ้างไหม?
 A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
 
@@ -2248,9 +2480,16 @@ URL: https://infinitycoolmaster.com/th/office-buildings/
 ### ทำไมเจ้าของอาคารและกองทรัสต์จึงเลือกบริการนี้
 
 - ไม่ต้องใช้เงินลงทุน และในหลายกรณีไม่ต้องบันทึกอุปกรณ์เป็นสินทรัพย์ในงบดุล (ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี)
-- ต้นทุนดำเนินงานลดลงตั้งแต่วันแรก พร้อมรับประกันผลประหยัดเป็นลายลักษณ์อักษร
+- ใช้พลังงานเพื่อทำความเย็นน้อยลง พร้อมรับประกันผลประหยัดขั้นต่ำเป็นลายลักษณ์อักษร
 - ข้อมูลพลังงานรายเดือนที่ตรวจสอบได้ ใช้ประกอบการขอรับรองอาคารเขียวและรายงาน ESG
 - ความสบายของผู้เช่าดูแลโดยระบบ CPMS และศูนย์เฝ้าระวังตลอด 24 ชั่วโมง
+
+### เรื่องที่ควรตกลงก่อนลงนาม
+
+- สัญญาเช่าอนุญาตให้รวมค่าบริการไว้ในค่าส่วนกลางหรือไม่
+- การขอใช้ความเย็นนอกเวลาทำการ: ใครขอได้ และวัดการใช้อย่างไร
+- วิธีปรับค่าฐานตามพื้นที่ว่างและการเปลี่ยนผู้เช่า
+- การโอนสัญญาหากมีการขายอาคารหรือโอนเข้ากองทุน
 
 Q: เราต้องลงทุนอะไรบ้างไหม?
 A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
@@ -2549,7 +2788,7 @@ Infinity CoolMaster ออกแบบ ลงทุน ติดตั้ง แ
 
 - ตรวจประเมินฟรี: ค่าไฟย้อนหลัง 12 เดือน ข้อมูลการผลิต และการสำรวจระบบ
 - ข้อเสนอเป็นลายลักษณ์อักษร ระบุผลประหยัดที่รับประกัน เงื่อนไขสัญญา และ Baseline ตามแนวทาง IPMVP ที่ปรับตามการผลิตและสภาพอากาศ
-- เราลงทุนและติดตั้งตามตารางการผลิตของคุณ โดยรักษาความเย็นต่อเนื่องตลอด
+- เราลงทุนและติดตั้งตามตารางการผลิตของคุณ พร้อมระบบสำรองในช่วงสลับระบบ
 - เราเป็นเจ้าของ ดูแล และบำรุงรักษาระบบตลอดสัญญาโดยทั่วไป 5–10 ปี พร้อมเฝ้าระวังตลอด 24 ชั่วโมง
 - รายงานผลประหยัดทุกเดือน หากต่ำกว่าที่รับประกัน เราชดเชยส่วนต่าง
 
@@ -2564,10 +2803,179 @@ Q: ให้บริการเฉพาะใน EEC หรือไม่
 A: ไม่ เราให้บริการอาคารและโรงงานทั่วประเทศไทย หน้านี้ครอบคลุมจังหวัดอุตสาหกรรมภาคตะวันออก ซึ่งเป็นที่ตั้งของโครงการแรกของเรา
 
 Q: การติดตั้งจะทำให้การผลิตหยุดหรือไม่
-A: ไม่ งานติดตั้งวางแผนตามตารางการผลิต การสลับระบบทำนอกเวลาผลิตเมื่อทำได้ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการผลิต สลับระบบนอกเวลาผลิตเมื่อทำได้ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
 
 Q: เราต้องลงทุนอะไรบ้าง
 A: ไม่ต้อง Infinity CoolMaster เป็นผู้ลงทุนระบบ คุณจ่ายค่าความเย็นจากผลประหยัด พร้อมรับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษร
+
+## ระบบทำความเย็นสำหรับโรงงานอาหารและเครื่องดื่ม แบบไม่ต้องลงทุน
+URL: https://infinitycoolmaster.com/th/food-beverage/
+
+Infinity CoolMaster ลงทุน ติดตั้ง และดูแลระบบน้ำเย็นให้โรงงานอาหารและเครื่องดื่มในประเทศไทย คุณไม่ต้องลงทุนก้อนแรก และเรารับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษร เทียบกับค่าฐานที่ปรับตามการผลิตของคุณ
+
+### ภาระความเย็นแบบไหนเหมาะกับบริการนี้
+
+โรงงานอาหารและเครื่องดื่มมักมีระบบทำความเย็นหลายระบบที่อุณหภูมิต่างกัน Cooling-as-a-Service เหมาะที่สุดกับส่วนที่ใช้น้ำเย็น หากส่วนใดควรใช้ระบบเดิมต่อไป เราจะบอกตั้งแต่ต้น
+
+| ภาระความเย็น | ระบบที่พบทั่วไป | ความเหมาะสมกับบริการ |
+| การลดอุณหภูมิหลังพาสเจอไรซ์ ผสม หรือปรุงสุก | น้ำเย็น มักต่อจากการระบายความร้อนด้วยหอผึ่งเย็น | เหมาะมาก |
+| ห้องบรรจุ ห้องแพ็ก สำนักงาน และห้องปฏิบัติการ | น้ำเย็นสำหรับระบบปรับอากาศ | เหมาะมาก |
+| การเป่าขวด เครื่องอัดอากาศ และระบบสนับสนุนอื่น | น้ำเย็นหรือน้ำจากหอผึ่งเย็น | เหมาะมาก บางส่วนอาจไม่ต้องใช้ชิลเลอร์ |
+| การหมักและการบ่ม | มักใช้ไกลคอล ที่อุณหภูมิต่ำกว่าน้ำเย็นทั่วไป | ประเมินเป็นรายกรณี |
+| ห้องเย็นและห้องแช่แข็ง | มักแยกเป็นระบบแอมโมเนียหรือสารทำความเย็นอื่น | โดยปกติอยู่นอกขอบเขตบริการ |
+
+### พลังงานมักสูญเสียไปกับอะไร
+
+- ใช้น้ำเย็นวงจรเดียวจ่ายทุกภาระ เพราะมีบางส่วนต้องการอุณหภูมิต่ำที่สุด
+- ชิลเลอร์และปั๊มเดินที่ค่าคงที่ ทั้งที่สายการผลิตเริ่ม หยุด และเปลี่ยนสินค้าอยู่ตลอด
+- เครื่องแลกเปลี่ยนความร้อนและหอผึ่งเย็นสกปรก ทำให้ชิลเลอร์ใช้ไฟมากขึ้น
+- ระบบออกแบบไว้สำหรับช่วงสูงสุดที่เกิดเพียงไม่กี่วันต่อปี
+
+### เราดูแลการผลิตและคุณภาพอย่างไร
+
+- ตกลงอุณหภูมิ อัตราการไหล และค่าแจ้งเตือนที่สำคัญของแต่ละสายการผลิตก่อนเริ่มออกแบบ
+- ทบทวนกำลังสำรองและแผนสลับระบบร่วมกับฝ่ายผลิตและฝ่ายคุณภาพของคุณ
+- งานในพื้นที่ผลิตเป็นไปตามกฎสุขอนามัย ระบบใบอนุญาตทำงาน และข้อกำหนดผู้รับเหมาของโรงงาน
+- มีบันทึกอุณหภูมิและพลังงานให้ใช้ประกอบการตรวจประเมินของคุณ
+
+### ค่าฐานที่ปรับตามการผลิต
+
+การใช้พลังงานขึ้นลงตามปริมาณการผลิต ชนิดสินค้า และสภาพอากาศ เราจึงปรับค่าฐาน (Baseline) ตามการผลิตควบคู่กับอุณหภูมิ เดือนที่ผลิตมากจะไม่ถูกนับเป็นผลเสีย และเดือนที่ผลิตน้อยจะไม่ถูกนับเป็นผลประหยัด วิธีคำนวณตกลงเป็นลายลักษณ์อักษรก่อนเริ่มงานและเป็นไปตามแนวทาง IPMVP
+
+### บริการทำงานอย่างไร
+
+- เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
+- รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
+- สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
+
+Q: Cooling-as-a-Service ใช้กับโรงเบียร์หรือโรงงานเครื่องดื่มได้ไหม
+A: ได้ สำหรับส่วนที่ใช้น้ำเย็น เช่น การลดอุณหภูมิสินค้า ห้องบรรจุ และระบบสนับสนุน ส่วนระบบไกลคอลอุณหภูมิต่ำสำหรับการหมักจะประเมินเป็นรายกรณี และห้องเย็นระบบแอมโมเนียโดยปกติอยู่นอกขอบเขตบริการ
+
+Q: วัดผลประหยัดอย่างไรเมื่อปริมาณการผลิตเปลี่ยนทุกเดือน
+A: เราปรับค่าฐานตามปริมาณการผลิตและสภาพอากาศ ด้วยวิธีที่ตกลงไว้ในสัญญา รายงานแต่ละเดือนแสดงข้อมูลที่ใช้คำนวณ วิศวกรของคุณหรือบุคคลที่สามจึงตรวจสอบได้
+
+Q: การติดตั้งจะรบกวนการดำเนินงานหรือไม่?
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
+
+Q: ถ้าผลประหยัดต่ำกว่าที่รับประกันจะเป็นอย่างไร?
+A: เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำเขียนไว้ในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ที่ตกลงกันก่อนเริ่มงาน
+
+Q: เมื่อครบสัญญาแล้วจะเป็นอย่างไร?
+A: คุณเลือกได้ว่าจะต่อสัญญาบริการ หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้ในสัญญาตั้งแต่แรก
+
+## ระบบทำความเย็นสำหรับคลังสินค้าและศูนย์กระจายสินค้า แบบไม่ต้องลงทุน
+URL: https://infinitycoolmaster.com/th/warehouses/
+
+Infinity CoolMaster ลงทุน ติดตั้ง และดูแลระบบน้ำเย็นให้คลังสินค้าควบคุมอุณหภูมิในประเทศไทย คุณไม่ต้องลงทุนก้อนแรก และเรารับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษร
+
+### คลังสินค้าแบบไหนเหมาะกับบริการนี้
+
+ขึ้นอยู่กับอุณหภูมิที่ต้องรักษาและวิธีผลิตความเย็น บริการนี้เหมาะกับสถานที่ที่มีระบบน้ำเย็นส่วนกลางและเดินเครื่องหลายชั่วโมง
+
+| ประเภทพื้นที่ | ระบบที่พบทั่วไป | ความเหมาะสมกับบริการ |
+| คลังปรับอากาศ เช่น ยา เครื่องสำอาง และอิเล็กทรอนิกส์ | น้ำเย็น | เหมาะมาก |
+| พื้นที่หยิบ แพ็ก และคัดแยกที่มีพนักงานจำนวนมาก | น้ำเย็นหรือเครื่องปรับอากาศแบบแพ็กเกจ | เหมาะ หากมีหรือสามารถทำระบบส่วนกลางได้ |
+| คลังสินค้าที่มีสำนักงานหรือโรงงานในพื้นที่เดียวกัน | ระบบน้ำเย็นที่ใช้ร่วมกัน | เหมาะมาก |
+| ห้องเย็นและห้องแช่แข็ง | ระบบทำความเย็นแยกต่างหาก | โดยปกติอยู่นอกขอบเขตบริการ |
+| คลังที่ระบายอากาศอย่างเดียว | พัดลม | ไม่เหมาะ |
+
+### พลังงานมักสูญเสียไปกับอะไร
+
+- อากาศร้อนชื้นเข้ามาทางประตูขนถ่ายสินค้าตลอดวัน
+- ทำความเย็นเต็มความสูงอาคาร ทั้งที่ต้องการเฉพาะระดับล่าง
+- เดินระบบเต็มกำลังในช่วงกลางคืนและวันหยุดที่มีกิจกรรมน้อย
+- เครื่องขนาดเล็กหลายตัวตั้งค่าไม่ตรงกันและทำงานสวนทางกัน
+
+### บริการทำงานอย่างไร
+
+- เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบน้ำเย็น (ชิลเลอร์) ประสิทธิภาพสูงที่อาคารของคุณ โดยคุณไม่ต้องจ่ายเงินลงทุนล่วงหน้า
+- Infinity CoolMaster เป็นเจ้าของ ทำประกัน และบำรุงรักษาอุปกรณ์ตลอดอายุสัญญา ในหลายกรณีไม่ต้องบันทึกเป็นสินทรัพย์ในงบดุลของคุณ ทั้งนี้ขึ้นกับเงื่อนไขสัญญาและความเห็นของผู้สอบบัญชี (TFRS 16)
+- คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบใหม่สร้างขึ้น
+- รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษรในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP หากประหยัดได้ไม่ถึง เราชดเชยส่วนต่างให้
+- สัญญาโดยทั่วไป 5–10 ปี เมื่อครบสัญญาคุณเลือกต่อสัญญา หรือรับโอนกรรมสิทธิ์ระบบตามเงื่อนไขที่ตกลงไว้
+
+### เรื่องที่ควรตกลงก่อนลงนาม
+
+- ช่วงอุณหภูมิและความชื้นของแต่ละโซน และบันทึกข้อมูลที่ลูกค้าหรือผู้ตรวจประเมินต้องการ
+- อายุสัญญาบริการที่สอดคล้องกับสัญญาเช่า หากคุณเช่าอาคาร
+- ความยินยอมของเจ้าของอาคารในการติดตั้งระบบ และเรื่องกรรมสิทธิ์ของระบบ
+- วิธีปรับค่าฐานตามปริมาณสินค้า กะทำงาน และการเปิดปิดประตู
+
+Q: เช่าคลังสินค้าอยู่ ใช้บริการนี้ได้ไหม
+A: ส่วนใหญ่ได้ หากเจ้าของอาคารยินยอมและสัญญาเช่าที่เหลือนานพอสำหรับสัญญาบริการ เราจะตรวจสอบทั้งสองเรื่องก่อนจัดทำข้อเสนอ
+
+Q: ครอบคลุมห้องเย็นและห้องแช่แข็งไหม
+A: โดยปกติไม่ครอบคลุม เพราะใช้ระบบทำความเย็นแยกต่างหาก แต่เราประเมินส่วนที่ใช้น้ำเย็นและระบบปรับอากาศในพื้นที่เดียวกันได้
+
+Q: เราต้องลงทุนอะไรบ้างไหม?
+A: ไม่ต้อง การออกแบบ อุปกรณ์ การติดตั้ง และการดูแลระบบตลอดอายุสัญญา Infinity CoolMaster เป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าความเย็นจากผลประหยัดที่ระบบสร้างขึ้น
+
+Q: การติดตั้งจะรบกวนการดำเนินงานหรือไม่?
+A: เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน
+
+Q: ถ้าผลประหยัดต่ำกว่าที่รับประกันจะเป็นอย่างไร?
+A: เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำเขียนไว้ในสัญญา และตรวจวัดทุกเดือนเทียบกับ Baseline ที่ตกลงกันก่อนเริ่มงาน
+
+## การประเมิน Cooling-as-a-Service สำหรับองค์กรขนาดใหญ่
+URL: https://infinitycoolmaster.com/th/enterprise-procurement/
+
+องค์กรขนาดใหญ่ต้องอนุมัติทั้งผู้ขาย สัญญา และงานวิศวกรรม หน้านี้อธิบายขั้นตอนการประเมิน เรื่องที่สัญญาควรตกลงให้ชัดเจน และสถานะของ Infinity CoolMaster ในวันนี้
+
+### ขั้นตอนการประเมิน
+
+เราแนะนำให้เริ่มจากหนึ่งแห่งก่อน คุณจะเห็นตัวเลขของแห่งนั้นก่อนตัดสินใจขยายไปที่อื่น และสองขั้นตอนแรกไม่มีค่าใช้จ่าย
+
+| ขั้นตอน | สิ่งที่คุณได้รับ | ผู้เกี่ยวข้องโดยทั่วไป |
+| 1. คัดเลือกสถานที่ | ความเห็นว่าแห่งใดเหมาะกับรูปแบบนี้ จากอายุระบบ ชั่วโมงเดินเครื่อง และค่าไฟ | ฝ่ายพลังงานหรือวิศวกรรม |
+| 2. ประเมินฟรี | ผลตรวจระบบปัจจุบันและศักยภาพการประหยัด | วิศวกรประจำสถานที่ |
+| 3. ข้อเสนอเป็นลายลักษณ์อักษร | ผลประหยัดที่รับประกัน ค่าบริการ อายุสัญญา ขอบเขตงาน และค่าฐานที่เสนอ | ฝ่ายการเงินและจัดซื้อ |
+| 4. ตรวจสอบผู้ขายและสัญญา | เอกสารจดทะเบียนบริษัท และคำตอบตามแบบสอบถามของคุณ | จัดซื้อ กฎหมาย ความปลอดภัย และไอที |
+| 5. เริ่มแห่งแรก | ติดตั้ง ทดสอบเดินระบบ และรายงานผลประหยัดรายเดือน | ทีมประจำสถานที่ |
+| 6. ตัดสินใจขยาย | ผลที่ตรวจวัดได้จากแห่งแรก เพื่อใช้ประกอบการตัดสินใจ | ผู้บริหาร |
+
+### เรื่องที่สัญญาควรตกลงให้ชัดเจน
+
+สัญญาบริการ 5–10 ปีต้องตอบคำถามยาก ๆ ให้ได้ก่อนลงนาม ต่อไปนี้คือประเด็นที่เราคาดว่าองค์กรขนาดใหญ่จะสอบถาม โดยเงื่อนไขสุดท้ายเป็นไปตามสัญญาที่ลงนาม
+
+| หัวข้อ | สิ่งที่ควรตกลง |
+| การรับประกันผลประหยัด | ผลประหยัดขั้นต่ำ (ไม่น้อยกว่า 10%) วิธีคำนวณส่วนต่าง และกำหนดเวลาชดเชย |
+| การเปลี่ยนแปลงค่าฐาน | แนวทางเมื่อการผลิต เวลาใช้งาน หรืออาคารเปลี่ยนไป |
+| ความต่อเนื่องและระบบสำรอง | ช่วงอุณหภูมิ กำลังสำรอง เวลาตอบสนอง และการเยียวยา |
+| กรณีผู้ให้บริการผิดสัญญา | สิทธิของคุณในการเข้าเดินระบบต่อ และการเข้าถึงเอกสารกับระบบควบคุม |
+| การเลิกสัญญาก่อนกำหนด | กรณีที่แต่ละฝ่ายเลิกสัญญาได้ และราคารับโอนระบบในแต่ละปี |
+| เมื่อครบสัญญา | การต่อสัญญา หรือการโอนกรรมสิทธิ์และสภาพระบบ ณ วันส่งมอบ |
+| ประกันภัยและความรับผิด | กรมธรรม์ วงเงิน และความรับผิดชอบของแต่ละฝ่ายในสถานที่ |
+| ข้อมูล | เจ้าของข้อมูลระบบ ผู้มีสิทธิเข้าถึง และการควบคุมการเข้าถึงจากระยะไกล |
+
+### การขึ้นทะเบียนผู้ขาย
+
+- นิติบุคคล: บริษัท อินฟินิตี คูลมาสเตอร์ จำกัด เลขทะเบียน 0105566016285 ตรวจสอบได้ที่กรมพัฒนาธุรกิจการค้า
+- ขอเอกสารจดทะเบียนบริษัทและเอกสารภาษีได้ ข้อมูลที่เป็นความลับจะเปิดเผยภายใต้สัญญาไม่เปิดเผยข้อมูล (NDA)
+- ส่งจรรยาบรรณคู่ค้า กฎความปลอดภัย และแบบประเมินผู้ขายของคุณให้เราตั้งแต่เริ่มต้น หากมีส่วนใดที่เรายังไม่ครบ จะได้ทราบก่อนถึงวันลงนาม
+
+### การรายงานพลังงานและคาร์บอน
+
+เมื่อระบบใช้ไฟฟ้าที่สถานประกอบการของคุณเป็นผู้ซื้อ ไฟฟ้าส่วนนั้นโดยปกติยังอยู่ใน Scope 2 ของคุณ การใช้ไฟน้อยลงจึงช่วยลดการปล่อยใน Scope 2 รายงานรายเดือนมีค่า kWh จากมิเตอร์ไว้ประกอบการคำนวณ และควรตกลงตั้งแต่ต้นว่าใครเป็นผู้รายงานการรั่วไหลของสารทำความเย็น เพราะเราเป็นเจ้าของอุปกรณ์ที่ติดตั้งอยู่ในพื้นที่ของคุณ ทั้งนี้ข้อสรุปสุดท้ายเป็นไปตามความเห็นของทีมความยั่งยืนหรือผู้ทวนสอบของคุณ
+
+### สถานะของเราในวันนี้
+
+Infinity CoolMaster เป็นบริษัทที่เพิ่งเริ่มต้น ระบบแห่งแรกของเราอยู่ที่แพลตตินั่ม โปร พลาสติก จังหวัดระยอง อยู่ระหว่างทดสอบและเดินระบบถึงสิ้นเดือนมกราคม 2570 และคาดว่าจะเริ่มเดินระบบเชิงพาณิชย์ประมาณเดือนกุมภาพันธ์ 2570 เราจึงยังไม่มีผลประหยัดที่พิสูจน์แล้วมาแสดง และจะเผยแพร่เมื่อมีการตรวจวัดและลงนามรับรองแล้ว
+
+นี่คือเหตุผลที่เราแนะนำให้เริ่มจากหนึ่งแห่ง พร้อมการรับประกันเป็นลายลักษณ์อักษร และเงื่อนไขการเข้าเดินระบบต่อกับการเลิกสัญญาที่ชัดเจน
+
+Q: เริ่มจากหนึ่งแห่งก่อนทำสัญญาระดับกลุ่มบริษัทได้ไหม
+A: ได้ และเราแนะนำแบบนั้น แห่งแรกจะให้ผลที่ตรวจวัดได้ สัญญาที่ผ่านการใช้งานจริง และประสบการณ์ทำงานร่วมกัน ก่อนตัดสินใจขยาย
+
+Q: หากผู้ให้บริการดำเนินงานต่อไม่ได้ ระบบทำความเย็นของเราจะเป็นอย่างไร
+A: ควรตกลงเรื่องนี้ก่อนลงนาม สัญญาควรให้สิทธิคุณเข้าเดินระบบต่อ เข้าถึงเอกสารและระบบควบคุมได้ และมีขั้นตอนรับโอนกรรมสิทธิ์ที่ชัดเจน
+
+Q: การประชุมครั้งแรกควรมีใครเข้าร่วม
+A: ผู้แทนฝ่ายวิศวกรรมหรือพลังงาน และผู้แทนฝ่ายการเงิน ส่วนจัดซื้อ กฎหมาย ความปลอดภัย และไอที มักเข้าร่วมเมื่อมีข้อเสนอเป็นลายลักษณ์อักษรแล้ว
+
+Q: ต้องเตรียมข้อมูลอะไรเพื่อเริ่มต้น
+A: ค่าไฟย้อนหลัง 12 เดือน รายการชิลเลอร์พร้อมอายุและขนาด และเวลาเดินเครื่องโดยทั่วไป หากเป็นโรงงาน ข้อมูลการผลิตจะช่วยได้มาก
 
 ## Cooling-as-a-Service หรือเช่า: สัญญาแบบไหนเหมาะกับคุณ
 URL: https://infinitycoolmaster.com/th/cooling-contract-calculator/
