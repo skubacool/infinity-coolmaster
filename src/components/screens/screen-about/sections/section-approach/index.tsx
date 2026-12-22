@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 import { paths } from '../../../../../config/routes';
 import { useVmScreen } from '../../../../../stores/vm-screen';
 import {
-  FIRST_PROJECT,
   firstProjectClient,
+  projectStatusText,
 } from '../../../../../content/first-project';
 import Icon from '../../../../_commons/icon';
 import { p } from '../../../../../utils/path-utils';
@@ -43,8 +43,8 @@ const TEXT = {
     ],
     projectKicker: 'First project',
     projectTitle: (client: string) => `${client}, Rayong`,
-    projectText: (client: string, status: string, month: string) =>
-      `Our first Cooling-as-a-Service plant, for ${client}, is in ${status} in ${month}. Measured results will be published once they are verified.`,
+    projectText: (client: string, status: string) =>
+      `Our first Cooling-as-a-Service plant, for ${client}. ${status} Measured results will be published once they are verified.`,
     projectLink: 'Read the project update',
     companyTitle: 'Company details',
     company: [
@@ -87,8 +87,8 @@ const TEXT = {
     ],
     projectKicker: 'โครงการแรก',
     projectTitle: (client: string) => `${client} จังหวัดระยอง`,
-    projectText: (client: string, status: string, month: string) =>
-      `ระบบ Cooling-as-a-Service แห่งแรกของเรา สำหรับ ${client} อยู่ระหว่าง${status}ในเดือน${month} เราจะเผยแพร่ผลที่ตรวจวัดได้เมื่อผ่านการพิสูจน์ผลแล้ว`,
+    projectText: (client: string, status: string) =>
+      `ระบบ Cooling-as-a-Service แห่งแรกของเรา สำหรับ ${client} ${status} เราจะเผยแพร่ผลที่ตรวจวัดได้เมื่อผ่านการพิสูจน์ผลแล้ว`,
     projectLink: 'อ่านความคืบหน้าโครงการ',
     companyTitle: 'ข้อมูลบริษัท',
     company: [
@@ -148,11 +148,7 @@ const SectionApproach = () => {
                 {t.projectTitle(client)}
               </h3>
               <p className="text-base leading-relaxed text-text-muted">
-                {t.projectText(
-                  client,
-                  FIRST_PROJECT.status[locale],
-                  FIRST_PROJECT.month[locale]
-                )}
+                {t.projectText(client, projectStatusText(locale))}
               </p>
               <Link
                 className="text-base font-medium text-brand-blue-ink underline underline-offset-4"

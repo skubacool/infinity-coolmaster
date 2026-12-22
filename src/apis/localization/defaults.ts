@@ -107,8 +107,8 @@ const localizations: LocalizedKeyText[] = [
   {
     key: 'front.excerpt-cta',
     text: {
-      th: 'เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบทำความเย็นประสิทธิภาพสูงให้คุณภายใต้สัญญาเดียว — คุณจ่ายเฉพาะความเย็นที่ใช้ และประหยัดมากขึ้นทุกวัน',
-      en: 'We design, finance, install, own and operate a high-efficiency chiller plant at your building. You pay nothing upfront — only for the cooling you use — with a minimum 10% energy saving guaranteed in writing.',
+      th: 'เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบทำความเย็นประสิทธิภาพสูงให้คุณภายใต้สัญญาเดียว — คุณจ่ายค่าบริการจากผลประหยัดค่าไฟที่เกิดขึ้นจริง และหากต้องการ เรามีรูปแบบคิดค่าบริการตามปริมาณความเย็นที่ใช้ให้เลือกด้วย',
+      en: 'We design, finance, install, own and operate a high-efficiency chiller plant at your building. You pay nothing upfront, with a minimum 10% energy saving guaranteed in writing. You pay our service fee from the energy savings it delivers, and if you prefer, we also offer pricing per unit of cooling.',
     },
   },
   {
@@ -379,6 +379,10 @@ const localizations: LocalizedKeyText[] = [
   { key: 'form.email', text: { th: 'อีเมล', en: 'Work email' } },
   { key: 'form.phone', text: { th: 'เบอร์โทรศัพท์', en: 'Phone' } },
   {
+    key: 'form.line-id',
+    text: { th: 'LINE ID (ถ้ามี)', en: 'LINE ID (optional)' },
+  },
+  {
     key: 'form.current-bill',
     text: {
       th: 'ค่าไฟฟ้าต่อเดือนโดยประมาณ',
@@ -497,8 +501,8 @@ const localizations: LocalizedKeyText[] = [
   {
     key: 'project-list.excerpt-projects',
     text: {
-      th: 'ทุกโครงการมาพร้อมผลประหยัดที่ตรวจวัดและพิสูจน์ได้ตามมาตรฐาน IPMVP',
-      en: 'Every deployment ships with IPMVP-verified savings — measured, reported, and guaranteed.',
+      th: 'เราจะเผยแพร่ผลประหยัดที่ตรวจวัดตามแนวทาง IPMVP ของทุกโครงการไว้ที่นี่',
+      en: 'We publish IPMVP-aligned, measured savings for every project here.',
     },
   },
   {

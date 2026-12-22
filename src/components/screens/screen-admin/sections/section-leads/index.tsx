@@ -108,6 +108,7 @@ const SectionLeads = () => {
                 <a className="underline" href={`tel:${lead.phone}`}>
                   {lead.phone}
                 </a>
+                {lead.line_id && <span>LINE: {lead.line_id}</span>}
                 <span>{lead.current_bill}</span>
                 <span className="uppercase text-xs self-center tracking-wider text-title-pale">
                   {lead.industry}

@@ -31,8 +31,9 @@ export const useVmScreenProjectList = (): IVmScreenProjectList => {
   const [projectSummary, setProjectSummary] = useAtom(projectSummaryState);
 
   const bind = useCallback(() => {
-    // Pre-rendered pages arrive with content; refresh it without a spinner.
-    if (!projects.length) setLoading(true);
+    // Pre-rendered pages arrive with content (the summary is always seeded,
+    // even with zero projects); refresh it without a spinner.
+    if (!projectSummary) setLoading(true);
     (async () => {
       try {
         const results = await Promise.allSettled([
@@ -51,7 +52,7 @@ export const useVmScreenProjectList = (): IVmScreenProjectList => {
         setLoading(false);
       }
     })();
-  }, [projects.length, setLoading, setProjects, setProjectSummary]);
+  }, [projectSummary, setLoading, setProjects, setProjectSummary]);
 
   // Observables
   store.loading = loading;

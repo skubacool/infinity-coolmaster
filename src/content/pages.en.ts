@@ -1,4 +1,5 @@
 import { PageBodies } from './types';
+import { FIRST_PROJECT } from './first-project';
 
 /**
  * English body copy for the standalone pages. Facts used here are the ones
@@ -10,7 +11,7 @@ import { PageBodies } from './types';
 
 const HOW_IT_WORKS = [
   'We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.',
-  'Infinity CoolMaster owns, insures and maintains the equipment for the whole contract, so it never sits on your balance sheet.',
+  'Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.',
   'You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.',
   'A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.',
   'Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.',
@@ -172,7 +173,7 @@ const pages: PageBodies = {
       {
         heading: 'Plastics and packaging manufacturers',
         paragraphs: [
-          'In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins, is in testing and commissioning in November 2026.',
+          'In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins. ' + FIRST_PROJECT.statusLine.en,
         ],
         bullets: [
           'Stable mould water temperatures for consistent parts and cycle times.',
@@ -206,7 +207,7 @@ const pages: PageBodies = {
       {
         heading: 'Why owners and REITs choose it',
         bullets: [
-          'No capital outlay and no equipment on the balance sheet.',
+          'No capital outlay, and in many cases no equipment asset on the balance sheet (depending on contract terms and your auditor’s view).',
           'Lower operating cost from day one, with the saving guaranteed in writing.',
           'Monthly, auditable energy data that supports green-building certification and ESG reporting.',
           'Tenant comfort managed by our CPMS and 24/7 monitoring center.',
@@ -266,6 +267,7 @@ const pages: PageBodies = {
         heading: 'What you pay for',
         paragraphs: [
           'With Cooling-as-a-Service you do not buy chillers. Infinity CoolMaster designs, finances, installs, owns and operates the plant. You pay a service fee for efficient cooling, and the contract is structured so that the fee is paid out of the energy savings the new plant creates.',
+          'If you prefer, we also offer pricing per unit of cooling instead of a fee tied to the savings. Ask us about this option when you request an audit.',
           'Because a minimum saving is guaranteed in writing, your total cost of cooling (electricity plus service fee) is designed to be lower than what you pay today.',
         ],
       },
@@ -363,7 +365,7 @@ const pages: PageBodies = {
               'Yes',
               'Usually yes',
               'Usually yes',
-              'No equipment asset',
+              'Often no equipment asset (depends on contract and auditor)',
             ],
             ['Operation and maintenance', 'You', 'You', 'Varies', 'Provider'],
             [
