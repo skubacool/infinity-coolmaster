@@ -1,9 +1,11 @@
 import { PropsWithChildren, ReactElement, useEffect } from 'react';
 
 import { l } from '../../../utils/localization-utils';
+import { siteMeta } from '../../../seo/pages';
 import { useVmScreen } from '../../../stores/vm-screen';
 import { useVmScreenActivityList } from '../../../stores/vm-screen-activity-list';
 import LayoutStandard from '../../layouts/layout-standard';
+import PageHead from '../../_commons/page-head';
 import SafeArea from '../../_commons/safe-area';
 import ActivityGrid from '../../_commons/activity-grid';
 import HlActivityBox from '../../_commons/hl-activity-box';
@@ -21,25 +23,16 @@ const ScreenActivityList = (props: PropsWithChildren): ReactElement => {
 
   return (
     <LayoutStandard>
+      <PageHead
+        locale={locale}
+        label={siteMeta(locale).insights.label}
+        title={l(locale, localizations, 'activity-list.title-activities')}
+        intro={l(locale, localizations, 'activity-list.excerpt-activities')}
+      />
       {!loading ? (
-        <div className="py-20 flex flex-col justify-start items-stretch">
+        <div className="py-12 lg:py-16 flex flex-col justify-start items-stretch">
           <SafeArea>
             <div className="gap-y-16 flex flex-col justify-start items-stretch">
-              <div className="gap-y-4 flex flex-col justify-start items-start">
-                <span className="kicker">
-                  {l(
-                    locale,
-                    localizations,
-                    'activity-list.subtitle-activities'
-                  )}
-                </span>
-                <h1 className="font-semibold text-5xl lg:text-6hxl leading-none text-text-main">
-                  {l(locale, localizations, 'activity-list.title-activities')}
-                </h1>
-                <span className="text-base lg:text-lg text-text-muted max-w-[720px]">
-                  {l(locale, localizations, 'activity-list.excerpt-activities')}
-                </span>
-              </div>
               {headActivity && (
                 <div className="flex flex-col justify-start items-stretch">
                   <HlActivityBox locale={locale} activity={headActivity} />

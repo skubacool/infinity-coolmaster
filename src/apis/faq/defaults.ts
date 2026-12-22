@@ -19,8 +19,8 @@ const faqs: Faq[] = [
       th: 'ถ้าผลประหยัดต่ำกว่าการันตีจะเกิดอะไรขึ้น?',
     },
     answer: {
-      en: 'We compensate the shortfall. The minimum saving is written into the contract and measured against an independently verifiable baseline — it is a commercial commitment, not a marketing claim.',
-      th: 'เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำระบุไว้ในสัญญาและตรวจวัดเทียบกับ Baseline ที่ตรวจสอบโดยอิสระได้ — เป็นข้อผูกพันทางการค้า ไม่ใช่คำโฆษณา',
+      en: 'We compensate the shortfall. The minimum saving is written into the contract and measured against a baseline that a third party can verify.',
+      th: 'เราชดเชยส่วนต่างให้ ผลประหยัดขั้นต่ำระบุไว้ในสัญญาและตรวจวัดเทียบกับ Baseline ที่บุคคลที่สามตรวจสอบได้',
     },
   },
   {
@@ -31,8 +31,8 @@ const faqs: Faq[] = [
       th: 'วัดผลประหยัดอย่างไร?',
     },
     answer: {
-      en: 'Before any work begins we agree a baseline model with you, built from at least 12 months of interval data and aligned with the international IPMVP protocol. Every month, actual consumption is compared against the adjusted baseline and reported — auditable by you or a third party.',
-      th: 'ก่อนเริ่มงาน เราตกลงโมเดล Baseline ร่วมกัน สร้างจากข้อมูลย้อนหลังอย่างน้อย 12 เดือน ตามมาตรฐานสากล IPMVP ทุกเดือนจะเทียบการใช้พลังงานจริงกับ Baseline และออกรายงาน — ตรวจสอบได้โดยคุณหรือผู้ตรวจสอบอิสระ',
+      en: 'Before any work begins we agree a baseline model with you, built from at least 12 months of interval data and aligned with the international IPMVP protocol. Every month, actual consumption is compared with the adjusted baseline and reported. You or a third party can audit the numbers.',
+      th: 'ก่อนเริ่มงาน เราตกลงโมเดล Baseline ร่วมกัน สร้างจากข้อมูลย้อนหลังอย่างน้อย 12 เดือน ตามมาตรฐานสากล IPMVP ทุกเดือนจะเทียบการใช้พลังงานจริงกับ Baseline และออกรายงานที่คุณหรือผู้ตรวจสอบอิสระตรวจสอบได้',
     },
   },
   {
@@ -43,8 +43,8 @@ const faqs: Faq[] = [
       th: 'เราต้องลงทุนอะไรบ้าง?',
     },
     answer: {
-      en: 'No. Design, equipment, installation, and lifetime operation are all financed by us. You pay from the savings the system creates — your cash flow is positive from day one.',
-      th: 'ไม่ต้องลงทุน ค่าออกแบบ อุปกรณ์ การติดตั้ง และการดูแลตลอดอายุสัญญา เราเป็นผู้ลงทุนทั้งหมด คุณจ่ายจากผลประหยัดที่ระบบสร้างขึ้น — กระแสเงินสดเป็นบวกตั้งแต่วันแรก',
+      en: 'No. Design, equipment, installation, and lifetime operation are all financed by us. You pay our service fee from the savings the system creates.',
+      th: 'ไม่ต้องลงทุน ค่าออกแบบ อุปกรณ์ การติดตั้ง และการดูแลตลอดอายุสัญญา เราเป็นผู้ลงทุนทั้งหมด คุณจ่ายค่าบริการจากผลประหยัดที่ระบบสร้างขึ้น',
     },
   },
   {
@@ -64,8 +64,8 @@ const faqs: Faq[] = [
       th: 'การติดตั้งกระทบการทำงานหรือไม่?',
     },
     answer: {
-      en: 'No. Work is planned around your operating schedule, system switchovers happen off-hours, and redundancy is maintained throughout the transition — cooling never stops.',
-      th: 'ไม่กระทบ งานติดตั้งวางแผนตามตารางการทำงานของคุณ การสลับระบบทำนอกเวลาทำการ และมีระบบสำรองตลอดช่วงเปลี่ยนผ่าน — ความเย็นไม่มีสะดุด',
+      en: 'We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.',
+      th: 'เราวางแผนงานเพื่อไม่ให้กระทบ โดยติดตั้งตามตารางการทำงานของคุณ สลับระบบนอกเวลาทำการ และมีระบบทำความเย็นสำรองตลอดช่วงเปลี่ยนผ่าน',
     },
   },
 ];

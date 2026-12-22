@@ -73,6 +73,22 @@ export const GUIDES_BY_PAGE: Record<string, string[]> = {
     'reduce-chiller-plant-energy-use',
     'thailand-tou-ft-electricity-chiller-cost',
   ],
+  warehouses: [
+    'rooftop-solar-and-efficient-cooling',
+    'thailand-tou-ft-electricity-chiller-cost',
+    'prepare-chiller-plant-energy-audit',
+  ],
+  'food-beverage': [
+    'food-beverage-factory-cooling',
+    'low-delta-t-syndrome-chilled-water',
+    'designated-factory-building-energy-law-thailand',
+  ],
+  'enterprise-procurement': [
+    'cooling-as-a-service-cfo-questions',
+    'cooling-as-a-service-contract-length-end-of-term',
+    'cooling-as-a-service-vs-esco-thailand',
+    'ipmvp-options-a-b-c-d-explained',
+  ],
   'eastern-economic-corridor': [
     'first-cooling-as-a-service-project-commissioning',
     'plastics-factory-process-cooling',

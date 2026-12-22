@@ -20,10 +20,10 @@ const meta: SiteMeta = {
       'Infinity CoolMaster is a Bangkok cooling-as-a-service provider. We design, finance, install and run chiller plants, with a 10% minimum saving guaranteed.',
   },
   caseStudies: {
-    label: 'Case Studies',
-    title: 'Chiller Energy Savings Case Studies | Infinity CoolMaster',
+    label: 'Projects',
+    title: 'Chiller as a Service Projects, Thailand | Infinity CoolMaster',
     description:
-      'How offices, hospitals, resorts, malls, cold-chain hubs and data centers in Thailand cut cooling energy with chiller-as-a-service. Verified results, zero CapEx.',
+      'Cooling-as-a-service projects by Infinity CoolMaster in Thailand. See the status of our first chiller plant, in Rayong, and how its savings will be verified.',
   },
   insights: {
     label: 'Insights',
@@ -55,9 +55,6 @@ const meta: SiteMeta = {
   ],
   ctaAudit: 'Request a free cooling audit',
   firstProjectKicker: 'Project status',
-  firstProjectTitle: 'Our first project is in testing and commissioning',
-  firstProjectText:
-    'Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, for {client} in Rayong, {status} Once it is running, its savings will be measured every month against an IPMVP-aligned baseline, and we will publish the verified results here.',
   firstProjectLink: 'How we measure and verify savings',
   firstProjectUpdateLink: 'Read the project update',
   faqTitle: 'Frequently asked questions',
@@ -78,12 +75,8 @@ const meta: SiteMeta = {
   resourcesTitle: 'Resources',
   resourcesTools: 'Tools',
   resourcesGuides: 'Guides',
-  sectorsTitle: 'Sectors',
+  sectorsTitle: 'Industries',
   sectorLinkLabel: 'How it works for this sector',
-  calculatorTeaserTitle: 'Estimate your savings',
-  calculatorTeaserText:
-    'Enter your monthly electricity bill and facility type to see an estimated annual savings range.',
-  calculatorTeaserLink: 'Open the savings calculator',
   pages: {
     hotels: {
       label: 'Hotels & Resorts',
@@ -101,7 +94,7 @@ const meta: SiteMeta = {
         'Mission-critical chiller plants for Thai hospitals, financed, installed and run by us with zero CapEx and verified savings. Request a free cooling audit today.',
       h1: 'Chiller as a service for hospitals',
       intro:
-        'We design, finance, install and run a redundant, high-efficiency chiller plant at your hospital with no upfront cost. Cooling stays on 24/7, the capital budget stays free for medical equipment, and a minimum 10% energy saving is guaranteed in writing.',
+        'We design, finance, install and run a redundant, high-efficiency chiller plant at your hospital with no upfront cost. Backup capacity is planned with your engineers, the capital budget stays free for medical equipment, and a minimum 10% energy saving is guaranteed in writing.',
     },
     'shopping-malls': {
       label: 'Shopping Malls',
@@ -141,7 +134,8 @@ const meta: SiteMeta = {
     },
     'pricing-model': {
       label: 'How Pricing Works',
-      title: 'Pay From Savings: Cooling Pricing Explained | Infinity CoolMaster',
+      title:
+        'Pay From Savings: Cooling Pricing Explained | Infinity CoolMaster',
       description:
         'How chiller-as-a-service pricing works: no upfront cost, a service fee paid from the energy savings (or priced per unit of cooling, if you prefer), and a worked example in Thai baht. See what a contract looks like.',
       h1: 'How cooling-as-a-service pricing works',
@@ -170,10 +164,10 @@ const meta: SiteMeta = {
       label: 'Savings Calculator',
       title: 'Chiller Energy Savings Calculator | Infinity CoolMaster',
       description:
-        'Estimate how much your building could save on electricity with chiller-as-a-service. Enter your monthly bill and facility type to see an annual savings range.',
+        'Estimate how much your building could save on electricity with chiller-as-a-service. Enter your monthly bill to see an annual savings range.',
       h1: 'Chiller energy savings calculator',
       intro:
-        'Enter your monthly electricity bill and facility type to see an estimated annual savings range. The figure is a rough estimate; a free on-site audit confirms your exact savings.',
+        'Enter your monthly electricity bill to see an estimated annual savings range. The figure is a rough estimate; a free on-site audit confirms your exact savings.',
     },
     'measurement-verification': {
       label: 'Measurement & Verification',
@@ -211,6 +205,33 @@ const meta: SiteMeta = {
       intro:
         'Enter your plant’s electrical power and cooling output to calculate its kW/TR and COP and see how it compares with rough industry bands. Use readings taken at the same moment, under normal load.',
     },
+    warehouses: {
+      label: 'Warehouses',
+      title: 'Warehouse Cooling as a Service, Thailand | Infinity CoolMaster',
+      description:
+        'Cooling as a service for air-conditioned warehouses and logistics centres in Thailand: which sites fit, what it covers and what to agree before signing.',
+      h1: 'Cooling as a service for warehouses and logistics centres',
+      intro:
+        'Infinity CoolMaster funds, installs and runs chilled-water plants for temperature-controlled warehouses in Thailand. There is no upfront investment, and a minimum 10% energy saving is guaranteed in writing.',
+    },
+    'food-beverage': {
+      label: 'Food & Beverage',
+      title: 'Food & Beverage Plant Cooling Service | Infinity CoolMaster',
+      description:
+        'Cooling as a service for beverage, brewery and food plants in Thailand: which loads fit, how production is protected and how savings are measured.',
+      h1: 'Cooling as a service for food and beverage plants',
+      intro:
+        'Infinity CoolMaster funds, installs and runs chilled-water plants for food and beverage factories in Thailand. There is no upfront investment, and a minimum 10% energy saving is guaranteed in writing against a baseline that follows your production.',
+    },
+    'enterprise-procurement': {
+      label: 'For Large Companies',
+      title: 'Cooling as a Service for Large Companies | Infinity CoolMaster',
+      description:
+        'For procurement, legal and engineering teams: how to evaluate a cooling-as-a-service provider in Thailand, what the contract should settle and how to start.',
+      h1: 'Evaluating cooling as a service in a large company',
+      intro:
+        'A large company has to approve the supplier and the contract as well as the engineering. This page sets out how an evaluation runs, what the contract should settle, and where Infinity CoolMaster stands today.',
+    },
     'eastern-economic-corridor': {
       label: 'EEC Factories',
       title: 'EEC Factory Cooling as a Service | Infinity CoolMaster',
@@ -218,7 +239,8 @@ const meta: SiteMeta = {
         'Chiller-as-a-service for factories in Rayong, Chonburi and Chachoengsao: we fund, install and run the plant, you pay from the savings. First project in Rayong.',
       h1: 'Cooling as a service for factories in the Eastern Economic Corridor',
       intro:
-        'Infinity CoolMaster designs, funds, installs and operates chiller plants for factories in Rayong, Chonburi and Chachoengsao, with no upfront investment and a minimum 10% energy saving guaranteed in writing. Our first plant, for Platinum Pro Plastic in Nikhom Phatthana, Rayong. ' + FIRST_PROJECT.statusLine.en,
+        'Infinity CoolMaster designs, funds, installs and operates chiller plants for factories in Rayong, Chonburi and Chachoengsao, with no upfront investment and a minimum 10% energy saving guaranteed in writing. Our first plant, for Platinum Pro Plastic in Nikhom Phatthana, Rayong. ' +
+        FIRST_PROJECT.statusLine.en,
     },
     'cooling-contract-calculator': {
       label: 'CaaS or Lease Calculator',

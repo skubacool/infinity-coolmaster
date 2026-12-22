@@ -92,16 +92,18 @@ const ProjectBox = (props: PropsWithChildren<ProjectBoxProps>) => {
             <li>
               <ProjectDetailRow
                 title={l(locale, localizations, 'project-box.capacity')}
-                text={`${capacityTr.toLocaleString()} TR`}
+                text={`${(capacityTr ?? 0).toLocaleString()} TR`}
               />
             </li>
-            <li>
-              <ProjectDetailRow
-                isCta
-                title={l(locale, localizations, 'project-box.savings')}
-                text={`-${savingsPct}%`}
-              />
-            </li>
+            {savingsPct > 0 && (
+              <li>
+                <ProjectDetailRow
+                  isCta
+                  title={l(locale, localizations, 'project-box.savings')}
+                  text={`-${savingsPct}%`}
+                />
+              </li>
+            )}
           </ul>
         </div>
       </div>

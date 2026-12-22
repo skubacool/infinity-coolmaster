@@ -191,13 +191,15 @@ export const KEY_POINTS: Record<string, { en: string[]; th: string[] }> = {
   },
   firstProject: {
     en: [
-      'Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, for Platinum Pro Plastic in Rayong. ' + FIRST_PROJECT.statusLine.en,
+      'Infinity CoolMaster’s first Cooling-as-a-Service chiller plant, for Platinum Pro Plastic in Rayong. ' +
+        FIRST_PROJECT.statusLine.en,
       'Infinity CoolMaster funds, owns and operates the plant; the client pays for efficient cooling with a minimum saving guaranteed in writing.',
       'Savings will be measured monthly against an IPMVP-aligned baseline adjusted for production and weather.',
       'Verified results will be published as a full case study once the client has approved them.',
     ],
     th: [
-      'ระบบชิลเลอร์แบบ Cooling-as-a-Service แห่งแรกของ Infinity CoolMaster สำหรับแพลตตินั่ม โปร พลาสติก จังหวัดระยอง ' + FIRST_PROJECT.statusLine.th,
+      'ระบบชิลเลอร์แบบ Cooling-as-a-Service แห่งแรกของ Infinity CoolMaster สำหรับแพลตตินั่ม โปร พลาสติก จังหวัดระยอง ' +
+        FIRST_PROJECT.statusLine.th,
       'Infinity CoolMaster เป็นผู้ลงทุน เป็นเจ้าของ และดูแลระบบ ลูกค้าจ่ายค่าความเย็นพร้อมการรับประกันผลประหยัดขั้นต่ำเป็นลายลักษณ์อักษร',
       'ผลประหยัดจะตรวจวัดทุกเดือนเทียบกับ Baseline ตามแนวทาง IPMVP ที่ปรับตามการผลิตและสภาพอากาศ',
       'ผลที่ตรวจวัดแล้วจะเผยแพร่เป็นกรณีศึกษาฉบับเต็มเมื่อลูกค้าอนุมัติ',

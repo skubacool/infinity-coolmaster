@@ -48,7 +48,7 @@ const ContractGlance = (props: { locale: Locale; withCta?: boolean }) => {
         {t.rows.map(([label, value]) => (
           <div
             key={label}
-            className="py-3 border-t border-sep-pale gap-x-4 flex flex-row justify-between items-baseline"
+            className="py-3 border-t border-sep-light gap-x-4 flex flex-row justify-between items-baseline"
           >
             <dt className="text-sm text-text-muted">{label}</dt>
             <dd className="text-sm font-semibold text-right text-text-main">
@@ -58,7 +58,7 @@ const ContractGlance = (props: { locale: Locale; withCta?: boolean }) => {
         ))}
       </dl>
       <Link
-        className="text-sm font-medium text-brand-blue-ink underline underline-offset-4"
+        className="text-link text-sm"
         to={paths.page(locale, 'pricing-model')}
       >
         {t.link}

@@ -21,7 +21,7 @@ const HlActivityBox = (props: PropsWithChildren<HlActivityBoxProps>) => {
       <Link to={paths.insight(locale, activity)}>
         <div className="gap-x-10 hidden lg:flex flex-row justify-start items-stretch">
           <div
-            className="max-w-[722px] h-[406px] flex-1 rounded-2xl overflow-hidden border border-sep-pale bg-pale"
+            className="max-w-[722px] h-[406px] flex-1 rounded-lg overflow-hidden border border-sep-pale bg-pale"
             style={{ background: `url(${thumbnail}) no-repeat center/cover` }}
           />
           <div className="pt-2 flex-1 flex flex-col justify-start items-start">

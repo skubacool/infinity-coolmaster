@@ -29,6 +29,9 @@ export const PUBLISHED_PAGES: PageKey[] = [
   'glossary',
   'chiller-efficiency-check',
   'eastern-economic-corridor',
+  'food-beverage',
+  'warehouses',
+  'enterprise-procurement',
   'cooling-contract-calculator',
   'cost-of-waiting-calculator',
   'carbon-calculator',
@@ -49,6 +52,7 @@ export const RESOURCE_TOOL_PAGES: PageKey[] = [
   'carbon-calculator',
 ];
 export const RESOURCE_GUIDE_PAGES: PageKey[] = [
+  'enterprise-procurement',
   'pricing-model',
   'caas-vs-buying-chiller',
   'chiller-replacement',
@@ -58,6 +62,7 @@ export const RESOURCE_GUIDE_PAGES: PageKey[] = [
 ];
 
 export const RESOURCE_PAGES: PageKey[] = [
+  'enterprise-procurement',
   'cooling-contract-calculator',
   'cost-of-waiting-calculator',
   'carbon-calculator',
@@ -75,6 +80,8 @@ export const RESOURCE_PAGES: PageKey[] = [
 export const SECTOR_PAGE_BY_KEY: Record<string, PageKey> = {
   commercial: 'office-buildings',
   industrial: 'factories',
+  'food-beverage': 'food-beverage',
+  warehouse: 'warehouses',
   healthcare: 'hospitals',
   hospitality: 'hotels',
   retail: 'shopping-malls',
@@ -90,6 +97,8 @@ export const SECTOR_PAGES: PageKey[] = [
   'hospitals',
   'shopping-malls',
   'factories',
+  'food-beverage',
+  'warehouses',
   'office-buildings',
   'data-centers',
   'eastern-economic-corridor',

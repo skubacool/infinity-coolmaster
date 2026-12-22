@@ -77,7 +77,7 @@ const CookieConsent = (props: { locale: Locale }) => {
     <div
       role="region"
       aria-label={t.label}
-      className="fixed z-50 bottom-3 left-3 right-3 sm:left-auto sm:right-5 sm:bottom-5 sm:max-w-[420px] rounded-2xl bg-white border border-sep-light shadow-premium p-5 gap-y-3 flex flex-col"
+      className="fixed z-50 bottom-3 left-3 right-3 sm:left-auto sm:right-5 sm:bottom-5 sm:max-w-[420px] rounded-lg bg-white border border-sep-light shadow-premium-md p-5 gap-y-3 flex flex-col"
     >
       <p className="text-sm leading-relaxed text-text-main">
         {t.text}{' '}
@@ -91,14 +91,14 @@ const CookieConsent = (props: { locale: Locale }) => {
       <div className="gap-x-3 flex flex-row justify-end items-center">
         <button
           type="button"
-          className="rounded-full border border-sep-light px-4 py-2 text-sm font-medium text-text-main hover:border-brand-blue"
+          className="rounded-md border border-sep-smoke px-4 py-2 text-sm font-medium text-text-main hover:border-text-main"
           onClick={() => choose('denied')}
         >
           {t.decline}
         </button>
         <button
           type="button"
-          className="rounded-full bg-brand-green-ink px-5 py-2 text-sm font-semibold text-white hover:opacity-90"
+          className="rounded-md bg-brand-green-ink px-5 py-2 text-sm font-semibold text-white hover:opacity-90"
           onClick={() => choose('granted')}
         >
           {t.accept}

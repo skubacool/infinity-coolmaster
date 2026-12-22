@@ -17,10 +17,17 @@
       "bucket_name": "icm-images"
     }
   ],
+  // New-lead alerts. Goes only to the verified address in the LEAD_ALERT_TO secret.
+  "send_email": [
+    {
+      "name": "LEAD_EMAIL",
+      "allowed_sender_addresses": ["website@infinitycoolmaster.com"]
+    }
+  ],
   "vars": {
     // Browser origins allowed to call the API (CORS). Local dev overrides this in .dev.vars.
     "ALLOWED_ORIGINS": "https://infinitycoolmaster.com,https://www.infinitycoolmaster.com"
   },
   "observability": { "enabled": true }
-  // Secrets (never in this file): AUTH_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD — see README.md
+  // Secrets (never in this file): AUTH_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD, LEAD_ALERT_TO — see README.md
 }

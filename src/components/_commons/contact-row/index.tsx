@@ -14,8 +14,8 @@ const ContactRow = (props: PropsWithChildren<ContactRowProps>) => {
   const { icon, text, isEmail, isPhone } = props;
   return (
     <div className="gap-x-3 lg:gap-x-4 flex flex-row justify-start items-start text-sm lg:text-base text-text-muted">
-      <span className="mt-0.5 flex-shrink-0 w-8 h-8 rounded-full bg-gradient-caas-soft flex flex-col justify-center items-center text-brand-blue">
-        <Icon name={icon} size={16} />
+      <span className="mt-0.5 flex-shrink-0 w-6 h-6 flex flex-col justify-center items-center text-brand-green-ink">
+        <Icon name={icon} size={20} />
       </span>
       {isEmail && (
         <a
@@ -26,11 +26,16 @@ const ContactRow = (props: PropsWithChildren<ContactRowProps>) => {
         </a>
       )}
       {isPhone && (
-        <a href={`tel:${text.replace(/[^+\d]/g, '')}`} className="block self-center">
+        <a
+          href={`tel:${text.replace(/[^+\d]/g, '')}`}
+          className="block self-center"
+        >
           {text}
         </a>
       )}
-      {!isEmail && !isPhone && <span className="block self-center">{text}</span>}
+      {!isEmail && !isPhone && (
+        <span className="block self-center">{text}</span>
+      )}
     </div>
   );
 };

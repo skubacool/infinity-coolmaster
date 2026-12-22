@@ -19,7 +19,7 @@ const ActivityBox = (props: PropsWithChildren<ActivityBoxProps>) => {
     <Link to={paths.insight(locale, activity)}>
       <div className="flex flex-col justify-start items-stretch group">
         <div
-          className="aspect-[1.45] rounded-xl overflow-hidden border border-sep-pale bg-pale transition-all duration-200 group-hover:shadow-premium-md"
+          className="aspect-[1.45] rounded-lg overflow-hidden border border-sep-pale bg-pale transition-all duration-200 group-hover:shadow-premium-md"
           style={{ background: `url(${thumbnail}) no-repeat center/cover` }}
         />
         <ActivityBoxDetails locale={locale} activity={activity} />

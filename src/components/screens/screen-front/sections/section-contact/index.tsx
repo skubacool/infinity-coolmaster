@@ -9,7 +9,8 @@ import LeadForm from '../../../../_commons/lead-form';
 import Icon from '../../../../_commons/icon';
 
 /** Lead capture section: pitch + contact details on the left, audit-request form on the right. */
-const SectionContact = () => {
+const SectionContact = (props: { showPitch?: boolean }) => {
+  const { showPitch = true } = props;
   const { locale = 'en', localizations = [], contacts } = useVmScreen();
   const { sectors = [] } = useVmScreenFront();
 
@@ -50,25 +51,20 @@ const SectionContact = () => {
   );
 
   return (
-    <div className="py-12 lg:py-[80px] bg-gradient-caas-soft flex flex-col justify-start items-stretch">
+    <div className="py-14 lg:py-24 bg-bg-soft border-t border-sep-light flex flex-col justify-start items-stretch">
       <SafeArea>
         <div
           id="contact"
-          className="gap-y-10 lg:gap-y-0 lg:gap-x-16 flex flex-col lg:flex-row justify-start items-stretch"
+          className="scroll-mt-24 gap-y-10 lg:gap-y-0 lg:gap-x-16 flex flex-col lg:flex-row justify-start items-stretch"
         >
-          <div className="flex-1 flex flex-col justify-center items-start">
-            <span className="kicker">
-              {l(locale, localizations, 'front.title-contact')}
-            </span>
-            <h2 className="mt-4 lg:mt-6 text-text-main text-2xl lg:text-4hxl font-semibold !leading-[1.2]">
-              {pitchTitle}
-            </h2>
-            {pitchBody && (
+          <div className="flex-1 flex flex-col items-start">
+            {showPitch && <h2 className="section-title">{pitchTitle}</h2>}
+            {showPitch && pitchBody && (
               <p className="mt-4 max-w-[560px] text-base lg:text-lg text-text-muted">
                 {pitchBody}
               </p>
             )}
-            <ul className="mt-8 gap-y-4 flex flex-col justify-start items-start">
+            <ul className="mt-8 first:mt-0 gap-y-4 flex flex-col justify-start items-start">
               {addressContact && (
                 <li>
                   <ContactRow

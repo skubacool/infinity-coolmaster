@@ -36,28 +36,33 @@ const SectionImpact = () => {
   }, [locale, localizations, totalProjects, totalCapacityText]);
 
   const stats = useMemo(
-    () => [
-      {
-        key: 'sites',
-        value: `${totalProjects}`,
-        label: l(locale, localizations, 'general.active-sites'),
-      },
-      {
-        key: 'capacity',
-        value: totalCapacityText,
-        label: l(locale, localizations, 'general.total-capacities'),
-      },
-      {
-        key: 'energy',
-        value: totalEnergySavedGwh.toFixed(1),
-        label: l(locale, localizations, 'general.gwh-saved'),
-      },
-      {
-        key: 'savings',
-        value: `${avgSavingsPct.toFixed(0)}%`,
-        label: l(locale, localizations, 'general.avg-savings'),
-      },
-    ],
+    () =>
+      [
+        {
+          key: 'sites',
+          value: `${totalProjects}`,
+          label: l(locale, localizations, 'general.active-sites'),
+        },
+        {
+          key: 'capacity',
+          value: totalCapacityText,
+          label: l(locale, localizations, 'general.total-capacities'),
+        },
+        {
+          key: 'energy',
+          value: totalEnergySavedGwh.toFixed(1),
+          label: l(locale, localizations, 'general.gwh-saved'),
+        },
+        {
+          key: 'savings',
+          value: `${avgSavingsPct.toFixed(0)}%`,
+          label: l(locale, localizations, 'general.avg-savings'),
+        },
+      ].filter(
+        ({ key }) =>
+          (key !== 'energy' || totalEnergySavedGwh >= 0.05) &&
+          (key !== 'savings' || avgSavingsPct > 0)
+      ),
     [
       locale,
       localizations,

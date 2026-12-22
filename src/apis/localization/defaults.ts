@@ -78,98 +78,81 @@ const localizations: LocalizedKeyText[] = [
   // ---------- Menu ----------
   { key: 'menu.home', text: { th: 'หน้าแรก', en: 'Home' } },
   { key: 'menu.about', text: { th: 'เกี่ยวกับเรา', en: 'About' } },
-  { key: 'menu.projects', text: { th: 'ผลงานของเรา', en: 'Case Studies' } },
+  {
+    key: 'menu.projects',
+    text: {
+      th: 'โครงการ',
+      en: 'Projects',
+    },
+  },
   { key: 'menu.activities', text: { th: 'บทความ', en: 'Insights' } },
   {
     key: 'menu.contact',
-    text: { th: 'ขอรับการประเมินฟรี', en: 'Request a Free Audit' },
+    text: {
+      th: 'ขอรับการประเมินฟรี',
+      en: 'Request a free audit',
+    },
   },
   {
     key: 'menu.contact-short',
-    text: { th: 'ประเมินฟรี', en: 'Free Audit' },
+    text: {
+      th: 'ประเมินฟรี',
+      en: 'Free audit',
+    },
   },
 
   // ---------- Front: hero ----------
   {
-    key: 'front.kicker',
-    text: {
-      th: 'COOLING-AS-A-SERVICE (CaaS)',
-      en: 'COOLING-AS-A-SERVICE (CaaS)',
-    },
-  },
-  {
     key: 'front.cta',
     text: {
-      th: 'ประหยัดพลังงานแบบมีการันตี\nไม่ต้องลงทุน ขับเคลื่อนด้วย AI',
-      en: 'Guaranteed energy savings.\nZero CapEx. AI-optimized.',
+      th: 'ชิลเลอร์ใหม่ ไม่ต้องลงทุน จ่ายค่าบริการจากค่าไฟที่ประหยัดได้',
+      en: 'Chiller as a service: a new plant, paid from the energy it saves',
     },
   },
   {
     key: 'front.excerpt-cta',
     text: {
-      th: 'เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบทำความเย็นประสิทธิภาพสูงให้คุณภายใต้สัญญาเดียว — คุณจ่ายค่าบริการจากผลประหยัดค่าไฟที่เกิดขึ้นจริง และหากต้องการ เรามีรูปแบบคิดค่าบริการตามปริมาณความเย็นที่ใช้ให้เลือกด้วย',
-      en: 'We design, finance, install, own and operate a high-efficiency chiller plant at your building. You pay nothing upfront, with a minimum 10% energy saving guaranteed in writing. You pay our service fee from the energy savings it delivers, and if you prefer, we also offer pricing per unit of cooling.',
+      th: 'Infinity CoolMaster ให้บริการ Cooling-as-a-Service ในประเทศไทย เราออกแบบ ลงทุน ติดตั้ง และดูแลระบบชิลเลอร์ประสิทธิภาพสูงที่อาคารหรือโรงงานของคุณ คุณไม่ต้องลงทุนก้อนแรก และจ่ายค่าบริการจากผลประหยัดที่เกิดขึ้นจริง โดยรับประกันผลประหยัดพลังงานขั้นต่ำ 10% ในสัญญา หรือเลือกจ่ายตามปริมาณความเย็นที่ใช้ก็ได้',
+      en: 'Infinity CoolMaster provides cooling as a service in Thailand. We design, fund, install and run a high-efficiency chiller plant at your building or factory. You invest nothing upfront and pay our service fee from the savings, with a minimum 10% energy saving guaranteed in the contract. Pricing per unit of cooling is also available.',
     },
   },
   {
     key: 'front.cta-primary',
-    text: { th: 'ขอรับการประเมินฟรี', en: 'Request a Free Cooling Audit' },
-  },
-  {
-    key: 'front.cta-secondary',
-    text: { th: 'ประเมินผลประหยัดของคุณ', en: 'Estimate Your Savings' },
-  },
-  {
-    key: 'front.proof-1',
-    text: { th: 'ไม่ต้องลงทุน 0 บาท', en: '฿0 upfront investment' },
-  },
-  {
-    key: 'front.proof-2',
     text: {
-      th: 'การันตีประหยัดขั้นต่ำ 10% ในสัญญา',
-      en: 'Minimum 10% saving, written into the contract',
-    },
-  },
-  {
-    key: 'front.proof-3',
-    text: {
-      th: 'ตรวจวัดผลตาม IPMVP ทุกเดือน',
-      en: 'Savings verified monthly to IPMVP',
-    },
-  },
-
-  // ---------- Front: benefits ----------
-  {
-    key: 'front.title-benefits',
-    text: {
-      th: '{{total-benefits}} เหตุผลที่ควรเลือก\nInfinity CoolMaster',
-      en: '{{total-benefits}} reasons to choose\nInfinity CoolMaster',
+      th: 'ขอรับการประเมินฟรี',
+      en: 'Request a free audit',
     },
   },
 
   // ---------- Front: services ----------
   {
     key: 'front.title-business',
-    text: { th: 'บริการของเรา', en: 'What We Deliver' },
+    text: {
+      th: 'ระบบที่เราใช้ดูแลชิลเลอร์ของคุณ',
+      en: 'How we run your plant',
+    },
   },
   {
     key: 'front.excerpt-business',
     text: {
-      th: 'แพลตฟอร์มบริหารจัดการระบบทำความเย็นครบวงจร ตั้งแต่การควบคุมอัจฉริยะไปจนถึงการพิสูจน์ผลประหยัดตามมาตรฐานสากล',
-      en: 'A complete cooling performance platform — from intelligent plant control to internationally verified savings.',
+      th: 'สี่ส่วนที่ทำงานร่วมกันตลอดอายุสัญญา ตั้งแต่การควบคุมระบบไปจนถึงรายงานผลประหยัดรายเดือน',
+      en: 'Four parts that work together for the whole contract, from plant control to the monthly savings report.',
     },
   },
 
   // ---------- Front: sectors ----------
   {
     key: 'front.title-sectors',
-    text: { th: 'กลุ่มอุตสาหกรรมที่เราดูแล', en: 'Sectors We Serve' },
+    text: {
+      th: 'Cooling-as-a-Service เหมาะกับอาคารแบบไหน',
+      en: 'Where cooling as a service fits',
+    },
   },
   {
     key: 'front.excerpt-sectors',
     text: {
-      th: 'โซลูชันความเย็นที่ออกแบบเฉพาะสำหรับทุกประเภทอาคารและโรงงาน',
-      en: 'Purpose-built cooling solutions for every facility type and load profile.',
+      th: 'ความต้องการความเย็นของแต่ละธุรกิจไม่เหมือนกัน เลือกประเภทของคุณเพื่อดูว่าสัญญาทำงานอย่างไร',
+      en: 'Cooling needs differ by business. Choose yours to see how the contract works there.',
     },
   },
 
@@ -180,7 +163,10 @@ const localizations: LocalizedKeyText[] = [
   },
   {
     key: 'front.all-projects',
-    text: { th: 'ดูผลงานทั้งหมด', en: 'All Case Studies' },
+    text: {
+      th: 'โครงการทั้งหมด',
+      en: 'All projects',
+    },
   },
 
   // ---------- Front: impact ----------
@@ -213,20 +199,26 @@ const localizations: LocalizedKeyText[] = [
   // ---------- Front: process ("How It Works") ----------
   {
     key: 'front.title-process',
-    text: { th: 'ขั้นตอนการทำงาน', en: 'How It Works' },
+    text: {
+      th: 'จากค่าไฟ 12 เดือน สู่ผลประหยัดที่พิสูจน์ได้',
+      en: 'From 12 months of bills to verified savings',
+    },
   },
   {
     key: 'front.excerpt-process',
     text: {
-      th: 'จากการตรวจประเมินครั้งแรกสู่ผลประหยัดที่พิสูจน์ได้ — 5 ขั้นตอน โดยไม่มีความเสี่ยงฝั่งคุณ',
-      en: 'From first audit to verified savings — five steps, with zero risk on your side.',
+      th: 'ห้าขั้นตอน สองขั้นตอนแรกไม่มีค่าใช้จ่ายและไม่มีข้อผูกมัด คุณตัดสินใจหลังได้รับข้อเสนอเป็นลายลักษณ์อักษร',
+      en: 'Five steps. The first two cost nothing and commit you to nothing: you decide once you have the written offer.',
     },
   },
 
   // ---------- Front: savings estimator ----------
   {
     key: 'estimator.kicker',
-    text: { th: 'ประเมินเบื้องต้น', en: 'QUICK ESTIMATE' },
+    text: {
+      th: 'ประเมินเบื้องต้น',
+      en: 'Quick estimate',
+    },
   },
   {
     key: 'front.title-estimator',
@@ -334,32 +326,41 @@ const localizations: LocalizedKeyText[] = [
   // ---------- Front: FAQ ----------
   {
     key: 'front.title-faq',
-    text: { th: 'คำถามที่พบบ่อย', en: 'Frequently Asked Questions' },
+    text: {
+      th: 'คำถามที่พบบ่อย',
+      en: 'Frequently asked questions',
+    },
   },
   {
     key: 'front.excerpt-faq',
     text: {
-      th: 'คำถามที่ CFO และผู้จัดการอาคารถามเราบ่อยที่สุด',
-      en: 'The questions CFOs and facility directors ask us most.',
+      th: 'คำถามที่ผู้บริหารการเงินและผู้จัดการอาคารถามบ่อยที่สุด',
+      en: 'What finance and facility directors ask us most.',
     },
   },
 
   // ---------- Front: activities ----------
   {
     key: 'front.title-activities',
-    text: { th: 'บทความและข่าวสาร', en: 'Insights & News' },
+    text: {
+      th: 'บทความล่าสุดเรื่องชิลเลอร์และพลังงาน',
+      en: 'Latest on chillers and cooling energy',
+    },
   },
 
   // ---------- Front: contact / lead form ----------
   {
     key: 'front.title-contact',
-    text: { th: 'เริ่มต้นกับเรา', en: 'Start Saving' },
+    text: {
+      th: 'ติดต่อเรา',
+      en: 'Contact',
+    },
   },
   {
     key: 'front.cta-contact',
     text: {
-      th: 'ขอรับการประเมินศักยภาพการประหยัดพลังงานฟรี\nทีมวิศวกรของเราจะวิเคราะห์ระบบทำความเย็นของคุณ และเสนอแนวทางประหยัดแบบมีการันตี โดยไม่มีค่าใช้จ่ายและไม่มีข้อผูกมัด',
-      en: 'Request a free cooling audit.\nOur engineers will analyze your plant and quantify your guaranteed savings potential — no cost, no obligation.',
+      th: 'ขอรับการประเมินระบบทำความเย็นฟรี\nส่งข้อมูลอาคารของคุณ แล้วทีมวิศวกรจะวิเคราะห์ระบบและค่าไฟ พร้อมบอกว่ารับประกันผลประหยัดได้เท่าไร ไม่มีค่าใช้จ่ายและไม่มีข้อผูกมัด',
+      en: 'Request a free cooling audit\nTell us about your site. Our engineers will look at your plant and your bills, and tell you what saving we could guarantee. No cost and no obligation.',
     },
   },
 
@@ -388,6 +389,10 @@ const localizations: LocalizedKeyText[] = [
       th: 'ค่าไฟฟ้าต่อเดือนโดยประมาณ',
       en: 'Approx. monthly electricity bill',
     },
+  },
+  {
+    key: 'form.industry-other',
+    text: { th: 'อื่น ๆ', en: 'Other' },
   },
   { key: 'form.industry', text: { th: 'กลุ่มอุตสาหกรรม', en: 'Industry' } },
   {
@@ -492,17 +497,16 @@ const localizations: LocalizedKeyText[] = [
   // ---------- Project list ----------
   {
     key: 'project-list.title-projects',
-    text: { th: 'ผลงานของเรา', en: 'Case Studies' },
-  },
-  {
-    key: 'project-list.sm:title-projects',
-    text: { th: 'ผลงาน\nของเรา', en: 'Case\nStudies' },
+    text: {
+      th: 'โครงการของเรา',
+      en: 'Projects',
+    },
   },
   {
     key: 'project-list.excerpt-projects',
     text: {
-      th: 'เราจะเผยแพร่ผลประหยัดที่ตรวจวัดตามแนวทาง IPMVP ของทุกโครงการไว้ที่นี่',
-      en: 'We publish IPMVP-aligned, measured savings for every project here.',
+      th: 'เราเผยแพร่เฉพาะผลประหยัดที่ตรวจวัดตามแนวทาง IPMVP แล้ว โครงการแรกของเรากำลังทดสอบเดินระบบ ผลที่พิสูจน์แล้วจะเผยแพร่ที่หน้านี้',
+      en: 'We only publish savings that have been measured in line with IPMVP. Our first project is being commissioned, and its verified results will appear here.',
     },
   },
   {
@@ -516,18 +520,14 @@ const localizations: LocalizedKeyText[] = [
 
   // ---------- Activity (insights) ----------
   {
-    key: 'activity-list.subtitle-activities',
-    text: { th: 'มุมมองจากผู้เชี่ยวชาญ', en: 'From Our Experts' },
-  },
-  {
     key: 'activity-list.title-activities',
-    text: { th: 'บทความและข่าวสาร', en: 'Insights & News' },
+    text: { th: 'บทความและข่าวสาร', en: 'Insights' },
   },
   {
     key: 'activity-list.excerpt-activities',
     text: {
-      th: 'แนวคิด เทคนิค และข่าวสารล่าสุดเกี่ยวกับ Cooling-as-a-Service และการเพิ่มประสิทธิภาพระบบทำความเย็นด้วย AI',
-      en: 'Thinking, techniques and news on Cooling-as-a-Service and AI-driven HVAC optimization.',
+      th: 'คู่มือที่ใช้ได้จริงเรื่องประสิทธิภาพชิลเลอร์ ต้นทุนความเย็น และสัญญา Cooling-as-a-Service ในประเทศไทย',
+      en: 'Practical guides to chiller efficiency, cooling costs and Cooling-as-a-Service contracts in Thailand.',
     },
   },
   {
@@ -545,27 +545,23 @@ const localizations: LocalizedKeyText[] = [
     text: { th: 'Infinity CoolMaster', en: 'Infinity CoolMaster' },
   },
   {
-    key: 'about.sm:title-company',
-    text: { th: 'Infinity\nCoolMaster', en: 'Infinity\nCoolMaster' },
-  },
-  {
     key: 'about.excerpt-company',
     text: {
-      th: 'ผู้ให้บริการ Cooling-as-a-Service ที่ผสานวิศวกรรมระบบทำความเย็นเข้ากับปัญญาประดิษฐ์',
-      en: 'The Cooling-as-a-Service company where chiller-plant engineering meets artificial intelligence.',
+      th: 'บริษัทผู้ให้บริการ Cooling-as-a-Service ในกรุงเทพฯ เราลงทุน เป็นเจ้าของ และดูแลระบบชิลเลอร์ให้อาคารและโรงงานทั่วประเทศไทย',
+      en: 'A Bangkok company that funds, owns and runs chiller plants for buildings and factories in Thailand.',
     },
   },
   {
     key: 'about.story',
     text: {
-      th: 'Infinity CoolMaster ก่อตั้งขึ้นด้วยความเชื่อว่าองค์กรไม่ควรต้องแบกรับภาระการลงทุนและความเสี่ยงในการดูแลระบบทำความเย็นด้วยตนเอง เราจึงให้บริการในรูปแบบ Cooling-as-a-Service อย่างครบวงจร — ออกแบบ ลงทุน ติดตั้ง และดูแลระบบตลอดอายุสัญญา พร้อมการันตีผลประหยัดขั้นต่ำ 10% ในทุกสัญญา\n\nหัวใจของบริการคือแพลตฟอร์ม Chiller Plant Management System (CPMS) ที่ใช้ Machine Learning ปรับจูนการทำงานของชิลเลอร์ ปั๊ม และหอผึ่งเย็นแบบเรียลไทม์ ควบคู่กับศูนย์เฝ้าระวัง 24/7 และการตรวจวัดพิสูจน์ผลตามมาตรฐาน IPMVP ทำให้ทุกบาทที่ประหยัดได้โปร่งใสและตรวจสอบได้',
-      en: 'Infinity CoolMaster was founded on a simple conviction: enterprises should not have to tie up capital — or carry operational risk — to get world-class cooling. We deliver Cooling-as-a-Service end to end: we design, finance, install and operate your chilled-water plant for the life of the contract, with a minimum 10% energy saving guaranteed in writing.\n\nAt the core is our Chiller Plant Management System (CPMS), where machine-learning models tune chillers, pumps and cooling towers in real time. Combined with a 24/7 monitoring center and IPMVP-aligned measurement & verification, every kilowatt-hour we save you is transparent and auditable.',
+      th: 'เราเชื่อว่าโรงงาน โรงแรม หรือโรงพยาบาลไม่ควรต้องใช้เงินลงทุนของตัวเองเพื่อให้ได้ระบบทำความเย็นที่ดี และไม่ควรต้องรับความเสี่ยงว่าระบบใหม่จะประหยัดได้ตามที่คาดหรือไม่ เราจึงออกแบบ ลงทุน ติดตั้ง และดูแลระบบชิลเลอร์ตลอดอายุสัญญา พร้อมรับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษร\n\nระบบบริหารจัดการชิลเลอร์ (CPMS) ของเราปรับการทำงานของชิลเลอร์ ปั๊ม และหอผึ่งเย็นให้เข้ากับโหลดจริง เฝ้าติดตามระบบตลอด 24 ชั่วโมง และเก็บข้อมูลที่ใช้คำนวณผลประหยัดทุกเดือนตามแนวทาง IPMVP',
+      en: 'A factory, hotel or hospital should not have to use its own capital to get good cooling, or carry the risk that a new plant saves less than promised. So we design, fund, install and run the chiller plant for the life of the contract, with a minimum 10% energy saving guaranteed in writing.\n\nOur chiller plant management system (CPMS) matches chillers, pumps and cooling towers to the real load, monitors the plant 24/7, and records the data behind every monthly IPMVP-aligned savings report.',
     },
   },
   {
     key: 'about.story-highlight',
     text: {
-      th: 'การันตีผลประหยัดขั้นต่ำ 10% ในทุกสัญญา',
+      th: 'รับประกันผลประหยัดพลังงานขั้นต่ำ 10% เป็นลายลักษณ์อักษร',
       en: 'a minimum 10% energy saving guaranteed in writing',
     },
   },

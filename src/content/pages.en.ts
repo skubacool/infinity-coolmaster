@@ -1,5 +1,5 @@
 import { PageBodies } from './types';
-import { FIRST_PROJECT } from './first-project';
+import { FIRST_PROJECT, proofLine } from './first-project';
 
 /**
  * English body copy for the standalone pages. Facts used here are the ones
@@ -12,7 +12,7 @@ import { FIRST_PROJECT } from './first-project';
 const HOW_IT_WORKS = [
   'We design, finance, install and operate a high-efficiency chilled-water plant at your site. You pay nothing upfront.',
   'Infinity CoolMaster owns, insures and maintains the equipment for the whole contract. In many cases it stays off your balance sheet, depending on the contract terms and your auditor’s view under TFRS 16/IFRS 16.',
-  'You pay for efficient cooling out of the savings the new plant creates, so cash flow is positive from the first month.',
+  'You pay for efficient cooling out of the savings the new plant creates.',
   'A minimum 10% energy saving is written into the contract and measured every month against an IPMVP-aligned baseline. If savings fall short, we pay the difference.',
   'Contracts typically run 5–10 years. At the end you can renew, or take ownership of the plant under agreed transfer terms.',
 ];
@@ -31,7 +31,7 @@ const COMMON_FAQS = {
   disruption: {
     question: 'Will installation disrupt our operations?',
     answer:
-      'No. Work is planned around your operating schedule, switchovers happen off-hours, and redundancy is kept in place throughout, so cooling never stops.',
+      'We plan the work so that it does not. It follows your operating schedule, switchovers happen outside working hours, and backup cooling is kept in place during the transition.',
   },
   end: {
     question: 'What happens at the end of the contract?',
@@ -62,6 +62,15 @@ const pages: PageBodies = {
           'Chillers, pumps and cooling towers tuned together by our Chiller Plant Management System (CPMS) and machine-learning models.',
           'Guest comfort first: setpoints stay inside agreed comfort limits, with alarms watched by our 24/7 monitoring center.',
           'Monthly savings reports your finance team and owners can audit.',
+        ],
+      },
+      {
+        heading: 'What to settle before you sign',
+        bullets: [
+          'Temperature and humidity limits for guest rooms, ballrooms and back-of-house areas.',
+          'Quiet hours, high season and event dates when no switchover may take place.',
+          'How the baseline is adjusted for occupancy as well as weather.',
+          'How the contract passes to a new owner or operator if the hotel is sold or rebranded.',
         ],
       },
     ],
@@ -96,8 +105,17 @@ const pages: PageBodies = {
         bullets: [
           'Redundant plant design (for example N+1) agreed with your engineering team.',
           'Predictive fault detection in our CPMS flags anomalies before they become failures.',
-          'A 24/7 monitoring center and on-call engineers.',
+          '24/7 monitoring, with response times written into the contract.',
           'Capital that would have gone into chillers stays available for clinical equipment.',
+        ],
+      },
+      {
+        heading: 'What to settle before you sign',
+        bullets: [
+          'The list of critical areas, with the temperature and humidity limits for each.',
+          'Backup capacity, how often it is tested, and what is supplied by emergency power.',
+          'Infection-control rules, access permits and approved hours for any work on site.',
+          'Response times and who is called first when an alarm comes in.',
         ],
       },
     ],
@@ -106,7 +124,7 @@ const pages: PageBodies = {
       {
         question: 'How do you protect uptime during installation?',
         answer:
-          'Switchovers are scheduled off-hours and redundancy is maintained throughout the transition, so critical areas keep their cooling.',
+          'Switchovers are scheduled with your engineering team, and backup cooling for critical areas is in place and tested before any work starts.',
       },
       COMMON_FAQS.shortfall,
       COMMON_FAQS.end,
@@ -133,6 +151,15 @@ const pages: PageBodies = {
           'Retrofit: we add our CPMS control layer and machine-learning optimisation to the existing plant and air-handling units.',
           'Replace: where chillers are near end of life, we fund and install a new high-efficiency plant.',
           'Either way the saving is guaranteed in the contract and verified every month.',
+        ],
+      },
+      {
+        heading: 'What to settle before you sign',
+        bullets: [
+          'Opening hours, cinema hours and sale periods when the plant must not be touched.',
+          'How cooling is charged to tenants today, and how the service fee fits with it.',
+          'How the baseline is adjusted for visitor numbers, vacant units and new anchor tenants.',
+          'Which equipment is included: the central plant only, or air-handling units as well.',
         ],
       },
     ],
@@ -173,12 +200,22 @@ const pages: PageBodies = {
       {
         heading: 'Plastics and packaging manufacturers',
         paragraphs: [
-          'In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins. ' + FIRST_PROJECT.statusLine.en,
+          'In injection moulding, blow moulding and extrusion, chilled water cools the moulds and machines, so cooling sets cycle times and part quality as well as the energy bill. Our first Cooling-as-a-Service plant, for Platinum Pro Plastic, a Rayong-based injection-moulding manufacturer of plastic pallets, crates and bins. ' +
+            FIRST_PROJECT.statusLine.en,
         ],
         bullets: [
           'Stable mould water temperatures for consistent parts and cycle times.',
           'Loads grouped by the temperature they really need, so chillers are not used where cooling-tower water will do.',
           'Plant output that follows the production schedule across shifts.',
+        ],
+      },
+      {
+        heading: 'What to settle before you sign',
+        bullets: [
+          'The supply temperature and flow each process needs, and the limits that trigger an alarm.',
+          'Planned shutdowns when work can take place, and your permit-to-work rules.',
+          'How the baseline is adjusted for production volume and new machines.',
+          'What a cooling failure costs your line, so backup capacity matches the real risk.',
         ],
       },
     ],
@@ -208,9 +245,18 @@ const pages: PageBodies = {
         heading: 'Why owners and REITs choose it',
         bullets: [
           'No capital outlay, and in many cases no equipment asset on the balance sheet (depending on contract terms and your auditor’s view).',
-          'Lower operating cost from day one, with the saving guaranteed in writing.',
+          'Lower energy use for cooling, with the minimum saving guaranteed in writing.',
           'Monthly, auditable energy data that supports green-building certification and ESG reporting.',
           'Tenant comfort managed by our CPMS and 24/7 monitoring center.',
+        ],
+      },
+      {
+        heading: 'What to settle before you sign',
+        bullets: [
+          'Whether leases let you recover the service fee through the common-area charge.',
+          'After-hours cooling: who can request it and how it is metered.',
+          'How the baseline is adjusted for vacancy and changes of tenant.',
+          'How the contract transfers if the building is sold or moved into a fund.',
         ],
       },
     ],
@@ -717,6 +763,300 @@ const pages: PageBodies = {
       },
     ],
   },
+  warehouses: {
+    sector: 'industrial',
+    sections: [
+      {
+        heading: 'Which warehouses the service suits',
+        paragraphs: [
+          'It depends on the temperature you hold and how the cooling is made. The service suits sites with a central chilled-water plant and long running hours.',
+        ],
+        table: {
+          headers: ['Type of space', 'Typical cooling', 'Fit for the service'],
+          rows: [
+            [
+              'Air-conditioned storage, such as medicines, cosmetics and electronics',
+              'Chilled water',
+              'Strong',
+            ],
+            [
+              'Pick, pack and sorting halls with many staff',
+              'Chilled water or packaged units',
+              'Good if there is, or could be, a central plant',
+            ],
+            [
+              'Warehouse with offices or a factory on the same site',
+              'Shared chilled-water plant',
+              'Strong',
+            ],
+            [
+              'Cold rooms and freezers',
+              'Separate refrigeration',
+              'Normally outside the service',
+            ],
+            ['Ventilated storage without cooling', 'Fans only', 'Not suitable'],
+          ],
+        },
+      },
+      {
+        heading: 'Where the energy usually goes',
+        bullets: [
+          'Warm, humid air entering through dock doors all day.',
+          'Tall spaces cooled to the roof when only the lower levels need it.',
+          'Cooling that runs at full output on nights and weekends with little activity.',
+          'Several small units working against each other at different settings.',
+        ],
+      },
+      {
+        heading: 'How the service works',
+        bullets: HOW_IT_WORKS,
+      },
+      {
+        heading: 'What to settle before you sign',
+        bullets: [
+          'Temperature and humidity limits for each zone, and the records your customers or auditors need.',
+          'The match between the contract term and your lease, if you rent the building.',
+          'The landlord’s consent to install the plant and to who owns it.',
+          'How the baseline is adjusted for stock levels, shifts and door openings.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can you do this if we rent the warehouse?',
+        answer:
+          'Often, if the landlord agrees and the remaining lease is long enough for the contract. We check both before preparing an offer.',
+      },
+      {
+        question: 'Do you cover cold storage and freezers?',
+        answer:
+          'Normally not. Cold rooms and freezers use separate refrigeration systems. We can still assess the chilled-water and air-conditioning loads on the same site.',
+      },
+      COMMON_FAQS.invest,
+      COMMON_FAQS.disruption,
+      COMMON_FAQS.shortfall,
+    ],
+  },
+
+  'food-beverage': {
+    sector: 'industrial',
+    sections: [
+      {
+        heading: 'Which cooling loads fit the service',
+        paragraphs: [
+          'A beverage or food plant usually has several cooling systems at different temperatures. Cooling-as-a-Service suits the chilled-water loads best. We say early if a load is better left on its existing system.',
+        ],
+        table: {
+          headers: ['Load', 'Typical system', 'Fit for the service'],
+          rows: [
+            [
+              'Cooling after pasteurising, blending or cooking',
+              'Chilled water, often after a cooling-tower stage',
+              'Strong',
+            ],
+            [
+              'Filling and packing halls, offices and laboratories',
+              'Chilled water for air conditioning',
+              'Strong',
+            ],
+            [
+              'Bottle blowing, compressors and other utilities',
+              'Chilled or cooling-tower water',
+              'Strong; some loads may not need a chiller',
+            ],
+            [
+              'Fermentation and maturation',
+              'Often glycol, below normal chilled-water temperature',
+              'Assessed case by case',
+            ],
+            [
+              'Cold stores and freezers',
+              'Usually separate ammonia or other refrigeration',
+              'Normally outside the service',
+            ],
+          ],
+        },
+      },
+      {
+        heading: 'Where the energy usually goes',
+        bullets: [
+          'One cold loop serving every load, because a few loads need the lowest temperature.',
+          'Chillers and pumps at fixed settings while lines start, stop and change product.',
+          'Fouled heat exchangers and cooling towers, which push chiller power up.',
+          'A plant sized for a peak that happens a few days a year.',
+        ],
+      },
+      {
+        heading: 'How we protect production and quality',
+        bullets: [
+          'Critical temperatures, flows and alarm limits are agreed line by line before design starts.',
+          'Backup capacity and the switchover plan are reviewed with your production and quality teams.',
+          'Work inside production areas follows your hygiene, permit-to-work and contractor rules.',
+          'Temperature and energy records are available for your own audits.',
+        ],
+      },
+      {
+        heading: 'A baseline that follows production',
+        paragraphs: [
+          'Energy use rises and falls with volume, product mix and weather. The baseline is therefore adjusted for production as well as temperature, so a busy month is not counted as a loss and a quiet month is not counted as a saving. The method is agreed in writing before work begins and is aligned with IPMVP.',
+        ],
+      },
+      {
+        heading: 'How the service works',
+        bullets: HOW_IT_WORKS,
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can cooling as a service cover a brewery or beverage plant?',
+        answer:
+          'Yes, for its chilled-water loads, such as product cooling, filling halls and utilities. Low-temperature glycol systems for fermentation are assessed case by case, and ammonia cold stores are normally outside the service.',
+      },
+      {
+        question:
+          'How is the saving measured when production changes every month?',
+        answer:
+          'The baseline is adjusted for production volume and weather using a method agreed in the contract. Each monthly report shows the inputs, so your engineers or a third party can check it.',
+      },
+      COMMON_FAQS.disruption,
+      COMMON_FAQS.shortfall,
+      COMMON_FAQS.end,
+    ],
+  },
+
+  'enterprise-procurement': {
+    sections: [
+      {
+        heading: 'How an evaluation runs',
+        paragraphs: [
+          'We suggest starting with one site. You see the figures for that site before deciding on any other, and the first two steps are free.',
+        ],
+        table: {
+          headers: ['Step', 'What you receive', 'Who is usually involved'],
+          rows: [
+            [
+              '1. Site shortlist',
+              'A view of which sites suit the model, from plant age, running hours and bills',
+              'Energy or engineering',
+            ],
+            [
+              '2. Free audit',
+              'Findings on the current plant and its savings potential',
+              'Site engineering',
+            ],
+            [
+              '3. Written offer',
+              'Guaranteed saving, fee, term, scope and proposed baseline',
+              'Finance and procurement',
+            ],
+            [
+              '4. Vendor and contract review',
+              'Our registration documents and answers to your questionnaires',
+              'Procurement, legal, safety and IT',
+            ],
+            [
+              '5. First site',
+              'Installation, commissioning and monthly savings reports',
+              'Site team',
+            ],
+            [
+              '6. Decide on more sites',
+              'Measured results from the first site to judge by',
+              'Management',
+            ],
+          ],
+        },
+      },
+      {
+        heading: 'What the contract should settle',
+        paragraphs: [
+          'A 5–10 year service contract has to answer difficult questions before it is signed. These are the points we expect a large buyer to raise. The signed contract sets the final terms.',
+        ],
+        table: {
+          headers: ['Topic', 'What to agree'],
+          rows: [
+            [
+              'Savings guarantee',
+              'The minimum saving (at least 10%), how a shortfall is calculated and when it is paid',
+            ],
+            [
+              'Baseline changes',
+              'What happens if production, operating hours or the building change',
+            ],
+            [
+              'Uptime and backup',
+              'Temperature limits, backup capacity, response times and remedies',
+            ],
+            [
+              'Provider default',
+              'Your right to step in and keep the plant running, and access to its documents and controls',
+            ],
+            [
+              'Early exit',
+              'When either side can end the contract, and the buyout price for each year',
+            ],
+            [
+              'End of term',
+              'Renewal, or transfer of ownership and the condition of the plant at handover',
+            ],
+            [
+              'Insurance and liability',
+              'Policies, limits and who is responsible for what on site',
+            ],
+            [
+              'Data',
+              'Who owns the plant data, who can see it, and how remote access is controlled',
+            ],
+          ],
+        },
+      },
+      {
+        heading: 'Vendor registration',
+        bullets: [
+          'Legal entity: Infinity CoolMaster Co., Ltd., registration no. 0105566016285, which you can check at the Department of Business Development.',
+          'Company registration and tax documents are available on request. Confidential information is shared under a non-disclosure agreement.',
+          'Send us your supplier code of practice, safety rules and assessment questionnaire at the start. We would rather find a gap early than at signing.',
+        ],
+      },
+      {
+        heading: 'Energy and carbon reporting',
+        paragraphs: [
+          'When the plant runs on electricity your site buys, that electricity normally stays in your Scope 2 emissions, so using less of it lowers them. The monthly report gives the metered kWh to support your calculation. Agree at the start who reports refrigerant leaks, since we own the equipment and it runs at your site. Your sustainability team or auditor decides the final treatment.',
+        ],
+      },
+      {
+        heading: 'Where we stand today',
+        paragraphs: [
+          'Infinity CoolMaster is a young company and our first plant is at Platinum Pro Plastic in Rayong. ' +
+            proofLine('en'),
+          'That is why we suggest one site first, with a written guarantee and clear step-in and exit terms.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we start with one site before a group agreement?',
+        answer:
+          'Yes, and we recommend it. One site gives you measured results, a tested contract and a working relationship before you decide on others.',
+      },
+      {
+        question: 'What happens to our cooling if the provider fails?',
+        answer:
+          'Settle this before signing. The contract should give you the right to step in and keep the plant running, with access to its documents and controls and a clear route to take ownership.',
+      },
+      {
+        question: 'Who should join the first meeting?',
+        answer:
+          'Someone from engineering or energy and someone from finance. Procurement, legal, safety and IT usually join once there is a written offer to review.',
+      },
+      {
+        question: 'What do you need from us to begin?',
+        answer:
+          'Twelve months of electricity bills, a list of the chillers with their age and capacity, and basic operating hours. Production data helps for factories.',
+      },
+    ],
+  },
+
   'eastern-economic-corridor': {
     sector: 'industrial',
     sections: [
@@ -732,7 +1072,7 @@ const pages: PageBodies = {
         bullets: [
           'Free audit: 12 months of electricity bills, production data and a survey of the plant.',
           'Written proposal with the guaranteed saving, contract terms and an IPMVP-aligned baseline adjusted for production and weather.',
-          'We fund and install the plant around your production schedule, keeping cooling running throughout.',
+          'We fund and install the plant around your production schedule, with backup cooling during the switchover.',
           'We own, operate and maintain the plant for a typical 5–10 year term, with 24/7 monitoring.',
           'Monthly savings reports; if the saving falls below the guarantee, we pay the difference.',
         ],
@@ -756,7 +1096,7 @@ const pages: PageBodies = {
       {
         question: 'Will installation stop production?',
         answer:
-          'No. Work is planned around your production schedule, switchovers happen outside production hours where possible, and redundancy is kept in place throughout.',
+          'We plan the work so that it does not. It follows your production schedule, switchovers happen outside production hours where possible, and backup cooling is kept in place during the transition.',
       },
       {
         question: 'Do we need to invest anything?',

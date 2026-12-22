@@ -74,7 +74,7 @@ const num = (value: string): number => {
 };
 
 const inputClass =
-  'w-full rounded-xl border border-sep-light bg-white px-4 py-3 text-base text-text-main focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue';
+  'w-full rounded-lg border border-sep-light bg-white px-4 py-3 text-base text-text-main focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue';
 
 /** Whole-plant kW/TR calculator (chiller-efficiency-check page). */
 const EfficiencyCheck = (props: { locale: Locale }) => {
@@ -165,7 +165,7 @@ const EfficiencyCheck = (props: { locale: Locale }) => {
                   key={option}
                   type="button"
                   onClick={() => setMode(option)}
-                  className={`rounded-full border px-4 py-2 text-sm ${
+                  className={`rounded-md border px-4 py-2 text-sm ${
                     mode === option
                       ? 'border-brand-blue text-brand-blue-ink font-semibold'
                       : 'border-sep-light text-text-muted'
@@ -188,7 +188,7 @@ const EfficiencyCheck = (props: { locale: Locale }) => {
             )}
           </div>
           <div
-            className="rounded-2xl bg-gradient-caas-soft p-6 gap-y-4 flex flex-col"
+            className="rounded-lg bg-gradient-caas-soft p-6 gap-y-4 flex flex-col"
             aria-live="polite"
           >
             <span className="text-sm font-semibold uppercase tracking-wider text-title-light">

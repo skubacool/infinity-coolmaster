@@ -13,41 +13,55 @@ body {
 }
 
 * {
-  font-family: Inter, NotoSansThai, Arial, sans-serif;
+  font-family: 'IBM Plex Sans Thai', Arial, sans-serif;
 }
 
 @layer components {
-  /* Primary CTA — signature green-to-blue CaaS gradient */
+  /* Primary CTA */
   .btn-caas {
-    @apply inline-flex flex-row justify-center items-center gap-x-2 rounded-full bg-gradient-caas px-7 py-3.5 text-white text-base font-semibold shadow-premium transition-all duration-200 hover:shadow-premium-md hover:brightness-105;
+    @apply inline-flex flex-row justify-center items-center gap-x-2 rounded-md bg-brand-green-ink px-6 py-3 text-white text-base font-semibold transition-colors duration-150 hover:bg-[#036449];
   }
 
   /* Secondary CTA — solid deep navy */
   .btn-navy {
-    @apply inline-flex flex-row justify-center items-center gap-x-2 rounded-full bg-navy px-7 py-3.5 text-white text-base font-semibold shadow-premium transition-all duration-200 hover:bg-navy-800;
+    @apply inline-flex flex-row justify-center items-center gap-x-2 rounded-md bg-navy px-6 py-3 text-white text-base font-semibold transition-colors duration-150 hover:bg-navy-800;
   }
 
   /* Tertiary CTA — crisp outline on white */
   .btn-outline {
-    @apply inline-flex flex-row justify-center items-center gap-x-2 rounded-full bg-white border border-sep-light px-7 py-3.5 text-text-main text-base font-semibold transition-all duration-200 hover:border-brand-blue hover:text-brand-blue-ink;
+    @apply inline-flex flex-row justify-center items-center gap-x-2 rounded-md bg-white border border-sep-smoke px-6 py-3 text-text-main text-base font-semibold transition-colors duration-150 hover:border-text-main;
   }
 
-  /* Headline accent matching the logo gradient */
+  /* Emphasised figures */
   .text-gradient-caas {
-    background-image: linear-gradient(90deg, #10b981 0%, #38bdf8 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    @apply text-brand-green-ink;
   }
 
-  /* Small uppercase section kicker */
+  /* Small label above a card title */
   .kicker {
-    @apply inline-flex items-center gap-x-2 text-xs lg:text-sm font-semibold tracking-[0.2em] uppercase text-brand-green-ink;
+    @apply inline-flex items-center gap-x-2 text-sm font-semibold text-brand-green-ink;
   }
 
-  /* Premium bright card */
+  /* Bordered panel */
   .card-premium {
-    @apply bg-white rounded-2xl border border-sep-pale shadow-premium;
+    @apply bg-white rounded-lg border border-sep-light;
+  }
+
+  /* Page sections: heading, lead text and inline link */
+  .section-title {
+    @apply text-text-main text-2hxl lg:text-4hxl font-semibold tracking-tight !leading-[1.2] text-balance;
+  }
+  .section-lead {
+    @apply max-w-[62ch] text-base lg:text-lg leading-relaxed text-text-muted;
+  }
+  .text-link {
+    @apply font-medium text-brand-blue-ink underline underline-offset-4 decoration-1 hover:decoration-2;
+  }
+
+  /* Water moving through the plant schematic */
+  .pipe-flow {
+    stroke-dasharray: 5 11;
+    animation: pipe-flow 1.6s linear infinite;
   }
 }
 
@@ -62,4 +76,31 @@ body {
 .embla__slide {
   @apply min-w-0;
   flex: 0 0 100%;
+}
+
+:focus-visible {
+  outline: 2px solid #0275b3;
+  outline-offset: 2px;
+}
+
+/* Thai needs more room above and below the line, and no tightened letters. */
+:lang(th) .section-title,
+:lang(th) h1 {
+  letter-spacing: 0;
+  line-height: 1.35 !important;
+}
+
+@keyframes pipe-flow {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .pipe-flow {
+    animation: none;
+  }
 }

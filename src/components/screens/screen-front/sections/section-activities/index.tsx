@@ -9,16 +9,16 @@ const SectionActivities = () => {
   const { activities = [] } = useVmScreenFront();
 
   return (
-    <div className="py-12 lg:py-20 bg-bg-soft flex flex-col justify-start items-stretch">
+    <section className="py-14 lg:py-24 bg-bg-base flex flex-col justify-start items-stretch">
       <SafeArea>
-        <div className="gap-y-10 lg:gap-y-14 flex flex-col justify-start items-stretch">
-          <h2 className="text-center text-text-main text-2xl lg:text-4hxl font-semibold">
+        <div className="gap-y-8 lg:gap-y-10 flex flex-col justify-start items-stretch">
+          <h2 className="section-title">
             {l(locale, localizations, 'front.title-activities')}
           </h2>
           <ActivityGrid locale={locale} activities={activities} />
         </div>
       </SafeArea>
-    </div>
+    </section>
   );
 };
 

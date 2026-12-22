@@ -71,7 +71,7 @@ const EngineerDownloads = (props: { locale: Locale }) => {
               key={item.file}
               className="card-premium p-6 gap-y-3 flex flex-col"
             >
-              <span className="w-12 h-12 rounded-xl bg-gradient-caas-soft flex items-center justify-center text-brand-green">
+              <span className="w-12 h-12 rounded-lg bg-gradient-caas-soft flex items-center justify-center text-brand-green">
                 <Icon name="chart" size={24} />
               </span>
               <h2 className="text-lg font-semibold text-text-main">
@@ -90,7 +90,7 @@ const EngineerDownloads = (props: { locale: Locale }) => {
             </li>
           ))}
         </ul>
-        <div className="mx-auto mt-5 w-full max-w-[960px] rounded-2xl bg-gradient-caas-soft border border-sep-pale p-6 gap-4 flex flex-col md:flex-row md:items-center md:justify-between">
+        <div className="mx-auto mt-5 w-full max-w-[960px] rounded-lg bg-gradient-caas-soft border border-sep-pale p-6 gap-4 flex flex-col md:flex-row md:items-center md:justify-between">
           <div className="gap-y-1 flex flex-col">
             <h2 className="text-lg font-semibold text-text-main">
               {BROCHURE[locale].title}

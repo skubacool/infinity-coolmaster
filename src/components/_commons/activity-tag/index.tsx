@@ -35,12 +35,10 @@ const ActivityTag = (props: PropsWithChildren<ActivityTagProps>) => {
 
   return (
     <div
-      className="py-1 px-3 rounded-full"
+      className="py-0.5 px-2 rounded"
       style={{ backgroundColor: readableOnWhite(tag.color) }}
     >
-      <span className={`block text-white uppercase tracking-wider ${fontSize}`}>
-        {localizedTag}
-      </span>
+      <span className={`block text-white ${fontSize}`}>{localizedTag}</span>
     </div>
   );
 };

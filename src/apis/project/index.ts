@@ -29,11 +29,16 @@ export const findProjectBySlug = async (
 export const findProjectSummary = async (): Promise<ProjectSummary> => {
   const projects = await listAll();
   const totalProjects = projects.length;
-  const totalCapacityTr = projects.reduce((acc, p) => acc + p.capacityTr, 0);
+  const totalCapacityTr = projects.reduce(
+    (acc, p) => acc + (p.capacityTr ?? 0),
+    0
+  );
   const totalEnergySavedGwh =
     projects.reduce((acc, p) => acc + (p.energySavedKwh ?? 0), 0) / 1_000_000;
-  const avgSavingsPct = totalProjects
-    ? projects.reduce((acc, p) => acc + p.savingsPct, 0) / totalProjects
+  // Projects without a signed result yet do not drag the average down.
+  const measured = projects.filter((p) => p.savingsPct > 0);
+  const avgSavingsPct = measured.length
+    ? measured.reduce((acc, p) => acc + p.savingsPct, 0) / measured.length
     : 0;
   return {
     totalProjects,

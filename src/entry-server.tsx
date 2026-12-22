@@ -15,6 +15,8 @@ import {
 } from './config/routes';
 import { listProjects } from './apis/project';
 import { listActivities } from './apis/activity';
+import { listFaqs } from './apis/faq';
+import { listProcessSteps } from './apis/process-step';
 import { loadBuiltInGuides } from './content/articles/load';
 import { checkCms } from './apis/_commons/cms';
 import { API_BASE } from './lib/apiClient';
@@ -98,12 +100,18 @@ export const buildLlmsFiles = async () => {
   const { siteMeta, PUBLISHED_PAGES } = await import('./seo/pages');
   const { loadPageBody } = await import('./content');
   const { paths } = await import('./config/routes');
-  const { ORGANIZATION } = await import('./seo/organization');
-  const activities = await listActivities();
+  const { AUTHOR, ORGANIZATION } = await import('./seo/organization');
+  const [activities, faqs, steps] = await Promise.all([
+    listActivities(),
+    listFaqs(),
+    listProcessSteps(),
+  ]);
   const facts = [
     `${ORGANIZATION.legalName} (${ORGANIZATION.legalNameTh}), DBD registration no. ${ORGANIZATION.registrationNumber}, registered January 2023, Bangkok, Thailand.`,
     `Office: ${ORGANIZATION.address.streetAddress}, ${ORGANIZATION.address.addressLocality}, ${ORGANIZATION.address.addressRegion} ${ORGANIZATION.address.postalCode}, Thailand. Phone: ${ORGANIZATION.telephone}. Email: ${ORGANIZATION.email}.`,
     'Business: Cooling-as-a-Service (chiller-as-a-service). Infinity CoolMaster designs, finances, installs, owns and operates chiller plants; clients pay for efficient cooling from the savings, with a minimum 10% energy saving guaranteed in writing and measured monthly to IPMVP. Contracts typically run 5–10 years.',
+    `Leadership: ${AUTHOR.name.en}, ${AUTHOR.jobTitle.en}. ${AUTHOR.description}`,
+    'Offered to: factories, food and beverage plants, warehouses, hotels, hospitals, shopping malls, office buildings and data centers in Thailand, including the Eastern Economic Corridor.',
     `First project: Platinum Pro Plastic, Nikhom Phatthana, Rayong. ${FIRST_PROJECT.statusLine.en}`,
   ];
   const short: string[] = [
@@ -130,6 +138,23 @@ export const buildLlmsFiles = async () => {
     full.push('', `# ${locale === 'th' ? 'ภาษาไทย' : 'English'}`, '');
     short.push(`- [${meta.home.title}](${SITE_ORIGIN}${paths.home(locale)})`);
     short.push(`- [${meta.about.title}](${SITE_ORIGIN}${paths.about(locale)})`);
+    // The homepage: how it works, then the questions buyers ask.
+    full.push(
+      `## ${meta.home.title}`,
+      `URL: ${SITE_ORIGIN}${paths.home(locale)}`,
+      '',
+      meta.home.description,
+      '',
+      ...(steps ?? []).map(
+        (s, i) => `${i + 1}. ${s.title[locale]}: ${s.excerpt[locale]}`
+      ),
+      '',
+      ...(faqs ?? []).flatMap((faq) => [
+        `Q: ${faq.question[locale]}`,
+        `A: ${faq.answer[locale]}`,
+        '',
+      ])
+    );
     for (const key of PUBLISHED_PAGES) {
       const text = meta.pages[key];
       const url = `${SITE_ORIGIN}${paths.page(locale, key)}`;

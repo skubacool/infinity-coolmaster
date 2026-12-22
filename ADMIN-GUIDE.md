@@ -9,7 +9,8 @@ Everything is done in a normal web page with forms and buttons.
 
 1. Open this address in your browser:
    **https://infinitycoolmaster.com/admin/**
-2. Type your **email** and **password** (given to you by the administrator).
+2. Type your **email** and **password**. First time? Open the invite link you
+   were sent and choose your own password. The link works once, for 7 days.
 3. Click **Sign in**.
 
 You now see the **Content Manager**. On the left is a menu:
@@ -19,11 +20,15 @@ You now see the **Content Manager**. On the left is a menu:
 | 📥 Leads | Customer enquiries from the website form |
 | Site Text | Every heading and sentence on the website (English + Thai) |
 | Banners & Images | The big pictures at the top of pages |
+| Rayong Project | Status, photos and results of the first project |
 | Case Studies | The project showcase pages |
 | Articles & News | Blog articles and company news |
 | Partners & Clients | The logo strips |
 | Benefits / Services / Sectors | The home-page content blocks |
 | Contact Channels | Address, phone, email, social links |
+| Team | Owner only: staff logins and recent changes |
+
+You only see the items your login includes.
 
 **Golden rule:** when you press **Save**, the change is live immediately.
 Visitors see it the next time they open or refresh the page. There is no
@@ -72,7 +77,31 @@ Texts you have changed show a green **customized** badge. Click
 
 ---
 
-## 4. Case studies (projects)
+## 4. The Rayong project  ⭐ update as it progresses
+
+Click **Rayong Project** in the left menu, change what is new, press **Save**.
+The panel on the Home, Projects and About pages updates on the next page load.
+
+| When | What to fill in |
+| --- | --- |
+| Now | Plant size, efficiency before the project, site photos the client allows |
+| Commercial operation starts | Stage → `operation`, the status sentence and the date |
+| Client signs the savings report | Signed report → `yes`, the month, % and kWh saved, measured kW/TR; stage → `verified` |
+| Client approves a quote | The quote, and the person's name and position |
+
+- Results stay **hidden** until the signed report is set to `yes`, so you can
+  type draft numbers safely.
+- Fill in English **and** Thai. The form tells you what is missing.
+- Guides, Google and AI assistants still show the previous status until the
+  site is published again. Tell the website administrator.
+
+Once there is a full story to tell (problem, solution, signed results), add it
+under **Case Studies** as well. The first case study **replaces** this panel on
+the website, so wait until its numbers are signed.
+
+---
+
+## 5. Case studies (projects)
 
 > **Only real, verified projects.** The website ships with no sample case
 > studies. Until the first one is added, the site shows a "first project in
@@ -123,7 +152,7 @@ directly.
 
 ---
 
-## 5. Articles & news
+## 6. Articles & news
 
 Works exactly like case studies: enable editing once, then Edit / Add /
 Delete. Extra fields:
@@ -146,7 +175,7 @@ replaces the built-in one.
 
 ---
 
-## 6. Partner and client logos
+## 7. Partner and client logos
 
 The built-in logos were design placeholders and are no longer shown: the
 logo strips stay hidden until you add **real** partners and clients (with
@@ -162,7 +191,7 @@ their written permission to show their logo).
 
 ---
 
-## 7. Customer leads 📥
+## 8. Customer leads 📥
 
 When someone fills in the "Request a Free Audit" form on the website,
 their details appear here instantly — newest on top.
@@ -176,7 +205,23 @@ Tip: check this tab **every working day** — fast replies win customers.
 
 ---
 
-## 8. If something goes wrong
+## 9. Team logins (owner only)
+
+**Never share your own login.** Give each person their own under **Team**:
+
+1. Type their name and email, choose what they can edit, and tick
+   **Can see customer leads** only if they need it.
+2. Click **Create invite link**, then **Copy link** and send it to them
+   privately (LINE or email). The website does not send it for you.
+3. They open it and choose their own password.
+
+- **Forgot the password?** Click **Reset password** and send the new link.
+- **Someone leaves?** Click **Block** or **Remove**. It takes effect at once.
+- **Recent changes** shows who saved or deleted what, and when.
+
+---
+
+## 10. If something goes wrong
 
 - A change doesn't appear? Refresh the website page (F5). On a phone,
   close and reopen the browser tab.

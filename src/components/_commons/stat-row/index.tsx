@@ -35,7 +35,7 @@ const StatRow = (props: PropsWithChildren<StatRowProps>) => {
   return (
     <div className="gap-x-5 flex flex-row justify-start items-start">
       <div
-        className={`flex-shrink-0 w-[72px] h-[72px] rounded-2xl bg-gradient-caas-soft border border-sep-pale flex flex-col items-center justify-center ${textColor}`}
+        className={`flex-shrink-0 w-[72px] h-[72px] rounded-lg bg-gradient-caas-soft border border-sep-pale flex flex-col items-center justify-center ${textColor}`}
       >
         <Icon name={icon} size={32} />
       </div>

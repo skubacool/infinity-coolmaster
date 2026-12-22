@@ -221,7 +221,7 @@ const FitCheck = (props: { locale: Locale }) => {
                   <button
                     key={option.label.en}
                     type="button"
-                    className="rounded-xl border border-sep-light bg-white px-5 py-4 text-left text-base font-medium text-text-main hover:border-brand-blue hover:bg-bg-soft transition-colors"
+                    className="rounded-lg border border-sep-light bg-white px-5 py-4 text-left text-base font-medium text-text-main hover:border-brand-blue hover:bg-bg-soft transition-colors"
                     onClick={() => answer(option.score)}
                   >
                     {option.label[locale]}

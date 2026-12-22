@@ -29,17 +29,27 @@ const SectionCollection = (props: SectionCollectionProps) => {
   const [editor, setEditor] = useState<EditorState | null>(null);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
+  const [saved, setSaved] = useState(false);
 
   const load = useCallback(async () => {
     setRows(null);
     setEditor(null);
     try {
-      setRows(await listRows(schema.collection));
+      const loaded = await listRows(schema.collection);
+      setRows(loaded);
+      if (schema.single) {
+        const row = loaded[0];
+        setEditor({
+          key: row?.key ?? null,
+          seq: 1,
+          data: { ...schema.defaults[0], ...row?.data },
+        });
+      }
     } catch (e) {
       setMessage(e instanceof Error ? e.message : 'Failed to load');
       setRows([]);
     }
-  }, [schema.collection]);
+  }, [schema]);
 
   useEffect(() => {
     load();
@@ -106,6 +116,7 @@ const SectionCollection = (props: SectionCollectionProps) => {
   }, [schema, rows, nextId]);
 
   const onEdit = useCallback((row: CmsRow) => {
+    setMessage('');
     setEditor({ key: row.key, seq: row.seq, data: { ...row.data } });
   }, []);
 
@@ -130,6 +141,12 @@ const SectionCollection = (props: SectionCollectionProps) => {
 
   const onSave = useCallback(async () => {
     if (!editor) return;
+    const problem = schema.check?.(editor.data);
+    if (problem) {
+      setMessage(problem);
+      setSaved(false);
+      return;
+    }
     setBusy(true);
     setMessage('');
     try {
@@ -142,10 +159,12 @@ const SectionCollection = (props: SectionCollectionProps) => {
         seq: editor.seq,
         data,
       });
-      setMessage('Saved. The website updates on next page load.');
       await load();
+      setMessage('Saved. The website updates on next page load.');
+      setSaved(true);
     } catch (e) {
       setMessage(e instanceof Error ? e.message : 'Save failed');
+      setSaved(false);
     } finally {
       setBusy(false);
     }
@@ -192,28 +211,39 @@ const SectionCollection = (props: SectionCollectionProps) => {
       <div className="gap-y-5 flex flex-col justify-start items-stretch">
         <div className="gap-x-3 flex flex-row items-center">
           <h3 className="text-lg font-semibold text-text-main">
-            {editor.key ? `Edit ${schema.itemName}` : `New ${schema.itemName}`}
+            {schema.single
+              ? schema.label
+              : editor.key
+                ? `Edit ${schema.itemName}`
+                : `New ${schema.itemName}`}
           </h3>
-          <span className="text-xs text-title-pale">
-            #{String((editor.data as { id?: number }).id ?? '')}
-          </span>
-        </div>
-        <div className="card-premium p-5 lg:p-6 gap-y-5 flex flex-col">
-          <label className="gap-y-1.5 flex flex-col max-w-[160px]">
-            <span className="text-xs font-semibold text-text-muted uppercase tracking-wider">
-              Display order
+          {!schema.single && (
+            <span className="text-xs text-title-pale">
+              #{String((editor.data as { id?: number }).id ?? '')}
             </span>
-            <input
-              className="w-full rounded-lg border border-sep-light px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue/40"
-              type="number"
-              value={editor.seq}
-              onChange={(e) =>
-                setEditor((prev) =>
-                  prev ? { ...prev, seq: Number(e.target.value) } : prev
-                )
-              }
-            />
-          </label>
+          )}
+        </div>
+        {schema.single && (
+          <p className="text-sm text-text-muted">{schema.description}</p>
+        )}
+        <div className="card-premium p-5 lg:p-6 gap-y-5 flex flex-col">
+          {!schema.single && (
+            <label className="gap-y-1.5 flex flex-col max-w-[160px]">
+              <span className="text-xs font-semibold text-text-muted uppercase tracking-wider">
+                Display order
+              </span>
+              <input
+                className="w-full rounded-lg border border-sep-light px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue/40"
+                type="number"
+                value={editor.seq}
+                onChange={(e) =>
+                  setEditor((prev) =>
+                    prev ? { ...prev, seq: Number(e.target.value) } : prev
+                  )
+                }
+              />
+            </label>
+          )}
           {schema.fields.map((field) => (
             <AdminField
               key={field.name}
@@ -229,7 +259,14 @@ const SectionCollection = (props: SectionCollectionProps) => {
               }
             />
           ))}
-          {message && <p className="text-sm text-red-500">{message}</p>}
+          {message && (
+            <p
+              role="status"
+              className={`text-sm font-medium ${saved ? 'text-brand-green-ink' : 'text-red-500'}`}
+            >
+              {message}
+            </p>
+          )}
           <div className="gap-x-3 flex flex-row items-center">
             <button
               type="button"
@@ -239,14 +276,16 @@ const SectionCollection = (props: SectionCollectionProps) => {
             >
               {busy ? 'Saving…' : 'Save'}
             </button>
-            <button
-              type="button"
-              className="text-sm text-title-light underline"
-              disabled={busy}
-              onClick={() => setEditor(null)}
-            >
-              Cancel
-            </button>
+            {!schema.single && (
+              <button
+                type="button"
+                className="text-sm text-title-light underline"
+                disabled={busy}
+                onClick={() => setEditor(null)}
+              >
+                Cancel
+              </button>
+            )}
           </div>
         </div>
       </div>
