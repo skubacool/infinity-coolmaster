@@ -70,11 +70,13 @@ const SectionDetails = () => {
       <div className="flex flex-col justify-start items-stretch">
         <ul className="flex flex-col justify-start items-stretch">
           <li>
-            <ContentItem
-              isCta
-              title={l(locale, localizations, 'project-box.savings')}
-              text={`-${savingsPct ?? 0}%`}
-            />
+            {!!savingsPct && (
+              <ContentItem
+                isCta
+                title={l(locale, localizations, 'project-box.savings')}
+                text={`-${savingsPct}%`}
+              />
+            )}
             <ContentItem
               title={l(locale, localizations, 'project-box.capacity')}
               text={`${(capacityTr ?? 0).toLocaleString()} TR`}
@@ -94,7 +96,7 @@ const SectionDetails = () => {
           </li>
         </ul>
         <div className="gap-y-4 flex flex-col justify-start items-stretch">
-          {energySavedKwh && (
+          {!!energySavedKwh && (
             <div className="p-8 lg:p-10 gap-x-6 flex flex-row justify-center items-center rounded-3xl bg-gradient-caas-soft border border-sep-pale">
               <div className="flex-shrink-0 w-14 h-14 lg:w-[88px] lg:h-[88px] flex flex-col justify-center items-center bg-white rounded-full shadow-premium text-brand-green">
                 <Icon name="bolt" size={32} />
@@ -120,7 +122,7 @@ const SectionDetails = () => {
               </div>
             </div>
           )}
-          {co2AvoidedTons && (
+          {!!co2AvoidedTons && (
             <div className="p-8 lg:p-10 gap-y-4 flex flex-col justify-start items-center rounded-3xl bg-brand-green-soft border border-sep-pale">
               <div className="w-14 h-14 flex flex-col justify-center items-center bg-white rounded-full shadow-premium text-brand-green">
                 <Icon name="leaf" size={28} />

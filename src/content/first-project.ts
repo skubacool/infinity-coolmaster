@@ -1,4 +1,4 @@
-import { Locale } from '../models/_commons/localized';
+import { Locale, LocalizedText } from '../models/_commons/localized';
 
 /**
  * The company's first Cooling-as-a-Service project.
@@ -7,7 +7,7 @@ import { Locale } from '../models/_commons/localized';
  * true, which should happen only once the client has signed the publicity
  * consent. Until then the site describes them generically.
  */
-export const FIRST_PROJECT = {
+const BUILT_IN = {
   clientName: { en: 'Platinum Pro Plastic', th: 'แพลตตินั่ม โปร พลาสติก' },
   /** What the client does, from their own website (platinumproplastic.com). */
   clientDescription: {
@@ -95,12 +95,185 @@ export const FIRST_PROJECT = {
     percent: number;
     kwh: number;
   },
+  /** Plant facts and pictures the team enters in the admin. */
+  capacityTr: null as number | null,
+  baselineKwTr: null as number | null,
+  measuredKwTr: null as number | null,
+  quote: { en: '', th: '' },
+  quoteBy: { en: '', th: '' },
+  photos: [] as string[],
 };
 
+export type FirstProject = typeof BUILT_IN;
+
+/** Admin choices for the stage, in the order of `stages`. */
+export const STAGE_OPTIONS = [
+  'installation',
+  'commissioning',
+  'operation',
+  'verified',
+];
+
+/** The row saved by the "Rayong Project" form in the admin. */
+export interface FirstProjectRow {
+  id: number;
+  stage: string;
+  statusLine: LocalizedText;
+  commissioningWhen: LocalizedText;
+  operationWhen: LocalizedText;
+  capacityTr: number | null;
+  baselineKwTr: number | null;
+  reportSigned: string;
+  savingsMonth: LocalizedText;
+  savingsPercent: number | null;
+  savingsKwh: number | null;
+  measuredKwTr: number | null;
+  quote: LocalizedText;
+  quoteBy: LocalizedText;
+  photos: string[];
+}
+
+const pick = (
+  saved: LocalizedText | undefined,
+  fallback: LocalizedText
+): LocalizedText => ({
+  en: saved?.en?.trim() || fallback.en,
+  th: saved?.th?.trim() || fallback.th,
+});
+
+const positive = (value: unknown): number | null =>
+  typeof value === 'number' && value > 0 ? value : null;
+
+/**
+ * Lays the admin's entries over the built-in facts. Measured results are
+ * dropped unless the form says the client has signed the report, so a draft
+ * figure can be saved without appearing on the site.
+ */
+export const mergeFirstProject = (
+  row: Partial<FirstProjectRow> | null | undefined
+): FirstProject => {
+  if (!row) return BUILT_IN;
+  const stage = STAGE_OPTIONS.indexOf(row.stage ?? '');
+  const signed = row.reportSigned === 'yes';
+  const percent = positive(row.savingsPercent);
+  const kwh = positive(row.savingsKwh);
+  const month = pick(row.savingsMonth, { en: '', th: '' });
+  return {
+    ...BUILT_IN,
+    statusLine: pick(row.statusLine, BUILT_IN.statusLine),
+    currentStage: stage < 0 ? BUILT_IN.currentStage : stage,
+    stages: BUILT_IN.stages.map((item, index) => {
+      if (index === 1)
+        return { ...item, when: pick(row.commissioningWhen, item.when) };
+      if (index === 2)
+        return { ...item, when: pick(row.operationWhen, item.when) };
+      if (index === 3 && signed && month.en && month.th)
+        return { ...item, when: month };
+      return item;
+    }),
+    verifiedSavings:
+      signed && percent && kwh && month.en && month.th
+        ? { month, percent, kwh }
+        : null,
+    capacityTr: positive(row.capacityTr),
+    baselineKwTr: positive(row.baselineKwTr),
+    measuredKwTr: signed ? positive(row.measuredKwTr) : null,
+    quote: pick(row.quote, { en: '', th: '' }),
+    quoteBy: pick(row.quoteBy, { en: '', th: '' }),
+    photos: (row.photos ?? []).filter(Boolean),
+  };
+};
+
+/** What must be right before the form can be saved; null when it is. */
+export const checkFirstProject = (
+  row: Partial<FirstProjectRow>
+): string | null => {
+  const both = (text?: LocalizedText) =>
+    !!text?.en?.trim() && !!text?.th?.trim();
+  if (!both(row.statusLine))
+    return 'Fill in the status sentence in English and Thai.';
+  if (row.stage === 'verified' && row.reportSigned !== 'yes')
+    return 'The "verified" stage needs a signed report. Choose "yes" for the signed report, or pick an earlier stage.';
+  if (row.reportSigned === 'yes') {
+    if (!both(row.savingsMonth))
+      return 'Fill in the month of the signed report in English and Thai.';
+    const percent = positive(row.savingsPercent);
+    if (!percent || percent > 100)
+      return 'Energy saved (%) must be between 0 and 100.';
+    if (!positive(row.savingsKwh)) return 'Fill in the energy saved in kWh.';
+  }
+  const hasQuote = !!(row.quote?.en?.trim() || row.quote?.th?.trim());
+  if (hasQuote && !(both(row.quote) && both(row.quoteBy)))
+    return 'A client quote needs English and Thai text, and the name and position of the person.';
+  return null;
+};
+
+/** What the form shows before anything has been saved. */
+export const FIRST_PROJECT_ROW: FirstProjectRow = {
+  id: 1,
+  stage: STAGE_OPTIONS[BUILT_IN.currentStage],
+  statusLine: BUILT_IN.statusLine,
+  commissioningWhen: BUILT_IN.stages[1].when,
+  operationWhen: BUILT_IN.stages[2].when,
+  capacityTr: null,
+  baselineKwTr: null,
+  reportSigned: 'no',
+  savingsMonth: { en: '', th: '' },
+  savingsPercent: null,
+  savingsKwh: null,
+  measuredKwTr: null,
+  quote: { en: '', th: '' },
+  quoteBy: { en: '', th: '' },
+  photos: [],
+};
+
+/**
+ * The project as it stood when the site was last published. The guides,
+ * page descriptions and llms.txt use this copy; the project panel refreshes
+ * itself from the admin on every visit (see apis/first-project).
+ */
+export const FIRST_PROJECT: FirstProject = mergeFirstProject(
+  __FIRST_PROJECT_ROW__
+);
+
+const HEADING = {
+  building: {
+    en: 'Our first plant is being commissioned in Rayong',
+    th: 'ระบบแห่งแรกของเรากำลังทดสอบเดินระบบที่จังหวัดระยอง',
+  },
+  running: {
+    en: 'Our first plant is running in Rayong',
+    th: 'ระบบแห่งแรกของเราเดินเครื่องแล้วที่จังหวัดระยอง',
+  },
+};
+
+const SUMMARY = {
+  building: {
+    en: 'A plastics manufacturer in Rayong whose injection-moulding machines depend on chilled water. We are funding and installing its chiller plant, and will run it under a cooling-as-a-service contract.',
+    th: 'ผู้ผลิตชิ้นงานพลาสติกในจังหวัดระยอง ที่เครื่องฉีดพลาสติกต้องใช้น้ำเย็นในการผลิต เราเป็นผู้ลงทุน ติดตั้ง และจะดูแลระบบชิลเลอร์ภายใต้สัญญา Cooling-as-a-Service',
+  },
+  running: {
+    en: 'A plastics manufacturer in Rayong whose injection-moulding machines depend on chilled water. We funded and installed its chiller plant, and run it under a cooling-as-a-service contract.',
+    th: 'ผู้ผลิตชิ้นงานพลาสติกในจังหวัดระยอง ที่เครื่องฉีดพลาสติกต้องใช้น้ำเย็นในการผลิต เราเป็นผู้ลงทุน ติดตั้ง และดูแลระบบชิลเลอร์ภายใต้สัญญา Cooling-as-a-Service',
+  },
+};
+
+const phase = (project: FirstProject): 'building' | 'running' =>
+  project.currentStage >= 2 ? 'running' : 'building';
+
+export const projectHeading = (project: FirstProject, locale: Locale): string =>
+  HEADING[phase(project)][locale];
+
+export const projectSummary = (project: FirstProject, locale: Locale): string =>
+  SUMMARY[phase(project)][locale];
+
 /** Status sentence plus, once available, the verified-savings figure. */
-export const projectStatusText = (locale: Locale): string => {
-  const v = FIRST_PROJECT.verifiedSavings;
-  const status = FIRST_PROJECT.statusLine[locale];
+export const projectStatusText = (
+  locale: Locale,
+  project: FirstProject = FIRST_PROJECT
+): string => {
+  const v = project.verifiedSavings;
+  const status = project.statusLine[locale];
   if (!v) return status;
   const kwh = v.kwh.toLocaleString('en-US');
   return locale === 'th'
@@ -113,3 +286,12 @@ export const firstProjectClient = (locale: Locale): string =>
   FIRST_PROJECT.clientConsent
     ? FIRST_PROJECT.clientName[locale]
     : FIRST_PROJECT.genericName[locale];
+
+/** Whether there is a signed result yet, for pages that say where we stand. */
+export const proofLine = (locale: Locale): string => {
+  if (FIRST_PROJECT.verifiedSavings) return projectStatusText(locale);
+  const status = FIRST_PROJECT.statusLine[locale];
+  return locale === 'th'
+    ? `${status} เราจึงยังไม่มีผลประหยัดที่พิสูจน์แล้วมาแสดง และจะเผยแพร่เมื่อมีการตรวจวัดและลงนามรับรองแล้ว`
+    : `${status} We do not have verified savings from it to show yet, and we will publish them once they are measured and signed.`;
+};

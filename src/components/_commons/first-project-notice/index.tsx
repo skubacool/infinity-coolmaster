@@ -5,15 +5,24 @@ import { paths } from '../../../config/routes';
 import { siteMeta } from '../../../seo/pages';
 import { useVmScreen } from '../../../stores/vm-screen';
 import Icon from '../icon';
+import PhotoGallery from '../photo-gallery';
 import {
   FIRST_PROJECT,
   firstProjectClient,
   projectStatusText,
+  projectSummary,
 } from '../../../content/first-project';
 
 export interface FirstProjectNoticeProps {
   locale: Locale;
 }
+
+const FACTS = {
+  savings: { en: 'Verified energy saving', th: 'ผลประหยัดที่พิสูจน์แล้ว' },
+  capacity: { en: 'Plant size', th: 'ขนาดระบบ' },
+  baseline: { en: 'Efficiency before', th: 'ประสิทธิภาพก่อนปรับปรุง' },
+  measured: { en: 'Efficiency measured', th: 'ประสิทธิภาพที่วัดได้' },
+};
 
 const NOW: Record<Locale, string> = { en: 'Now', th: 'ขณะนี้' };
 
@@ -32,10 +41,19 @@ const dotClass = (done: boolean, current: boolean): string => {
 const FirstProjectNotice = (props: FirstProjectNoticeProps) => {
   const { locale } = props;
   const meta = siteMeta(locale);
-  const { media } = useVmScreen();
+  const { media, firstProject: project = FIRST_PROJECT } = useVmScreen();
   // A real site photo, once uploaded in the admin (Banners & Images).
-  const photo = media?.find((m) => m.key === 'front.photo-project')?.url;
-  const { stages, currentStage, scale, clientConsent } = FIRST_PROJECT;
+  const photo =
+    project.photos[0] ??
+    media?.find((m) => m.key === 'front.photo-project')?.url;
+  const { stages, currentStage, scale, clientConsent, quote, quoteBy } =
+    project;
+  const facts = [
+    { ...FACTS.savings, value: project.verifiedSavings?.percent, unit: '%' },
+    { ...FACTS.capacity, value: project.capacityTr, unit: ' TR' },
+    { ...FACTS.baseline, value: project.baselineKwTr, unit: ' kW/TR' },
+    { ...FACTS.measured, value: project.measuredKwTr, unit: ' kW/TR' },
+  ].filter((fact) => fact.value);
 
   return (
     <div className="card-premium overflow-hidden grid grid-cols-1 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
@@ -44,8 +62,31 @@ const FirstProjectNotice = (props: FirstProjectNoticeProps) => {
           {firstProjectClient(locale)}
         </h3>
         <p className="text-base leading-relaxed text-text-muted">
-          {meta.firstProjectText} {projectStatusText(locale)}
+          {projectSummary(project, locale)} {projectStatusText(locale, project)}
         </p>
+        {facts.length > 0 && (
+          <dl className="w-full gap-x-6 gap-y-4 grid grid-cols-2">
+            {facts.map((fact) => (
+              <div key={fact.en} className="flex flex-col-reverse justify-end">
+                <dt className="text-sm text-text-muted">{fact[locale]}</dt>
+                <dd className="text-2xl font-semibold text-brand-green-ink">
+                  {fact.value?.toLocaleString('en-US')}
+                  {fact.unit}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
+        {clientConsent && quote[locale] && (
+          <figure className="border-l-2 border-brand-green-ink pl-4">
+            <blockquote className="text-base leading-relaxed text-text-main">
+              “{quote[locale]}”
+            </blockquote>
+            <figcaption className="mt-1 text-sm text-text-muted">
+              {quoteBy[locale]}
+            </figcaption>
+          </figure>
+        )}
         {clientConsent && (
           <dl className="w-full gap-x-6 gap-y-4 grid grid-cols-1 sm:grid-cols-3">
             {scale.map((item) => (
@@ -86,6 +127,11 @@ const FirstProjectNotice = (props: FirstProjectNoticeProps) => {
             loading="lazy"
             className="w-full aspect-[16/9] object-cover"
           />
+        )}
+        {project.photos.length > 1 && (
+          <div className="px-6 lg:px-10 pt-6">
+            <PhotoGallery locale={locale} photos={project.photos.slice(1)} />
+          </div>
         )}
         <ol className="p-6 lg:p-10 flex flex-col">
           {stages.map((stage, index) => {

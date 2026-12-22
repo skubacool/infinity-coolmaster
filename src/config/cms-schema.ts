@@ -8,6 +8,12 @@ import defaultSectors from '../apis/sector/defaults';
 import defaultContacts from '../apis/contact/defaults';
 import defaultProcessSteps from '../apis/process-step/defaults';
 import defaultFaqs from '../apis/faq/defaults';
+import {
+  checkFirstProject,
+  FIRST_PROJECT_ROW,
+  FirstProjectRow,
+  STAGE_OPTIONS,
+} from '../content/first-project';
 
 /**
  * Schema that drives the admin CMS form generator. Each entry describes one
@@ -56,6 +62,10 @@ export interface CmsListCollection {
   fields: CmsField[];
   defaults: Record<string, unknown>[];
   summary: (data: Record<string, unknown>) => string;
+  /** One fixed item: the tab opens straight on its form. */
+  single?: boolean;
+  /** Returns what is wrong with the entry, or null when it can be saved. */
+  check?: (data: Record<string, unknown>) => string | null;
 }
 
 const en = (data: Record<string, unknown>, field: string): string => {
@@ -109,6 +119,93 @@ const ACTIVITY_TYPE_PRESETS: CmsPreset[] = [
 
 export const listCollections: CmsListCollection[] = [
   {
+    collection: 'first_project',
+    label: 'Rayong Project',
+    itemName: 'Rayong project',
+    description:
+      'The first-project panel on the Home, Projects and About pages. Save, and visitors see it on their next page load. Guides, Google and AI assistants pick it up the next time the site is published.',
+    syncSeqIntoData: false,
+    single: true,
+    check: (data) => checkFirstProject(data as Partial<FirstProjectRow>),
+    imageFolder: 'projects',
+    fields: [
+      {
+        name: 'stage',
+        label: 'Stage the project has reached',
+        type: 'select',
+        options: STAGE_OPTIONS,
+        help: 'Moves the marker on the timeline. Update the status sentence below at the same time.',
+      },
+      {
+        name: 'statusLine',
+        label: 'Status sentence',
+        type: 'localized-multiline',
+        help: 'One or two short sentences, e.g. "In commercial operation since 10 February 2027."',
+      },
+      {
+        name: 'commissioningWhen',
+        label: 'Testing and commissioning — date',
+        type: 'localized',
+      },
+      {
+        name: 'operationWhen',
+        label: 'Commercial operation — date',
+        type: 'localized',
+      },
+      {
+        name: 'capacityTr',
+        label: 'Plant size (TR)',
+        type: 'number',
+        help: 'Leave empty to hide.',
+      },
+      {
+        name: 'baselineKwTr',
+        label: 'Efficiency before the project (kW/TR)',
+        type: 'number',
+        help: 'From the agreed baseline. Leave empty to hide.',
+      },
+      {
+        name: 'reportSigned',
+        label: 'Has the client signed the savings report?',
+        type: 'select',
+        options: ['no', 'yes'],
+        help: 'The four results below stay hidden from the website until this is "yes".',
+      },
+      {
+        name: 'savingsMonth',
+        label: 'Month of the signed report',
+        type: 'localized',
+        help: 'e.g. February 2027 / กุมภาพันธ์ 2570',
+      },
+      { name: 'savingsPercent', label: 'Energy saved (%)', type: 'number' },
+      { name: 'savingsKwh', label: 'Energy saved (kWh)', type: 'number' },
+      {
+        name: 'measuredKwTr',
+        label: 'Efficiency measured (kW/TR)',
+        type: 'number',
+      },
+      {
+        name: 'quote',
+        label: 'Client quote (optional)',
+        type: 'localized-multiline',
+        help: 'Only words the client has approved in writing.',
+      },
+      {
+        name: 'quoteBy',
+        label: 'Quote — name and position',
+        type: 'localized',
+      },
+      {
+        name: 'photos',
+        label: 'Site photos',
+        type: 'photos',
+        help: 'The first photo is the main one. Only photos the client allows. About 1600 × 900 pixels.',
+      },
+    ],
+    defaults: [FIRST_PROJECT_ROW as unknown as Record<string, unknown>],
+    summary: () => 'Rayong project',
+  },
+  {
     collection: 'projects',
     label: 'Case Studies',
     itemName: 'case study',
@@ -153,10 +250,17 @@ export const listCollections: CmsListCollection[] = [
           'hospitality',
           'retail',
           'data-center',
+          'food-beverage',
+          'warehouse',
         ],
       },
       { name: 'capacityTr', label: 'Plant size (TR)', type: 'number' },
-      { name: 'savingsPct', label: 'Verified savings (%)', type: 'number' },
+      {
+        name: 'savingsPct',
+        label: 'Verified savings (%)',
+        type: 'number',
+        help: 'Only from a signed report. Leave empty to hide.',
+      },
       { name: 'completion', label: 'Year in service', type: 'number' },
       {
         name: 'energySavedKwh',

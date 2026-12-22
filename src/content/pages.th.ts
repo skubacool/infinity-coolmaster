@@ -1,5 +1,5 @@
 import { PageBodies } from './types';
-import { FIRST_PROJECT } from './first-project';
+import { FIRST_PROJECT, proofLine } from './first-project';
 
 /**
  * Thai body copy for the standalone pages. Same facts as pages.en.ts.
@@ -1022,8 +1022,7 @@ const pages: PageBodies = {
         heading: 'สถานะของเราในวันนี้',
         paragraphs: [
           'Infinity CoolMaster เป็นบริษัทที่เพิ่งเริ่มต้น ระบบแห่งแรกของเราอยู่ที่แพลตตินั่ม โปร พลาสติก จังหวัดระยอง ' +
-            FIRST_PROJECT.statusLine.th +
-            ' เราจึงยังไม่มีผลประหยัดที่พิสูจน์แล้วมาแสดง และจะเผยแพร่เมื่อมีการตรวจวัดและลงนามรับรองแล้ว',
+            proofLine('th'),
           'นี่คือเหตุผลที่เราแนะนำให้เริ่มจากหนึ่งแห่ง พร้อมการรับประกันเป็นลายลักษณ์อักษร และเงื่อนไขการเข้าเดินระบบต่อกับการเลิกสัญญาที่ชัดเจน',
         ],
       },

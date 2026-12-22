@@ -55,9 +55,6 @@ const meta: SiteMeta = {
   ],
   ctaAudit: 'Request a free cooling audit',
   firstProjectKicker: 'Project status',
-  firstProjectTitle: 'Our first plant is being commissioned in Rayong',
-  firstProjectText:
-    'A plastics manufacturer in Rayong whose injection-moulding machines depend on chilled water. We are funding and installing its chiller plant, and will run it under a cooling-as-a-service contract.',
   firstProjectLink: 'How we measure and verify savings',
   firstProjectUpdateLink: 'Read the project update',
   faqTitle: 'Frequently asked questions',

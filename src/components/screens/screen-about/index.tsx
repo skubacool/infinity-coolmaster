@@ -8,6 +8,7 @@ import { useVmScreen } from '../../../stores/vm-screen';
 import { useVmScreenAbout } from '../../../stores/vm-screen-about';
 import LayoutStandard from '../../layouts/layout-standard';
 import CompanyFacts from '../../_commons/company-facts';
+import { FIRST_PROJECT, projectHeading } from '../../../content/first-project';
 import FirstProjectNotice from '../../_commons/first-project-notice';
 import PageHead from '../../_commons/page-head';
 import SafeArea from '../../_commons/safe-area';
@@ -24,7 +25,11 @@ const TEXT = {
 };
 
 const ScreenAbout = () => {
-  const { locale = 'en', localizations = [] } = useVmScreen();
+  const {
+    locale = 'en',
+    localizations = [],
+    firstProject = FIRST_PROJECT,
+  } = useVmScreen();
   const meta = siteMeta(locale);
 
   const vmScreenAbout = useVmScreenAbout();
@@ -60,7 +65,9 @@ const ScreenAbout = () => {
       {!projectSummary?.totalProjects && (
         <section className="py-14 lg:py-20 bg-bg-soft flex flex-col">
           <SafeArea>
-            <h2 className="section-title">{meta.firstProjectTitle}</h2>
+            <h2 className="section-title">
+              {projectHeading(firstProject, locale)}
+            </h2>
             <div className="mt-8">
               <FirstProjectNotice locale={locale} />
             </div>

@@ -36,8 +36,6 @@ export interface SiteMeta {
   ctaAudit: string;
   /** Shown instead of case studies until the first verified one exists. */
   firstProjectKicker: string;
-  firstProjectTitle: string;
-  firstProjectText: string;
   firstProjectLink: string;
   firstProjectUpdateLink: string;
   faqTitle: string;

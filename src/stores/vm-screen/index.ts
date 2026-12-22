@@ -12,6 +12,8 @@ import { findMenu } from '../../apis/menu';
 import { listLocalizations } from '../../apis/localization';
 import { listContacts } from '../../apis/contact';
 import { listMedia } from '../../apis/media';
+import { findFirstProject } from '../../apis/first-project';
+import { FIRST_PROJECT, FirstProject } from '../../content/first-project';
 import { DEFAULT_LOCALE } from '../../config/constants';
 
 const localeState = seededAtom<Locale>('screen.locale', DEFAULT_LOCALE);
@@ -24,6 +26,7 @@ const localizationsState = seededAtom<LocalizedKeyText[]>(
   []
 );
 const mediaState = seededAtom<Media[]>('screen.media', []);
+const firstProjectState = atom<FirstProject>(FIRST_PROJECT);
 const windowWidthState = atom<number>(1024);
 
 export interface IVmScreen {
@@ -31,6 +34,7 @@ export interface IVmScreen {
   locale?: Locale;
   localizations?: LocalizedKeyText[];
   media?: Media[];
+  firstProject?: FirstProject;
   navMenu?: Menu | null;
   footerMenu?: Menu | null;
   contacts?: Contact[];
@@ -49,6 +53,7 @@ export const useVmScreen = (): IVmScreen => {
   const [locale, setLocale] = useAtom(localeState);
   const [localizations, setLocalizations] = useAtom(localizationsState);
   const [media, setMedia] = useAtom(mediaState);
+  const [firstProject, setFirstProject] = useAtom(firstProjectState);
   const [navMenu, setNavMenu] = useAtom(navMenuState);
   const [footerMenu, setFooterMenu] = useAtom(footerMenuState);
   const [contacts, setContacts] = useAtom(contactsState);
@@ -78,6 +83,7 @@ export const useVmScreen = (): IVmScreen => {
       const results = await Promise.allSettled([
         listLocalizations().then(setLocalizations),
         listMedia().then(setMedia),
+        findFirstProject().then(setFirstProject),
         findMenu('nav').then(setNavMenu),
         findMenu('footer').then(setFooterMenu),
         listContacts().then(setContacts),
@@ -95,6 +101,7 @@ export const useVmScreen = (): IVmScreen => {
     setWindowWidth,
     setLocalizations,
     setMedia,
+    setFirstProject,
     setNavMenu,
     setFooterMenu,
     setContacts,
@@ -103,6 +110,7 @@ export const useVmScreen = (): IVmScreen => {
   // Observables
   store.locale = locale;
   store.media = media;
+  store.firstProject = firstProject;
   store.localizations = localizations;
   store.navMenu = navMenu;
   store.footerMenu = footerMenu;

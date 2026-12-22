@@ -299,14 +299,17 @@ const AdminField = (props: AdminFieldProps) => {
     }
   };
 
+  // A label would pass clicks on its text to the first button inside it.
+  const Wrapper =
+    field.type === 'image' || field.type === 'photos' ? 'div' : 'label';
   return (
-    <label className="gap-y-1.5 flex flex-col justify-start items-stretch">
+    <Wrapper className="gap-y-1.5 flex flex-col justify-start items-stretch">
       <span className={labelClass}>{field.label}</span>
       {renderInput()}
       {field.help && (
         <span className="text-xs text-title-pale">{field.help}</span>
       )}
-    </label>
+    </Wrapper>
   );
 };
 

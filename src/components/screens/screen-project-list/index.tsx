@@ -9,11 +9,16 @@ import PageHead from '../../_commons/page-head';
 import SafeArea from '../../_commons/safe-area';
 import ProjectGrid from '../../_commons/project-grid';
 import Loading from '../../_commons/loading';
+import { FIRST_PROJECT, projectHeading } from '../../../content/first-project';
 import FirstProjectNotice from '../../_commons/first-project-notice';
 import SectionGuarantee from '../screen-front/sections/section-guarantee';
 
 const ScreenProjectList = () => {
-  const { locale = 'en', localizations = [] } = useVmScreen();
+  const {
+    locale = 'en',
+    localizations = [],
+    firstProject = FIRST_PROJECT,
+  } = useVmScreen();
   const meta = siteMeta(locale);
 
   const vmScreenProjectList = useVmScreenProjectList();
@@ -51,7 +56,9 @@ const ScreenProjectList = () => {
             </div>
           ) : (
             <>
-              <h2 className="section-title mb-8">{meta.firstProjectTitle}</h2>
+              <h2 className="section-title mb-8">
+                {projectHeading(firstProject, locale)}
+              </h2>
               <FirstProjectNotice locale={locale} />
             </>
           )}

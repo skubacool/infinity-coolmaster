@@ -1,5 +1,5 @@
 import { PageBodies } from './types';
-import { FIRST_PROJECT } from './first-project';
+import { FIRST_PROJECT, proofLine } from './first-project';
 
 /**
  * English body copy for the standalone pages. Facts used here are the ones
@@ -1028,8 +1028,7 @@ const pages: PageBodies = {
         heading: 'Where we stand today',
         paragraphs: [
           'Infinity CoolMaster is a young company and our first plant is at Platinum Pro Plastic in Rayong. ' +
-            FIRST_PROJECT.statusLine.en +
-            ' We do not have verified savings from it to show yet, and we will publish them once they are measured and signed.',
+            proofLine('en'),
           'That is why we suggest one site first, with a written guarantee and clear step-in and exit terms.',
         ],
       },

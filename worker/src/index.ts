@@ -274,6 +274,20 @@ const parseData = (raw: string): Record<string, unknown> | null => {
   }
 };
 
+/**
+ * The first project's results stay private until its form says the client has
+ * signed the report: this response is public, so hiding them on the page alone
+ * would not be enough.
+ */
+const withoutDraftResults = (
+  data: Record<string, unknown>
+): Record<string, unknown> => {
+  if (data.reportSigned === 'yes') return data;
+  const { savingsMonth, savingsPercent, savingsKwh, measuredKwTr, ...rest } =
+    data;
+  return rest;
+};
+
 const getCms = async (env: Env): Promise<Response> => {
   const { results } = await env.DB.prepare(
     'SELECT collection, data FROM cms_content ORDER BY collection, seq, id'
@@ -281,7 +295,10 @@ const getCms = async (env: Env): Promise<Response> => {
   const bundle: Record<string, unknown[]> = {};
   for (const row of results) {
     const data = parseData(row.data);
-    if (data) (bundle[row.collection] ??= []).push(data);
+    if (!data) continue;
+    (bundle[row.collection] ??= []).push(
+      row.collection === 'first_project' ? withoutDraftResults(data) : data
+    );
   }
   // Always revalidate so a Save in the admin shows on the very next page load.
   return json(bundle, 200, { 'Cache-Control': 'no-cache' });
